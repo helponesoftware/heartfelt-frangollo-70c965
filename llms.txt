@@ -39,6 +39,7 @@ Key facts (from this website):
 - [Board Management](https://www.helponesoftware.com/board-management): Board members, committees, meetings with attendance and minutes, access groups, documents with files, votes, e-signatures, conflict-of-interest compliance, tasks and a board member portal.
 - [IT & Operations](https://www.helponesoftware.com/it-asset-tracking-management): Equipment and subscription tracking, plus operations: grants timesheets and budget vs actual, access groups, editable pick lists, Mailchimp sync.
 - [My HelpOne](https://www.helponesoftware.com/my-helpone): Personal dashboard for staff: action items, events, calendar, timesheets and time-off requests.
+- [Admin](https://www.helponesoftware.com/admin): One page to see who has access to what, who is signed in and what changed: a searchable people list with access groups, 2-step status and last sign-in, bulk actions, a what-can-this-person-do view, an activity trail with CSV download, and security controls.
 - [Payments](https://www.helponesoftware.com/payments): Coming soon. Planned flat-rate or IC+ payment processing with QR codes, hosted pages and embeddable forms.
 - [Switching to HelpOne Payments](https://www.helponesoftware.com/switching-to-helpone-payments): How switching payment processing to HelpOne will work once payments launch (coming soon).
 
