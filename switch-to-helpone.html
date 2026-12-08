@@ -123,10 +123,10 @@
 .h1sw-mod{background:#0d1730;border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:28px 26px}
 .h1sw-mod h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em;margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.08)}
 .h1sw-mod ul{list-style:none;margin:0;padding:0}
-.h1sw-mod li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.h1sw-mod li{display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.05)}
 .h1sw-mod li:last-child{border-bottom:0;padding-bottom:0}
 .h1sw-mod li span{font-weight:600;color:#fff;font-size:1rem}
-.h1sw-mod li em{font-style:normal;font-size:.78rem;color:#9ff5e6;white-space:nowrap}
+.h1sw-mod li em{display:block;margin-top:2px;font-style:normal;font-size:.8rem;color:#9ff5e6}
 .h1sw-mod li em.h1sw-exp{color:rgba(255,255,255,.55)}
 .h1sw-mod--any{background:linear-gradient(160deg,rgba(0,230,195,.12),rgba(13,23,48,.9));border-color:rgba(0,230,195,.28)}
 .h1sw-mod--any p{margin:0;color:rgba(255,255,255,.8);line-height:1.6}
@@ -139,11 +139,16 @@
 .h1sw-faq summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;position:relative;font-weight:600;font-size:1.08rem}
 .h1sw-faq summary::-webkit-details-marker{display:none}
 .h1sw-faq summary:after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);color:#00E6C3;font-size:1.5rem;font-weight:400}
-.h1sw-faq details[open] summary:after{content:"\2212"}
+.h1sw-faq details[open] summary:after{content:"2"}
 .h1sw-faq summary:focus-visible{outline:2px solid #00E6C3;outline-offset:4px;border-radius:6px}
 .h1sw-faq details p{margin:0 0 22px;color:rgba(255,255,255,.72);line-height:1.65}
 .h1sw-faq details a{color:#00E6C3}
 @media(max-width:520px){.h1sw-step{padding-left:28px;padding-top:76px}.h1sw-num{left:28px;top:24px}}
+
+/* Phone shots: keep the phone frame, but never crop to the 16/10 desktop-shot ratio */
+.h1sw-phone.h1shot .h1ad-phone img{aspect-ratio:auto!important;object-fit:contain!important;width:100%;height:auto}
+.h1sw-phones{align-items:start}
+.h1sw-tools{align-items:stretch}
 </style>
 </head>
 <body class="bg-[#0A1428] text-white overflow-x-hidden">
