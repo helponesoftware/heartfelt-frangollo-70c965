@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch to HelpOne: Bring Your Nonprofit Data Over | HelpOne</title>
+    <meta name="robots" content="index, follow"/>
+    <meta name="keywords" content="switch to HelpOne, nonprofit data migration, import donors, import volunteers, nonprofit software switch, one-click import"/>
+    <meta name="description" content="Switching software shouldn't mean losing records or typing it all in yourself. Bring donors, gifts, volunteers and members into HelpOne with the one-click import, and see a preview before anything is saved.">
+                                            <link rel="canonical" href="https://www.helponesoftware.com/switch-to-helpone"><meta property="og:type" content="website"/><meta property="og:site_name" content="HelpOne"/><meta property="og:title" content="Switch to HelpOne: Bring Your Nonprofit Data Over | HelpOne"/><meta property="og:description" content="Switching software shouldn't mean losing records or typing it all in yourself. Bring donors, gifts, volunteers and members into HelpOne with the one-click import, and see a preview before anything is saved."/><meta property="og:url" content="https://www.helponesoftware.com/switch-to-helpone"/><meta property="og:locale" content="en_US"/><meta property="og:image" content="https://www.helponesoftware.com/assets/og/helpone-og.jpg"/><meta property="og:image:type" content="image/jpeg"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="HelpOne: Your whole nonprofit. One login. Volunteers, donors, events, HR, finances and your board in one place."/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Switch to HelpOne: Bring Your Nonprofit Data Over | HelpOne"/><meta name="twitter:description" content="Switching software shouldn't mean losing records or typing it all in yourself. Bring donors, gifts, volunteers and members into HelpOne with the one-click import, and see a preview before anything is saved."/><meta name="twitter:image" content="https://www.helponesoftware.com/assets/og/helpone-og.jpg"/><meta name="twitter:image:alt" content="HelpOne: Your whole nonprofit. One login. Volunteers, donors, events, HR, finances and your board in one place."/>
+    
+    <link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin/><link rel="preload" href="/assets/fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin/><link rel="preload" href="/assets/fonts/fa-solid-900-subset.woff2" as="font" type="font/woff2" crossorigin/><link rel="stylesheet" href="/assets/css/fa-subset.css?v=1" media="print" onload="this.media='all'"/><noscript><link rel="stylesheet" href="/assets/css/fa-subset.css?v=1"/></noscript>
+    <style>
+        @font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/inter-latin-var.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500 700;font-display:swap;src:url(/assets/fonts/space-grotesk-latin-var.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .heading-font { font-family: 'Space Grotesk', sans-serif; }
+        .hero-bg { background: linear-gradient(135deg, #0A1428 0%, #1A2338 100%); }
+        .module-card { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .module-card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px -12px rgb(0 230 195 / 0.2); }
+        .nav-link { position: relative; }
+        .nav-link:after { content: ''; position: absolute; width: 0; height: 2px; bottom: -2px; left: 0; background-color: #00E6C3; transition: width 0.3s ease; }
+        .nav-link:hover:after { width: 100%; }
+        .dropdown { position: relative; }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #0A1428;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 24px;
+            padding: 24px;
+            width: 520px;
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.5);
+            z-index: 50;
+        }
+        .dropdown:hover .dropdown-content { display: block; }
+        #mobile-menu {
+            position: fixed;
+            top: 0; right: 0; bottom: 0;
+            width: min(100%, 24rem);
+            z-index: 50;
+            transform: translateX(100%);
+            transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow-y: auto;
+            pointer-events: none;
+        }
+        #mobile-menu.show { transform: translateX(0); pointer-events: auto; }
+        .mobile-backdrop {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.75); z-index: 45;
+            display: none; opacity: 0; transition: opacity 0.3s ease;
+        }
+        .mobile-backdrop.show { display: block; opacity: 1; }
+        .shot-frame {
+            background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 1.25rem;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.55);
+        }
+        .shot-frame img { width: 100%; height: auto; display: block; }
+    </style>
+<style>
+.h1ad-wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+@media(min-width:1024px){.h1ad-wrap{padding:0 48px}}
+.h1ad-eyebrow{color:#00E6C3;font-weight:700;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;margin:0 0 20px}
+.h1ad-hero{position:relative;overflow:hidden;text-align:center;padding:96px 0 88px}
+.h1ad-hero h1{font-size:clamp(2.6rem,7.5vw,5.5rem);line-height:.98;letter-spacing:-.04em;font-weight:700;margin:0 auto 28px;max-width:14ch}
+.h1ad-hero .h1ad-sub{font-size:clamp(1.1rem,2.2vw,1.45rem);line-height:1.55;color:rgba(255,255,255,.72);max-width:36rem;margin:0 auto 22px}
+.h1ad-fix{font-size:clamp(1.15rem,2.4vw,1.6rem);line-height:1.4;font-weight:600;color:#fff;max-width:34rem;margin:0 auto 36px}
+.h1ad-fix span{color:#00E6C3}
+.h1ad-hero .h1b-btns{justify-content:center}
+.h1ad-hero .h1ad-small{margin:18px 0 0;font-size:.9rem;color:rgba(255,255,255,.55)}
+.h1ad-sec{padding:96px 0}
+.h1ad-sec--alt{background:#02040D;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
+.h1ad-head{text-align:center;max-width:44rem;margin:0 auto 64px}
+.h1ad-head h2{font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-.03em;font-weight:700;margin:0 0 18px}
+.h1ad-head p{font-size:1.15rem;line-height:1.6;color:rgba(255,255,255,.7);margin:0}
+.h1ad-qs{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:900px){.h1ad-qs{grid-template-columns:repeat(3,1fr);gap:28px}}
+.h1ad-q{padding:36px 32px;border-radius:28px;background:linear-gradient(160deg,#121c33,#0A1428);border:1px solid rgba(255,255,255,.08)}
+.h1ad-q h3{font-size:1.7rem;line-height:1.15;letter-spacing:-.02em;font-weight:700;margin:0 0 14px}
+.h1ad-q p{margin:0;color:rgba(255,255,255,.68);line-height:1.6;font-size:1.02rem}
+.h1ad-row{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;align-items:center}
+@media(min-width:1024px){.h1ad-row{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:56px}.h1ad-row--flip{grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr)}.h1ad-row--flip .h1ad-vis{order:2}.h1ad-row--flip .h1ad-cards{order:1}.h1ad-row--phone{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.h1ad-vis{min-width:0}
+.h1ad-cards{display:flex;flex-direction:column;gap:20px;min-width:0}
+@media(max-width:1023px){.h1ad-vis{order:2}.h1ad-cards{order:1}}
+.h1ad-card{background:#0A1428;border:1px solid rgba(255,255,255,.07);border-radius:24px;padding:28px 30px;box-shadow:0 10px 30px -14px rgba(0,0,0,.5)}
+.h1ad-sec--alt .h1ad-card{background:#0d1730}
+.h1ad-card h3{font-size:1.35rem;line-height:1.2;letter-spacing:-.01em;font-weight:700;margin:0 0 10px}
+.h1ad-card p{margin:0;color:rgba(255,255,255,.7);line-height:1.65;font-size:1rem}
+.h1ad-lead{margin:0 0 6px}
+.h1ad-lead h2{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.08;letter-spacing:-.03em;font-weight:700;margin:0 0 12px}
+.h1ad-lead p{margin:0;color:rgba(255,255,255,.7);font-size:1.1rem;line-height:1.6}
+.h1ad-phone{margin:0 auto;width:min(100%,290px);padding:11px;border-radius:44px;background:linear-gradient(160deg,#16233f,#0b1530);border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 70px -18px rgba(0,0,0,.65),0 8px 20px -8px rgba(0,0,0,.4);position:relative}
+.h1ad-phone:before{content:"";position:absolute;top:18px;left:50%;width:70px;height:5px;margin-left:-35px;border-radius:5px;background:rgba(10,20,40,.35);z-index:2}
+.h1ad-phone img{display:block;width:100%;height:auto;border-radius:34px;background:#fff;aspect-ratio:390/844}
+.h1ad-phone-wrap{margin:0;text-align:center}
+.h1ad-phone-wrap figcaption{margin:18px auto 0;max-width:260px;font-size:.95rem;line-height:1.5;color:rgba(255,255,255,.65)}
+.h1ad-phones{display:grid;gap:44px 24px;grid-template-columns:1fr;max-width:1100px;margin:0 auto}
+@media(min-width:640px){.h1ad-phones{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.h1ad-phones{grid-template-columns:repeat(4,1fr)}}
+.h1ad-owner{margin-top:56px;text-align:center;padding:44px 28px;border-radius:32px;background:linear-gradient(135deg,rgba(0,230,195,.12),rgba(59,130,246,.08));border:1px solid rgba(0,230,195,.28)}
+.h1ad-owner h3{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15;letter-spacing:-.02em;font-weight:700;margin:0 0 12px}
+.h1ad-owner p{margin:0 auto;max-width:34rem;color:rgba(255,255,255,.75);font-size:1.08rem;line-height:1.6}
+</style>
+<!-- Analytics (Google tag G-JGSKFEED8X, PostHog, Contentsquare): queued now, loaded after page load / idle or first interaction -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-JGSKFEED8X');(function(){var d=0,u=['https://www.googletagmanager.com/gtag/js?id=G-JGSKFEED8X','/assets/js/analytics-posthog.js'];function go(){if(d)return;d=1;u.forEach(function(x){var e=document.createElement('script');e.async=true;e.src=x;document.head.appendChild(e)})}function idle(){if(window.requestIdleCallback)requestIdleCallback(go,{timeout:2500});else setTimeout(go,200)}if(document.readyState==='complete')idle();else addEventListener('load',idle);['pointerdown','keydown','touchstart','scroll'].forEach(function(t){addEventListener(t,go,{once:true,passive:true})})})();</script>
+<script type="application/ld+json" data-helpone="seo-schema">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://www.helponesoftware.com/switch-to-helpone#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.helponesoftware.com"},{"@type":"ListItem","position":2,"name":"Switch to HelpOne","item":"https://www.helponesoftware.com/switch-to-helpone"}]},{"@type":"WebPage","@id":"https://www.helponesoftware.com/switch-to-helpone#webpage","url":"https://www.helponesoftware.com/switch-to-helpone","name":"Switch to HelpOne: Bring Your Nonprofit Data Over | HelpOne","description":"Switching software shouldn't mean losing records or typing it all in yourself. Bring donors, gifts, volunteers and members into HelpOne with the one-click import, and see a preview before anything is saved.","isPartOf":{"@id":"https://www.helponesoftware.com/#website"},"about":{"@id":"https://www.helponesoftware.com/#software"},"breadcrumb":{"@id":"https://www.helponesoftware.com/switch-to-helpone#breadcrumb"},"inLanguage":"en-US","primaryImageOfPage":"https://www.helponesoftware.com/assets/product-shots/migration-hub-1440.webp"},{"@type":"FAQPage","@id":"https://www.helponesoftware.com/switch-to-helpone#faq","mainEntity":[{"@type":"Question","name":"How much can one import bring in?","acceptedAnswer":{"@type":"Answer","text":"One import pulls up to 5,000 rows per data type, like contacts or gifts. If you have more, bring it over in more than one import, or ask us and we'll help."}},{"@type":"Question","name":"Can I undo an import?","acceptedAnswer":{"@type":"Answer","text":"Imports through the one-click import can be undone with Undo this import. Older CRM sync imports can't be undone yet."}},{"@type":"Question","name":"Will anything be saved before I see it?","acceptedAnswer":{"@type":"Answer","text":"No. You see a preview with counts and sample rows first. Nothing is saved until you press Bring it in."}},{"@type":"Question","name":"What if my tool isn't on the list?","acceptedAnswer":{"@type":"Answer","text":"Any other Excel or CSV file works too. Upload it or paste the sheet, and HelpOne matches the columns for you."}},{"@type":"Question","name":"Can I keep using my old tool for a while?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can run HelpOne alongside what you use now, and Check for new picks up only the new records since last time."}},{"@type":"Question","name":"Who can help me?","acceptedAnswer":{"@type":"Answer","text":"We will. Email hello@helponesoftware.com and we'll move your data in for you ourselves."}}]}]}</script><link rel="stylesheet" href="/assets/css/product-shots.css?v=2"/><script src="/assets/js/site-fixes.js" defer></script><link rel="stylesheet" href="/assets/css/brief.css?v=4"/><link rel="stylesheet" href="/assets/css/tailwind-static.css?v=1">
+<style>
+.h1sw-hero h1{max-width:18ch}
+.h1sw-pains{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:700px){.h1sw-pains{grid-template-columns:repeat(2,1fr);gap:24px}}
+@media(min-width:1100px){.h1sw-pains{grid-template-columns:repeat(4,1fr);gap:24px}}
+.h1sw-head--tight{margin-bottom:48px}
+.h1ad-sec--alt + .h1ad-sec--alt{padding-top:0;border-top:0}
+.h1sw-step{position:relative;padding-left:84px}
+.h1sw-num{position:absolute;left:26px;top:28px;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.05rem;color:#0A1428;background:#00E6C3}
+.h1sw-tools{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:640px){.h1sw-tools{grid-template-columns:repeat(2,1fr);gap:24px}}
+@media(min-width:1024px){.h1sw-tools{grid-template-columns:repeat(4,1fr);gap:24px}}
+.h1sw-mod{background:#0d1730;border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:28px 26px}
+.h1sw-mod h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em;margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.08)}
+.h1sw-mod ul{list-style:none;margin:0;padding:0}
+.h1sw-mod li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.h1sw-mod li:last-child{border-bottom:0;padding-bottom:0}
+.h1sw-mod li span{font-weight:600;color:#fff;font-size:1rem}
+.h1sw-mod li em{font-style:normal;font-size:.78rem;color:#9ff5e6;white-space:nowrap}
+.h1sw-mod li em.h1sw-exp{color:rgba(255,255,255,.55)}
+.h1sw-mod--any{background:linear-gradient(160deg,rgba(0,230,195,.12),rgba(13,23,48,.9));border-color:rgba(0,230,195,.28)}
+.h1sw-mod--any p{margin:0;color:rgba(255,255,255,.8);line-height:1.6}
+.h1sw-phone.h1shot{background:transparent;border:0;box-shadow:none;overflow:visible;border-radius:0}
+.h1sw-phone .h1ad-phone{cursor:zoom-in}
+.h1sw-phone img{aspect-ratio:auto;object-fit:contain}
+.h1sw-phone .h1shot-zoom{top:22px;right:22px}
+.h1sw-faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.h1sw-faq details{background:#0d1730;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:0 24px}
+.h1sw-faq summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;position:relative;font-weight:600;font-size:1.08rem}
+.h1sw-faq summary::-webkit-details-marker{display:none}
+.h1sw-faq summary:after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);color:#00E6C3;font-size:1.5rem;font-weight:400}
+.h1sw-faq details[open] summary:after{content:"\2212"}
+.h1sw-faq summary:focus-visible{outline:2px solid #00E6C3;outline-offset:4px;border-radius:6px}
+.h1sw-faq details p{margin:0 0 22px;color:rgba(255,255,255,.72);line-height:1.65}
+.h1sw-faq details a{color:#00E6C3}
+@media(max-width:520px){.h1sw-step{padding-left:28px;padding-top:76px}.h1sw-num{left:28px;top:24px}}
+</style>
+</head>
+<body class="bg-[#0A1428] text-white overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav class="h1h" aria-label="Main"><div class="h1h-in"><a class="h1h-logo" href="/" aria-label="HelpOne home"><img class="h1h-logoimg" src="/assets/logo-h96.webp" width="171" height="36" alt="HelpOne" decoding="async"/></a><ul class="h1h-menu"><li class="h1h-dd"><a class="h1h-top h1h-top--link" href="/product">Product</a><button type="button" class="h1h-top h1h-caret" aria-expanded="false" aria-controls="h1h-p-product" aria-label="Product menu"><svg aria-hidden="true" viewBox="0 0 12 12" width="10" height="10"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="h1h-panel h1h-panel--wide" id="h1h-p-product" hidden><a class="h1h-all" href="/product">Everything in HelpOne</a><a href="/volunteer-management">Volunteer Management</a><a href="/event-management">Event Management</a><a href="/fundraising">Fundraising</a><a href="/donors-and-contacts">Donors &amp; Contacts</a><a href="/participants">Participants</a><a href="/finances">Finances</a><a href="/memberships">Memberships</a><a href="/programs">Programs</a><a href="/hr-solutions">HR Solutions</a><a href="/policies-and-procedures">Policies &amp; Procedures</a><a href="/training-tracking">Training Tracking</a><a href="/board-management">Board Management</a><a href="/it-asset-tracking-management">IT &amp; Operations</a><a href="/my-helpone">My HelpOne</a><a href="/admin">Admin</a></div></li><li><a class="h1h-top" href="/pricing">Pricing</a></li><li class="h1h-dd"><button type="button" class="h1h-top" aria-expanded="false" aria-controls="h1h-p-who">Who it&#x27;s for<svg aria-hidden="true" viewBox="0 0 12 12" width="10" height="10"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="h1h-panel" id="h1h-p-who" hidden><a href="/small-nonprofits">Small Nonprofits</a><a href="/faith-communities">Faith Communities</a><a href="/schools-youth">Schools &amp; Youth</a><a href="/animal-rescues">Animal Rescues</a><a href="/arts-culture">Arts &amp; Culture</a><a href="/community-groups">Community Groups</a><a href="/environmental-causes">Environmental Causes</a><a href="/nycon">NYCON Members</a><a href="/white-label">Networks &amp; associations</a></div></li><li class="h1h-dd"><button type="button" class="h1h-top" aria-expanded="false" aria-controls="h1h-p-give">Give<svg aria-hidden="true" viewBox="0 0 12 12" width="10" height="10"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="h1h-panel" id="h1h-p-give" hidden><a href="/philanthropy">Philanthropy</a><a href="/gives">HelpOne Gives</a></div></li><li class="h1h-dd"><button type="button" class="h1h-top" aria-expanded="false" aria-controls="h1h-p-help">Help<svg aria-hidden="true" viewBox="0 0 12 12" width="10" height="10"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="h1h-panel" id="h1h-p-help" hidden><a href="/getting-started">Getting Started</a><a href="https://helpone.knowledgeowl.com/help" target="_blank" rel="noopener">Help center</a><a href="/faq">FAQ</a><a href="/contact-us">Contact us</a></div></li></ul><div class="h1h-right"><a class="h1h-login" href="https://app.helponesoftware.com">Log in</a><a class="h1h-trial" href="https://app.helponesoftware.com/demo">Start free trial</a></div><button type="button" class="h1h-burger" aria-expanded="false" aria-controls="h1h-drawer" aria-label="Open menu"><span></span><span></span><span></span></button></div><div class="h1h-drawer" id="h1h-drawer" hidden><details class="h1h-grp"><summary>Product</summary><div><a href="/product">Everything in HelpOne</a><a href="/volunteer-management">Volunteer Management</a><a href="/event-management">Event Management</a><a href="/fundraising">Fundraising</a><a href="/donors-and-contacts">Donors &amp; Contacts</a><a href="/participants">Participants</a><a href="/finances">Finances</a><a href="/memberships">Memberships</a><a href="/programs">Programs</a><a href="/hr-solutions">HR Solutions</a><a href="/policies-and-procedures">Policies &amp; Procedures</a><a href="/training-tracking">Training Tracking</a><a href="/board-management">Board Management</a><a href="/it-asset-tracking-management">IT &amp; Operations</a><a href="/my-helpone">My HelpOne</a><a href="/admin">Admin</a></div></details><a class="h1h-dlink" href="/pricing">Pricing</a><details class="h1h-grp"><summary>Who it&#x27;s for</summary><div><a href="/small-nonprofits">Small Nonprofits</a><a href="/faith-communities">Faith Communities</a><a href="/schools-youth">Schools &amp; Youth</a><a href="/animal-rescues">Animal Rescues</a><a href="/arts-culture">Arts &amp; Culture</a><a href="/community-groups">Community Groups</a><a href="/environmental-causes">Environmental Causes</a><a href="/nycon">NYCON Members</a><a href="/white-label">Networks &amp; associations</a></div></details><details class="h1h-grp"><summary>Give</summary><div><a href="/philanthropy">Philanthropy</a><a href="/gives">HelpOne Gives</a></div></details><details class="h1h-grp"><summary>Help</summary><div><a href="/getting-started">Getting Started</a><a href="https://helpone.knowledgeowl.com/help" target="_blank" rel="noopener">Help center</a><a href="/faq">FAQ</a><a href="/contact-us">Contact us</a></div></details><a class="h1h-dlink" href="https://app.helponesoftware.com">Log in</a><a class="h1h-dcta" href="https://app.helponesoftware.com/demo">Start free trial</a><a class="h1h-dcta h1h-dcta--ghost" href="/contact-us">Book a demo</a></div></nav>
+    <div id="mobile-backdrop" class="mobile-backdrop" onclick="closeMobileMenu()"></div>
+    
+
+    <div id="mobile-backdrop" class="mobile-backdrop" onclick="closeMobileMenu()"></div>
+
+        <!-- HERO -->
+    <section class="hero-bg h1ad-hero h1sw-hero">
+        <div class="absolute inset-0 opacity-[0.07]" style="background-image:radial-gradient(circle at 20% 20%, #00E6C3 0%, transparent 40%), radial-gradient(circle at 80% 60%, #3B82F6 0%, transparent 35%);"></div>
+        <div class="h1ad-wrap" style="position:relative;z-index:10">
+            <p class="h1ad-eyebrow">Switch to HelpOne</p>
+            <h1 class="heading-font">Switching software shouldn&#x27;t feel like starting over.</h1>
+            <p class="h1ad-sub">Years of donors, gifts, volunteers and members are sitting in the tools you use now, and in spreadsheets. The worry isn&#x27;t the new software. It&#x27;s losing records on the way over, and spending your evenings typing it all in yourself.</p>
+            <p class="h1ad-fix">HelpOne brings your data over for you. <span>You see what comes in before anything is saved.</span></p>
+            <div class="h1b-btns"><a class="h1b-btn h1b-btn--primary" href="https://app.helponesoftware.com/demo">Start free trial</a><a class="h1b-btn h1b-btn--ghost" href="#how-it-works">See how it works</a></div>
+            <p class="h1ad-small">14-day free trial. No card needed.</p>
+        </div>
+    </section>
+
+    <!-- THE HARD PART -->
+    <section class="h1ad-sec" id="the-hard-part" style="background:#0A1428">
+        <div class="h1ad-wrap">
+            <div class="h1ad-head"><p class="h1ad-eyebrow">The hard part</p><h2 class="heading-font">Why switching feels so heavy</h2><p>It&#x27;s rarely the software. It&#x27;s everything you&#x27;d have to carry over by hand.</p></div>
+            <div class="h1sw-pains">
+                <div class="h1ad-q"><h3 class="heading-font">Your data is stuck</h3><p>Donors in one tool, gifts in another, volunteers in a third. Getting it all out feels like a project of its own.</p></div>
+                <div class="h1ad-q"><h3 class="heading-font">The spreadsheets</h3><p>Exports you downloaded months ago, columns that don&#x27;t line up, and a few versions nobody is sure about.</p></div>
+                <div class="h1ad-q"><h3 class="heading-font">The fear of losing records</h3><p>Years of giving history and volunteer hours. If something goes missing in the move, who would even notice?</p></div>
+                <div class="h1ad-q"><h3 class="heading-font">Doing it all yourself</h3><p>Nights and weekends spent copying and pasting, when that time belongs to your mission.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS: 1 -->
+    <section class="h1ad-sec h1ad-sec--alt" id="how-it-works">
+        <div class="h1ad-wrap">
+            <div class="h1ad-head h1sw-head--tight"><p class="h1ad-eyebrow">How it works</p><h2 class="heading-font">A few taps, and you see everything first</h2><p>The one-click import walks you through it, one step at a time.</p></div>
+            <div class="h1ad-row">
+                <div class="h1ad-vis"><figure class="h1shot h1shot--wide" data-full-alt="Bring your data over: every tool you use now, grouped by module, one tap to connect or upload (Riverbend Food Pantry, fictional).">
+  <div class="h1shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+  <img src="/assets/product-shots/migration-hub-1440.webp" srcset="/assets/product-shots/migration-hub-960.webp 960w, /assets/product-shots/migration-hub-1440.webp 1440w" sizes="(min-width:1024px) 680px, 100vw" width="1440" height="1000" loading="lazy" decoding="async" alt="Bring your data over: every tool you use now, grouped by module, one tap to connect or upload (Riverbend Food Pantry, fictional)."/>
+  <figcaption>Bring your data over: every tool you use now, grouped by module.</figcaption>
+</figure></div>
+                <div class="h1ad-cards">
+                    <div class="h1ad-card h1sw-step"><div class="h1sw-num" aria-hidden="true">1</div><h3 class="heading-font">Tap the tool you use now</h3><p>Open Import data and tap the tool you already use. Every tool is grouped by what it does: donors, online giving, volunteers, events, memberships, email and forms, and staff.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS: 2 -->
+    <section class="h1ad-sec h1ad-sec--alt">
+        <div class="h1ad-wrap">
+            <div class="h1ad-row h1ad-row--flip">
+                <div class="h1ad-vis"><figure class="h1shot h1shot--wide" data-full-alt="Paste the key and press Connect and look. Nothing is saved yet.">
+  <div class="h1shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+  <img src="/assets/product-shots/migration-connect-pasted-1440.webp" srcset="/assets/product-shots/migration-connect-pasted-960.webp 960w, /assets/product-shots/migration-connect-pasted-1440.webp 1440w" sizes="(min-width:1024px) 680px, 100vw" width="1440" height="1000" loading="lazy" decoding="async" alt="Paste the key and press Connect and look. Nothing is saved yet."/>
+  <figcaption>Paste the key and press Connect and look. Nothing is saved yet.</figcaption>
+</figure></div>
+                <div class="h1ad-cards">
+                    <div class="h1ad-card h1sw-step"><div class="h1sw-num" aria-hidden="true">2</div><h3 class="heading-font">Paste a read-only key, or drop in the export file</h3><p>Connect with a key that only reads from your old tool, or upload the export file that tool already gives you. Three short steps, and HelpOne shows you where to find the key or the file.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS: 3 -->
+    <section class="h1ad-sec h1ad-sec--alt">
+        <div class="h1ad-wrap">
+            <div class="h1ad-row">
+                <div class="h1ad-vis"><figure class="h1shot h1shot--wide" data-full-alt="Preview before anything is saved: 148 new contacts and 305 gifts, with sample rows.">
+  <div class="h1shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+  <img src="/assets/product-shots/migration-preview-1440.webp" srcset="/assets/product-shots/migration-preview-960.webp 960w, /assets/product-shots/migration-preview-1440.webp 1440w" sizes="(min-width:1024px) 680px, 100vw" width="1440" height="1000" loading="lazy" decoding="async" alt="Preview before anything is saved: 148 new contacts and 305 gifts, with sample rows."/>
+  <figcaption>Preview before anything is saved: counts and sample rows.</figcaption>
+</figure></div>
+                <div class="h1ad-cards">
+                    <div class="h1ad-card h1sw-step"><div class="h1sw-num" aria-hidden="true">3</div><h3 class="heading-font">Look before anything is saved</h3><p>HelpOne shows a preview with counts and sample rows, so you can check it&#x27;s the right data before anything is saved.</p></div>
+                    <div class="h1ad-card h1sw-step"><div class="h1sw-num" aria-hidden="true">4</div><h3 class="heading-font">Press &ldquo;Bring it in&rdquo;</h3><p>Happy with the preview? Press Bring it in, and your records come over.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS: undo, check for new -->
+    <section class="h1ad-sec h1ad-sec--alt">
+        <div class="h1ad-wrap">
+            <div class="h1ad-row h1ad-row--flip">
+                <div class="h1ad-vis"><figure class="h1shot h1shot--wide" data-full-alt="Done: brought in 148 contacts and 305 gifts, with Undo this import and Check for new.">
+  <div class="h1shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+  <img src="/assets/product-shots/migration-done-1440.webp" srcset="/assets/product-shots/migration-done-960.webp 960w, /assets/product-shots/migration-done-1440.webp 1440w" sizes="(min-width:1024px) 680px, 100vw" width="1440" height="1000" loading="lazy" decoding="async" alt="Done: brought in 148 contacts and 305 gifts, with Undo this import and Check for new."/>
+  <figcaption>Done, with Undo this import and Check for new.</figcaption>
+</figure></div>
+                <div class="h1ad-cards">
+                    <div class="h1ad-lead"><h2 class="heading-font">Change your mind? Undo it.</h2><p>You stay in control after the import, too.</p></div>
+                    <div class="h1ad-card"><h3 class="heading-font">Undo this import</h3><p>Imports through the one-click import can be undone. If something doesn&#x27;t look right, press Undo this import and it&#x27;s like it never happened.</p></div>
+                    <div class="h1ad-card"><h3 class="heading-font">Check for new</h3><p>Still using your old tool for a while? Press Check for new and HelpOne picks up only the new records since last time.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXCEL AND CSV -->
+    <section class="h1ad-sec" id="excel-csv" style="background:#0A1428">
+        <div class="h1ad-wrap">
+            <div class="h1ad-row">
+                <div class="h1ad-vis"><figure class="h1shot h1shot--wide" data-full-alt="The export is recognized and every column is matched for you before saving.">
+  <div class="h1shot-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+  <img src="/assets/product-shots/migration-mapped-1440.webp" srcset="/assets/product-shots/migration-mapped-960.webp 960w, /assets/product-shots/migration-mapped-1440.webp 1440w" sizes="(min-width:1024px) 680px, 100vw" width="1440" height="1000" loading="lazy" decoding="async" alt="The export is recognized and every column is matched for you before saving."/>
+  <figcaption>The export is recognized and every column is matched for you before saving.</figcaption>
+</figure></div>
+                <div class="h1ad-cards">
+                    <div class="h1ad-lead"><p class="h1ad-eyebrow">Excel and CSV</p><h2 class="heading-font">Spreadsheets welcome</h2><p>No key, no export from a named tool? Bring the spreadsheet.</p></div>
+                    <div class="h1ad-card"><h3 class="heading-font">Columns match automatically</h3><p>Drop in an Excel or CSV file, or paste the sheet. HelpOne matches the columns for you, and you can change a match before saving.</p></div>
+                    <div class="h1ad-card"><h3 class="heading-font">Same preview, same undo</h3><p>You see the counts and sample rows first, and you can undo it afterward.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section class="h1ad-sec h1ad-sec--alt" id="tools">
+        <div class="h1ad-wrap">
+            <div class="h1ad-head"><p class="h1ad-eyebrow">Tools you can bring data from</p><h2 class="heading-font">Bring it over from the tools you already use</h2><p>Some tools connect with a read-only key. Others work by export file. Either way, you see the preview before anything is saved.</p></div>
+            <div class="h1sw-tools">
+                <div class="h1sw-mod"><h3 class="heading-font">Donors</h3><ul>
+                    <li><span>Bloomerang</span><em>Connect with a read-only key</em></li>
+                    <li><span>Little Green Light</span><em>Connect with a read-only key</em></li>
+                    <li><span>Neon CRM</span><em>Connect with a read-only key</em></li>
+                    <li><span>DonorPerfect</span><em>Connect with a read-only key</em></li>
+                    <li><span>Virtuous</span><em>Connect with a read-only key</em></li>
+                    <li><span>Salesforce</span><em class="h1sw-exp">By export file</em></li>
+                </ul></div>
+                <div class="h1sw-mod"><h3 class="heading-font">Online giving</h3><ul>
+                    <li><span>Zeffy</span><em>Connect with a read-only key</em></li>
+                    <li><span>Donorbox</span><em>Connect with a read-only key</em></li>
+                    <li><span>Givebutter</span><em>Connect with a read-only key</em></li>
+                    <li><span>Classy</span><em>Connect with a read-only key</em></li>
+                    <li><span>PayPal</span><em class="h1sw-exp">By export file</em></li>
+                    <li><span>Stripe</span><em class="h1sw-exp">By export file</em></li>
+                </ul></div>
+                <div class="h1sw-mod"><h3 class="heading-font">Volunteers</h3><ul>
+                    <li><span>VolunteerHub</span><em>Connect with a read-only key</em></li>
+                    <li><span>Galaxy Digital</span><em>Connect with a read-only key</em></li>
+                    <li><span>SignUpGenius</span><em>Connect with a read-only key</em></li>
+                    <li><span>Better Impact</span><em class="h1sw-exp">By export file</em></li>
+                </ul></div>
+                <div class="h1sw-mod"><h3 class="heading-font">Events</h3><ul>
+                    <li><span>Eventbrite</span><em>Connect with a read-only key</em></li>
+                </ul></div>
+                <div class="h1sw-mod"><h3 class="heading-font">Memberships</h3><ul>
+                    <li><span>Wild Apricot</span><em>Connect with a read-only key</em></li>
+                    <li><span>Neon</span><em>Connect with a read-only key</em></li>
+                    <li><span>Novi AMS</span><em>Connect with a read-only key</em></li>
+                    <li><span>MemberPress</span><em>Connect with a read-only key</em></li>
+                    <li><span>Little Green Light</span><em>Connect with a read-only key</em></li>
+                </ul></div>
+                <div class="h1sw-mod"><h3 class="heading-font">Email, forms and booking</h3><ul>
+                    <li><span>Mailchimp</span><em>Connect with a read-only key</em></li>
+                    <li><span>Jotform</span><em>Connect with a read-only key</em></li>
+                    <li><span>Calendly</span><em>Connect with a read-only key</em></li>
+                    <li><span>Constant Contact</span><em class="h1sw-exp">By export file</em></li>
+                    <li><span>Google Forms</span><em class="h1sw-exp">By export file</em></li>
+                </ul></div>
+                <div class="h1sw-mod"><h3 class="heading-font">Staff</h3><ul>
+                    <li><span>BambooHR</span><em>Connect with a read-only key</em></li>
+                </ul></div>
+                <div class="h1sw-mod h1sw-mod--any"><h3 class="heading-font">Anything else</h3><p>Any other Excel or CSV file works too.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHONE -->
+    <section class="h1ad-sec" id="phone" style="background:#0A1428">
+        <div class="h1ad-wrap">
+            <div class="h1ad-head"><p class="h1ad-eyebrow">On your phone</p><h2 class="heading-font">It works on your phone, too</h2><p>Tap your tool, paste the key or upload the file, check the preview and bring it in, all from your phone.</p></div>
+            <div class="h1ad-phones h1sw-phones">
+                <figure class="h1shot h1ad-phone-wrap h1sw-phone"><div class="h1ad-phone"><img src="/assets/product-shots/migration-phone-hub-780.webp" srcset="/assets/product-shots/migration-phone-hub-390.webp 390w, /assets/product-shots/migration-phone-hub-780.webp 780w" sizes="290px" width="780" height="1688" loading="lazy" decoding="async" alt="On a phone: the same tools in a two-column grid with swipeable module chips."/></div><figcaption>Tap the tool you use now.</figcaption></figure>
+                <figure class="h1shot h1ad-phone-wrap h1sw-phone"><div class="h1ad-phone"><img src="/assets/product-shots/migration-phone-connect-780.webp" srcset="/assets/product-shots/migration-phone-connect-390.webp 390w, /assets/product-shots/migration-phone-connect-780.webp 780w" sizes="290px" width="780" height="1688" loading="lazy" decoding="async" alt="On a phone: the connect sheet slides up with three steps and one key box."/></div><figcaption>Paste a read-only key.</figcaption></figure>
+                <figure class="h1shot h1ad-phone-wrap h1sw-phone"><div class="h1ad-phone"><img src="/assets/product-shots/migration-phone-preview-780.webp" srcset="/assets/product-shots/migration-phone-preview-390.webp 390w, /assets/product-shots/migration-phone-preview-780.webp 780w" sizes="290px" width="780" height="1688" loading="lazy" decoding="async" alt="On a phone: preview counts and sample rows before saving."/></div><figcaption>Check the preview before saving.</figcaption></figure>
+                <figure class="h1shot h1ad-phone-wrap h1sw-phone"><div class="h1ad-phone"><img src="/assets/product-shots/migration-phone-done-780.webp" srcset="/assets/product-shots/migration-phone-done-390.webp 390w, /assets/product-shots/migration-phone-done-780.webp 780w" sizes="290px" width="780" height="1688" loading="lazy" decoding="async" alt="On a phone: Done, brought in 148 contacts and 305 gifts, with Undo."/></div><figcaption>Done, with Undo this import.</figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMISE -->
+    <section class="h1ad-sec h1ad-sec--alt" id="promise">
+        <div class="h1ad-wrap">
+            <div class="h1ad-head"><p class="h1ad-eyebrow">Our promise</p><h2 class="heading-font">You won&#x27;t do this alone</h2></div>
+            <div class="h1ad-qs">
+                <div class="h1ad-q"><h3 class="heading-font">We&#x27;ll move it in for you</h3><p>We&#x27;ll move your data into HelpOne for you ourselves.</p></div>
+                <div class="h1ad-q"><h3 class="heading-font">Keep what you use now</h3><p>You can run HelpOne alongside what you use now, for as long as you like.</p></div>
+                <div class="h1ad-q"><h3 class="heading-font">If it doesn&#x27;t work out</h3><p>If it doesn&#x27;t work out, we&#x27;ll personally oversee your export, so your records leave with you.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="h1ad-sec" id="questions" style="background:#0A1428">
+        <div class="h1ad-wrap">
+            <div class="h1ad-head h1sw-head--tight"><p class="h1ad-eyebrow">Questions</p><h2 class="heading-font">A few things people ask</h2></div>
+            <div class="h1sw-faq">
+                <details open><summary>How much can one import bring in?</summary><p>One import pulls up to 5,000 rows per data type, like contacts or gifts. If you have more, bring it over in more than one import, or ask us and we&#x27;ll help.</p></details>
+                <details><summary>Can I undo an import?</summary><p>Imports through the one-click import can be undone with Undo this import. Older CRM sync imports can&#x27;t be undone yet.</p></details>
+                <details><summary>Will anything be saved before I see it?</summary><p>No. You see a preview with counts and sample rows first. Nothing is saved until you press Bring it in.</p></details>
+                <details><summary>What if my tool isn&#x27;t on the list?</summary><p>Any other Excel or CSV file works too. Upload it or paste the sheet, and HelpOne matches the columns for you.</p></details>
+                <details><summary>Can I keep using my old tool for a while?</summary><p>Yes. You can run HelpOne alongside what you use now, and Check for new picks up only the new records since last time.</p></details>
+                <details><summary>Who can help me?</summary><p>We will. Email <a href="mailto:hello@helponesoftware.com">hello@helponesoftware.com</a> and we&#x27;ll move your data in for you ourselves.</p></details>
+            </div>
+        </div>
+    </section>
+
+<section class="h1b-sec h1b-sec--dark" data-h1="trial"><div class="h1b-wrap"><div class="h1b-trial"><p class="h1b-eyebrow">One plan. Every module.</p><h2 class="h1b-h2">Try every module free for 14 days</h2><div data-h1price><div class="h1b-toggle" role="group" aria-label="Billing period"><button type="button" data-period="monthly" aria-pressed="true">Monthly</button><button type="button" data-period="yearly" aria-pressed="false">Yearly <span>two months free</span></button></div><div class="h1b-price" data-h1amt>$299<small>/month</small></div><p class="h1b-price-sub" data-h1alt>or $2,990/year (two months free)</p><p class="h1b-yearly-note">Choose yearly at checkout or when your trial ends.</p><p class="h1b-cancel-note" data-h1="cancel-line">No contracts. Cancel anytime in two clicks, and take your data with you.</p></div><p class="h1b-note">14-day free trial. No card. When it ends, everything is saved and read-only until you choose a plan.</p><div class="h1b-btns"><a class="h1b-btn h1b-btn--primary" href="https://app.helponesoftware.com/demo">Start free trial</a><a class="h1b-btn h1b-btn--ghost" href="/contact-us">Book a demo</a></div></div></div></section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-20">
+        <div class="max-w-screen-2xl mx-auto px-6">
+            <div class="grid md:grid-cols-5 gap-12">
+                <div>
+                    <a href="/" class="flex items-center mb-6 [text-decoration:none]">
+                        <img src="/assets/logo-06-480.webp" alt="HelpOne Logo" class="h-16 w-auto object-contain" width="160" height="64">
+                    </a>
+                    <p class="text-white/60 text-sm">All-in-one nonprofit software.</p><p class="h1f-trust">AES-256 encryption · GDPR-aligned · Built only for nonprofits</p><div class="mt-6 flex items-center gap-4"><a href="https://www.youtube.com/@HelpOneSoftware" target="_blank" rel="noopener noreferrer" aria-label="HelpOne on YouTube" class="text-white/60 hover:text-[#00E6C3] transition-colors text-xl"><i class="fab fa-youtube" aria-hidden="true"></i></a><a href="https://www.linkedin.com/company/helpone-software" target="_blank" rel="noopener noreferrer" aria-label="HelpOne on LinkedIn" class="text-white/60 hover:text-[#00E6C3] transition-colors text-xl"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a><a href="https://www.instagram.com/helponesoftware/" target="_blank" rel="noopener noreferrer" aria-label="HelpOne on Instagram" class="text-white/60 hover:text-[#00E6C3] transition-colors text-xl"><svg aria-hidden="true" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" style="display:inline-block;vertical-align:-0.125em"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a></div><div class="mt-8 text-xs text-white/40">© 2026 HelpOne Software, LLC</div>
+                </div>
+                <div>
+                    <div class="font-medium mb-6 text-[#00E6C3]">Platform</div>
+                    <div class="space-y-3 text-sm text-white/70">
+                        <a href="/volunteer-management" class="block hover:text-white">Volunteer Management</a>
+                        <a href="/event-management" class="block hover:text-white">Event Management</a>
+                        <a href="/fundraising" class="block hover:text-white">Fundraising</a>
+                        <a href="/board-management" class="block hover:text-white">Board Management</a>
+                        <a href="/participants" class="block hover:text-white">Participants</a>
+                        <a href="/donors-and-contacts" class="block hover:text-white">Donors &amp; Contacts</a>
+                        <a href="/finances" class="block hover:text-white">Finances</a>
+                        <a href="/memberships" class="block hover:text-white">Memberships</a><a href="/programs" class="block hover:text-white">Programs</a><a href="/insight" class="block hover:text-white">Insight</a><a href="/connections" class="block hover:text-white">Connections</a>
+                        <a href="/hr-solutions" class="block hover:text-white">HR Solutions</a>
+                        <a href="/policies-and-procedures" class="block hover:text-white">Policies &amp; Procedures</a>
+                        <a href="/training-tracking" class="block hover:text-white">Training Tracking</a>
+                        <a href="/payments" class="block hover:text-white">Payments</a>
+                        <a href="/switching-to-helpone-payments" class="block hover:text-white">Switching to HelpOne Payments</a>
+                        <a href="/getting-started" class="block hover:text-white">Getting Started</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="font-medium mb-6 text-[#00E6C3]">Who It's For</div>
+                    <div class="space-y-3 text-sm text-white/70">
+                        <a href="/faith-communities" class="block hover:text-white">Faith Communities</a>
+                        <a href="/schools-youth" class="block hover:text-white">Schools &amp; Youth</a>
+                        <a href="/animal-rescues" class="block hover:text-white">Animal Rescues</a>
+                        <a href="/arts-culture" class="block hover:text-white">Arts &amp; Culture</a>
+                        <a href="/community-groups" class="block hover:text-white">Community Groups</a>
+                        <a href="/small-nonprofits" class="block hover:text-white">Small Nonprofits</a>
+                        <a href="/environmental-causes" class="block hover:text-white">Environmental Causes</a>
+                        <a href="/nycon" class="block hover:text-white">NYCON Members</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="font-medium mb-6 text-[#00E6C3]">Company | Resources</div>
+                    <div class="space-y-3 text-sm text-white/70">
+                        <a href="/getting-started" class="block hover:text-white">Getting Started</a>
+                        <a href="/switch-to-helpone" class="block hover:text-white">Switch to HelpOne</a>
+                        <a href="https://helpone.knowledgeowl.com/help" target="_blank" rel="noopener noreferrer" class="block hover:text-white">Knowledge Base <i class="fas fa-external-link-alt text-xs text-white/40"></i></a>
+                        <a href="/faq" class="block hover:text-white">FAQs</a>
+                        <a href="/about-us" class="block hover:text-white">About Us</a>
+                        <a href="/compare" class="block hover:text-white">Compare</a><a href="/helpone-vs-bloomerang" class="block hover:text-white">HelpOne vs Bloomerang</a><a href="/bloomerang-alternative" class="block hover:text-white">Bloomerang Alternative</a><a href="/neon-crm-alternative" class="block hover:text-white">Neon CRM Alternative</a><a href="/little-green-light-alternative" class="block hover:text-white">Little Green Light Alternative</a><a href="/salesforce-nonprofit-alternative" class="block hover:text-white">Salesforce Nonprofit Alternative</a><a href="/best-donor-management-software-small-nonprofits" class="block hover:text-white">Donor Software Buyer&#x27;s Guide</a><a href="/virtuous-alternative" class="block hover:text-white">Virtuous Alternative</a><a href="/best-volunteer-management-software-nonprofits" class="block hover:text-white">Volunteer Software Guide</a><a href="/wild-apricot-alternative" class="block hover:text-white">Wild Apricot Alternative</a><a href="/signupgenius-alternative" class="block hover:text-white">SignUpGenius Alternative</a><a href="/calculator" class="block hover:text-white">Savings Calculator</a>
+                        <a href="/partners" class="block hover:text-white">Partners</a><a href="/philanthropy" class="block hover:text-white">HelpOne for Philanthropy</a><a href="/gives" class="block hover:text-white">HelpOne Gives</a>
+                        <a href="/white-label" class="block hover:text-white">White label</a>
+                        <a href="/affiliations" class="block hover:text-white">Affiliations</a>
+                        <a href="/security" class="block hover:text-white">Security</a>
+                        <a href="/terms-and-conditions" class="block hover:text-white">Terms &amp; Conditions</a>
+                        <a href="/privacy-policy" class="block hover:text-white">Privacy Policy</a>
+                        <a href="/sms-terms" class="block hover:text-white">SMS Terms</a>
+                        <a href="/contact-us" class="block hover:text-white">Contact Us</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="font-medium mb-6 text-[#00E6C3]">Get in touch</div>
+                    <a href="mailto:hello@helponesoftware.com" class="text-sm text-white/70 hover:text-[#00E6C3] transition-colors mb-6 block [text-decoration:none]">hello@helponesoftware.com</a>
+                    <a href="/contact-us" class="block w-full py-4 text-center border border-white/30 hover:bg-white/10 rounded-2xl text-sm font-medium text-white transition-colors [text-decoration:none]">Book a demo</a><a href="https://app.helponesoftware.com/demo" class="block w-full py-4 text-center rounded-2xl text-sm font-semibold [text-decoration:none]" style="margin-top:12px;background:#00E6C3;color:#0A1428">Start free trial</a><a href="https://app.helponesoftware.com" class="block text-center text-sm text-white/70 hover:text-[#00E6C3]" style="margin-top:14px">Log in</a>
+                </div>
+            </div>
+        <div style="margin-top:56px;padding-top:32px;border-top:1px solid rgba(255,255,255,.1)">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px">
+                <p style="margin:0;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.4)">Member of</p>
+                <a href="https://www.nonprofitnewyork.org" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;min-width:0">
+                    <img src="/assets/affiliations/npny-business-member-white.webp" alt="Nonprofit New York Business Member" width="1200" height="243" loading="lazy" decoding="async" style="height:40px;width:auto;max-width:min(260px,100%);object-fit:contain;opacity:.9"/>
+                </a>
+            </div>
+        </div>
+</div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileBackdrop = document.getElementById('mobile-backdrop');
+
+        function openMobileMenu() {
+            mobileMenu.classList.add('show');
+            mobileBackdrop.classList.add('show');
+        }
+        function closeMobileMenu() {
+            mobileMenu.classList.remove('show');
+            mobileBackdrop.classList.remove('show');
+        }
+        if (hamburger) hamburger.addEventListener('click', openMobileMenu);
+        mobileBackdrop.addEventListener('click', closeMobileMenu);
+    </script>
+<script src="/assets/js/product-shots.js" defer></script><script src="/assets/js/shot-lightbox.js?v=2" defer></script><script src="/assets/js/static-runtime.js?v=1" defer></script><script src="/assets/js/site-header.js?v=2" defer></script></body>
+</html>
