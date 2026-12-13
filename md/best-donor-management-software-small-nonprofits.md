@@ -7,7 +7,7 @@ Buyer's guide
 # Best donor management software
 for small nonprofits (2026).
 
-A plain guide for small teams. What to look for, a checklist to use on any demo, and what seven well-known options cost at three sizes, wherever the company publishes a price, using each company's own pages. HelpOne is one of the seven, and we say where it fits and where it doesn't.
+A plain guide for small teams. What to look for, a checklist to use on any demo, and what seven well-known options cost at three sizes, wherever the company publishes a price, using each company's own pages. HelpOne is one of the seven, and we say where it fits.
 
 Last updated: December 2026
 
@@ -129,9 +129,9 @@ Three example sizes: a small team with about 1,000 records and 3 users, a growin
 
 You run volunteers, events, staff, a board and the books as well as fundraising, and you would rather have one login and one price. It covers donor records, gifts, pledges, auctions, sponsorships and giving statements, volunteer sign-up with waivers and shifts, events with free RSVPs and QR codes, nonprofit financial statements, Form 990 and CHAR500 auto-filled, board portal and votes, and HR onboarding with e-sign.
 
-### Look elsewhere if…
+### Who HelpOne is built for
 
-You only need a donor database and want the lowest monthly price, or you need specialist fundraising tools such as peer-to-peer campaigns or predictive donor insights. Little Green Light starts lower than HelpOne, and Bloomerang, Neon CRM and Virtuous list specialist fundraising features.
+Small and mid-size nonprofits that run donors along with volunteers, members and events, and want one login and one price. HelpOne is $299/month or $2,990/year with every module and unlimited users, and the first 60 days are free with no card.
 
 If you pay for separate tools for donors, volunteers, events, HR, board and accounting, the total is about $1,500 a month on average (our estimate; yours will differ). Add up your own list and compare it with $299/month. For a closer look at one option, see [HelpOne vs Bloomerang](https://www.helponesoftware.com/helpone-vs-bloomerang), the [Neon CRM alternative](https://www.helponesoftware.com/neon-crm-alternative), [Little Green Light alternative](https://www.helponesoftware.com/little-green-light-alternative) and [Salesforce nonprofit alternative](https://www.helponesoftware.com/salesforce-nonprofit-alternative) pages, or the [full comparison](https://www.helponesoftware.com/compare).
 
@@ -164,9 +164,9 @@ Published starting prices for donor databases run from about $45 to $125 a month
 
 If fundraising is your main job and you already have good tools for everything else, a donor CRM may be all you need. If you also run volunteers, events, staff, a board and the books, an all-in-one system can mean fewer logins, no duplicate records and one bill. HelpOne is built for the second case.
 
-**Is HelpOne the best choice for every small nonprofit?**
+**Which small nonprofits is HelpOne built for?**
 
-No. If you only need a donor database and want the lowest price, Little Green Light starts lower. If you want a donor CRM with deep fundraising tools such as peer-to-peer campaigns or predictive insights, look closely at Bloomerang, Neon CRM or Virtuous. HelpOne fits best when you want donors, volunteers, events, HR, finances and your board in one login at one price.
+HelpOne is built for small nonprofits that want donors, volunteers, events, HR, finances and your board in one login at one price.
 
 **What does HelpOne cost?**
 
