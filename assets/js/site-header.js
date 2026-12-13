@@ -97,7 +97,7 @@
     if (document.querySelector(".h1mbar")) return;
     mbar = document.createElement("div");
     mbar.className = "h1mbar";
-    mbar.innerHTML = '<span>14 days free. No card.</span><a href="' + TRIAL + '">Start free trial</a>';
+    mbar.innerHTML = '<span>Free for 60 days. No card.</span><a href="' + TRIAL + '">Start free trial</a>';
     document.body.appendChild(mbar);
     var f = document.querySelector("footer");
     if (f && "IntersectionObserver" in window) new IntersectionObserver(function (en) { footVisible = en[0].isIntersecting; bar(); }).observe(f);
