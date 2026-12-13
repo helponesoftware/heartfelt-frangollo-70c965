@@ -885,7 +885,7 @@ Each organization's data is walled off at the database level with row-level secu
 
 Is HelpOne compliant with IRS Form 990?
 
-Yes – auto-track volunteer hours, donations, and in-kind contributions. Generate audit-ready reports that map directly to IRS Form 990 line items.
+HelpOne builds 990-ready reports straight from your books, including Schedule B and functional expenses built automatically, plus volunteer hours, donations and in-kind gifts. Your organization or its accountant prepares, signs and files the return.
 
 Do you have a data breach plan?
 
@@ -1495,7 +1495,7 @@ Outcome: Audit-ready compliance.
 
 Every hour is automatically valued (customizable rate) and ready for Form 990 and P&L. One-click export. No spreadsheets.
 
-Outcome: Hours that file themselves.
+Outcome: Hours ready for your 990 reports.
 
 Verified volunteer hours and their estimated value, ready for Form 990 and grant reports.
 
@@ -2358,7 +2358,7 @@ Finances • Part of HelpOne
 # Nonprofit Finances,
 Rebuilt for Clarity.
 
-Nonprofit-specific chart of accounts. Real-time P&L. GAAP-ready statements under ASC 958. Fund accounting, accruals and a locked, audited ledger. Auto 990/CHAR500. Restricted funds tracking. Unlimited transactions and deep integrations, all in one login.
+Nonprofit-specific chart of accounts. Real-time P&L. GAAP-ready statements under ASC 958. Fund accounting, accruals and a locked, audited ledger. 990-ready statements and schedules for your accountant. Restricted funds tracking. Unlimited transactions and deep integrations, all in one login.
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
@@ -2382,9 +2382,9 @@ HelpOne Finances gives you the nonprofit reports: gifts with benefits, Schedule 
 
 No transaction caps. No per-record fees. No vendor limits. Ever.
 
-### AUTO 990 & CHAR500
+### 990-READY REPORTS
 
-One-click, auto-populated reports from the same GAAP-ready books.
+Schedule B and functional expenses built automatically, from the same GAAP-ready books.
 
 ## Core Features. Pure Clarity.
 
@@ -2412,9 +2412,9 @@ Outcome: Proper accounting without the headache.
 
 ### Compliance & Reporting
 
-Pre-built templates for IRS Form 990, 990-T, CHAR500. Auto-population, easy customization, and QuickBooks-ready exports.
+990-ready reports and schedules for your accountant, built from your books, including Schedule B and functional expenses, plus Excel and PDF exports.
 
-Outcome: Stress-free audits and filings.
+Outcome: Hand your accountant the statements and schedules the 990 needs, straight from your books.
 
 💰
 
@@ -3493,7 +3493,7 @@ Still choosing? Read the [buyer's guide to donor management software for small n
 | Donor CRM / retention | Yes (contacts & fundraising) | Strength | No | Limited / via integrations |
 | Volunteer scheduling | Yes | Module | No | Strength |
 | Events & registration | Yes | With fundraising tools | No | Volunteer events focus |
-| Bookkeeping / GL depth | GAAP-ready ASC 958 statements, fund accounting + 990/CHAR500 | Not a GL | Strength | No |
+| Bookkeeping / GL depth | GAAP-ready ASC 958 statements, fund accounting + 990-ready reports | Not a GL | Strength | No |
 | Policies & HR/training | Yes | No | No | No |
 | One login for ops | Yes | CRM-centric | Finance-centric | Volunteer-centric |
 

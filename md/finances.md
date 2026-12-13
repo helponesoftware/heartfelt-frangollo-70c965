@@ -7,7 +7,7 @@ Finances • Part of HelpOne
 # Nonprofit Finances,
 Rebuilt for Clarity.
 
-Nonprofit-specific chart of accounts. Real-time P&L. GAAP-ready statements under ASC 958. Fund accounting, accruals and a locked, audited ledger. Auto 990/CHAR500. Restricted funds tracking. Unlimited transactions and deep integrations, all in one login.
+Nonprofit-specific chart of accounts. Real-time P&L. GAAP-ready statements under ASC 958. Fund accounting, accruals and a locked, audited ledger. 990-ready statements and schedules for your accountant. Restricted funds tracking. Unlimited transactions and deep integrations, all in one login.
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
@@ -31,9 +31,9 @@ HelpOne Finances gives you the nonprofit reports: gifts with benefits, Schedule 
 
 No transaction caps. No per-record fees. No vendor limits. Ever.
 
-### AUTO 990 & CHAR500
+### 990-READY REPORTS
 
-One-click, auto-populated reports from the same GAAP-ready books.
+Schedule B and functional expenses built automatically, from the same GAAP-ready books.
 
 ## Core Features. Pure Clarity.
 
@@ -61,9 +61,9 @@ Outcome: Proper accounting without the headache.
 
 ### Compliance & Reporting
 
-Pre-built templates for IRS Form 990, 990-T, CHAR500. Auto-population, easy customization, and QuickBooks-ready exports.
+990-ready reports and schedules for your accountant, built from your books, including Schedule B and functional expenses, plus Excel and PDF exports.
 
-Outcome: Stress-free audits and filings.
+Outcome: Hand your accountant the statements and schedules the 990 needs, straight from your books.
 
 💰
 

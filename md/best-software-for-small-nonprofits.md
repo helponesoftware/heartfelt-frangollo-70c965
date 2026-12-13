@@ -47,7 +47,7 @@ Try it with your own work before you pay. HelpOne gives you 60 days, every modul
 | --- | --- |
 | **Volunteers and members** | Volunteer sign-up, shifts and self check-in, plus membership levels, a join page and renewals. |
 | **Donors and events** | Donation pages, emailed receipts and donor history, plus event RSVPs. |
-| **Finances and board** | Nonprofit financial statements, an auto-filled Form 990, and Insight board reports with a one-click board package. |
+| **Finances and board** | Nonprofit financial statements, 990-ready reports, and Insight board reports with a one-click board package. |
 | **Moving in** | Edward moves your data in, even during your free trial, and you can download all your data anytime. |
 | **One price** | $299 a month or $2,990 a year with every module and unlimited users. 60-day free trial, no card needed. |
 

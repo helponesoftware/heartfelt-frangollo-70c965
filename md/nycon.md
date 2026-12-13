@@ -45,7 +45,7 @@ Free RSVPs with QR codes. Tickets and gifts land in each person's giving history
 
 Finances
 
-GAAP-ready nonprofit statements under ASC 958, with fund accounting and restricted funds. Form 990 and CHAR500 are auto-filled. Export to Excel or PDF.
+GAAP-ready nonprofit statements under ASC 958, with fund accounting and restricted funds. 990-ready statements and schedules for your accountant. Export to Excel or PDF.
 
 [Finances](https://www.helponesoftware.com/finances)
 

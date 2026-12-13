@@ -97,7 +97,7 @@ Each organization's data is walled off at the database level with row-level secu
 
 Is HelpOne compliant with IRS Form 990?
 
-Yes – auto-track volunteer hours, donations, and in-kind contributions. Generate audit-ready reports that map directly to IRS Form 990 line items.
+HelpOne builds 990-ready reports straight from your books, including Schedule B and functional expenses built automatically, plus volunteer hours, donations and in-kind gifts. Your organization or its accountant prepares, signs and files the return.
 
 Do you have a data breach plan?
 

@@ -49,7 +49,7 @@ Prices checked Oct 2026 from [bloomerang.com/pricing](https://bloomerang.com/pri
 | Online giving & fundraising | Yes. Gifts, pledges, auctions, sponsorships, giving statements. | Yes. Donation forms, peer-to-peer, auctions, text fundraising. |
 | Volunteers | Yes. Online sign-up with waivers, shifts, waitlists, self check-in, approved hours. | Yes, with Bloomerang Volunteer: scheduling, waivers, background checks, mobile app. |
 | Events | Yes. Free RSVPs with QR codes, tickets in each person's giving history, event P&L. | Yes, as part of Bloomerang Fundraising. |
-| Accounting & finance | GAAP-ready nonprofit financial statements under ASC 958 (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting, accruals and a locked, audited ledger. Set your own fiscal year. Export to Excel or typeset PDF statements. Form 990 and CHAR500 are auto-filled. | Not listed |
+| Accounting & finance | GAAP-ready nonprofit financial statements under ASC 958 (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting, accruals and a locked, audited ledger. Set your own fiscal year. Export to Excel or typeset PDF statements. 990-ready statements and schedules for your accountant. | Not listed |
 | Board management | Yes. Board portal, meetings, votes, conflict-of-interest forms, terms, skills matrix. | Not listed |
 | HR, onboarding & e-sign | Yes | Not listed |
 | Training, policies, IT & equipment | Yes | Not listed |
@@ -66,8 +66,8 @@ Prices checked Oct 2026 from [bloomerang.com/pricing](https://bloomerang.com/pri
 
 - **One price.** $299 a month or $2,990 a year covers every module. It doesn't change as your list grows.
 - **The whole organization.** Volunteers, donors, events, HR, training, policies, board and finance share one login and one record per person.
-- **Real nonprofit accounting.** GAAP-ready statements under ASC 958, fund accounting, accruals and a locked, audited ledger, with Excel and PDF export. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
-- **Form 990 and CHAR500.** Approved volunteer hours and your finance data flow into an auto-filled Form 990 and CHAR500.
+- **Real nonprofit accounting.** GAAP-ready statements under ASC 958, fund accounting, accruals and a locked, audited ledger, with Excel and PDF export. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down.
+- **990-ready reports.** Approved volunteer hours and your finance data flow into 990-ready statements and schedules for your accountant.
 - **Easy to leave.** No contracts. Cancel anytime in two clicks, and take your data with you.
 
 ## Switching from Bloomerang

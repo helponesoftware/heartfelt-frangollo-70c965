@@ -40,7 +40,7 @@ Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 | Email & marketing | Yes. Unlimited emails. | Yes. Marketing and communications, with email, SMS and mail sequences listed on its events page. |
 | Volunteers | Yes. Online sign-up with waivers, shifts, waitlists, self check-in, approved hours. | Yes, with Virtuous Volunteer (separate product): onboarding and scheduling, email, SMS and in-app messages, a branded volunteer hub, hours reporting, groups, custom forms, mobile app. |
 | Events | Yes. Free RSVPs with QR codes, tickets in each person's giving history, event P&L. | Yes, with Events management in CRM+: registration pages, ticketing, sponsorships, add-ons, group registration, QR-code check-in. |
-| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. Form 990 and CHAR500 are auto-filled. | Not listed |
+| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. 990-ready statements and schedules for your accountant. | Not listed |
 | Board management | Yes. Board portal, meetings, votes, conflict-of-interest forms, terms, skills matrix. | Not listed |
 | HR, onboarding & e-sign | Yes. Onboarding documents with e-sign, reviews, time off, timesheets. | Not listed |
 | Training, policies, IT & equipment | Yes. Training records, policies, equipment and software tracking. | Not listed |
@@ -58,7 +58,7 @@ Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 - **One price.** $299 a month or $2,990 a year covers every module. Volunteers and events aren't separate products.
 - **The whole organization.** Volunteers, donors, events, HR, training, policies, board and finance share one login and one record per person.
-- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and an auto-filled Form 990 and CHAR500. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
+- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and 990-ready statements and schedules for your accountant. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
 - **A price you can see.** You can read HelpOne's price today, with no quote call needed.
 - **Easy to leave.** No contracts. Cancel anytime in two clicks, and take your data with you.
 

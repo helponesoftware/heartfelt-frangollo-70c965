@@ -42,7 +42,7 @@ Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a 
 - [Donors & Contacts](https://www.helponesoftware.com/donors-and-contacts): one record per person with giving and volunteer hours, notes, duplicate merge, email list sync.
 - [Insight](https://www.helponesoftware.com/insight): board-ready reports and the one-click board package.
 - [Ask HelpOne](https://www.helponesoftware.com/product#ask): Ask HelpOne: a built-in AI assistant for staff. Ask questions in plain English and get answers from your own records. It's read-only and limited to what your login can see.
-- [Finances](https://www.helponesoftware.com/finances): nonprofit financial statements, fund accounting, giving statements, auto-filled Form 990.
+- [Finances](https://www.helponesoftware.com/finances): nonprofit financial statements, fund accounting, giving statements, 990-ready reports.
 - [Board Management](https://www.helponesoftware.com/board-management): members, committees, meetings, minutes, votes, e-signatures, conflict-of-interest tracking, board portal.
 - [HR Solutions](https://www.helponesoftware.com/hr-solutions), [Policies & Procedures](https://www.helponesoftware.com/policies-and-procedures), [Training Tracking](https://www.helponesoftware.com/training-tracking), [Participants](https://www.helponesoftware.com/participants), [Programs and grant timesheets](https://www.helponesoftware.com/programs), [IT & Operations](https://www.helponesoftware.com/it-asset-tracking-management), [My HelpOne](https://www.helponesoftware.com/my-helpone), [Admin](https://www.helponesoftware.com/admin), [Payments](https://www.helponesoftware.com/payments).
 

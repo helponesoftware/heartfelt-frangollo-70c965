@@ -7,7 +7,7 @@ HR Solutions • Part of HelpOne
 # Nonprofit HR,
 Rebuilt for Impact.
 
-Onboarding, performance reviews, training, policies, time-off, compensation, vacancies – unlimited staff and volunteers in one intuitive platform. Volunteer-staff unity, auto Form 990 compliance, mission-aligned.
+Onboarding, performance reviews, training, policies, time-off, compensation, vacancies – unlimited staff and volunteers in one intuitive platform. Volunteer-staff unity, 990-ready volunteer hours, mission-aligned.
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 

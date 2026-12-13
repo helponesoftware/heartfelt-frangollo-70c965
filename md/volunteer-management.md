@@ -44,7 +44,7 @@ Outcome: Audit-ready compliance.
 
 Every hour is automatically valued (customizable rate) and ready for Form 990 and P&L. One-click export. No spreadsheets.
 
-Outcome: Hours that file themselves.
+Outcome: Hours ready for your 990 reports.
 
 Verified volunteer hours and their estimated value, ready for Form 990 and grant reports.
 
