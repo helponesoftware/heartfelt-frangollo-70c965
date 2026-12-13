@@ -1,0 +1,192 @@
+# HR Software for Nonprofits: Onboarding & Time Off | HelpOne
+
+Source: https://www.helponesoftware.com/hr-solutions
+
+HR Solutions • Part of HelpOne
+
+# Nonprofit HR,
+Rebuilt for Impact.
+
+Onboarding, performance reviews, training, policies, time-off, compensation, vacancies – unlimited staff and volunteers in one intuitive platform. Volunteer-staff unity, auto Form 990 compliance, mission-aligned.
+
+Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
+
+60-day free trial, no card needed.
+
+Role-based access
+
+AES-256 • GDPR
+
+Built exclusively for nonprofits
+
+### MOST NONPROFIT LEADERS STRUGGLE WITH
+
+## Fragmented HR
+systems that treat
+staff and volunteers
+as separate worlds
+and leave compliance
+as an afterthought.
+
+Most nonprofit leaders struggle with fragmented HR systems that treat staff and volunteers as separate worlds and leave compliance as an afterthought. HelpOne puts **staff and volunteers** in one system: onboarding documents with e-sign, reviews, time off, timesheets and training, with one email and one reminder instead of a week of chasing.
+
+From onboarding and performance reviews to training tracking, policy management, time-off requests, and compensation planning – everything is built for nonprofit realities with full audit-ready compliance.
+
+### VOLUNTEER-STAFF UNITY
+
+One platform for both – shared training, policies, reviews, time-off
+
+### TRULY UNLIMITED
+
+No user caps, no per-record fees, no separate volunteer system
+
+## Core Features. Pure Clarity.
+
+Onboarding to separation – everything flows together.
+
+Your team by schedule, department and status.
+
+🚀
+
+### Onboarding & Separation
+
+Guided flows with custom checklists, auto-triggered docs/training, termination workflows including asset recovery and final pay. Unified for staff and volunteers.
+
+Outcome: Quicker onboarding, compliant offboarding.
+
+⭐
+
+### Performance Reviews
+
+Customizable templates with self-assessments, supervisor input, goal alignment to nonprofit values, progress tracking.
+
+Outcome: Higher completion rates and mission-aligned growth.
+
+📚
+
+### Training & Development
+
+Custom lists, automation, flexible assignments, automated reminders, real-time progress tracking for staff and volunteers.
+
+Outcome: Improved compliance and team capability.
+
+📜
+
+### Policies & Procedures
+
+Version-controlled policies with workflows, structured books, approval flows, one-click PDFs, offer letters for volunteers.
+
+Outcome: Reduced update time and full compliance.
+
+See which policies are approved, under review or expired.
+
+Log hours in seconds and send them for approval.
+
+⏰
+
+### Time Off & Attendance
+
+Self-service requests, balance views, calendar integration, approval workflows, shared for staff and volunteers.
+
+Outcome: Less tracking time and better team coordination.
+
+💼
+
+### Compensation & Benefits
+
+Manage vacancies, salaries, bonuses, benefits enrollment, payroll prep – all in one secure place.
+
+Outcome: Enhanced updates and compliance.
+
+HR Solutions
+
+## Hiring, onboarding and reviews, in one place
+
+- Mark the documents a new hire must sign before they start.
+- E-sign is built in, with a signed PDF and an audit page.
+- One email to the new hire, one reminder, one email with every signed copy.
+- Manager reviews follow the self review. Every review downloads as a PDF.
+- Time-off balances everyone can see. Approve or deny with a reason.
+- Approved timesheets go straight to your payroll contact.
+- Job templates.
+- Fair-chance hiring steps built in.
+- Only HR, a person's manager and the person can see pay.
+- Download all signed documents as one.zip.
+
+## Who It's For
+
+[Faith Communities](https://www.helponesoftware.com/faith-communities) [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth) [Animal Rescues](https://www.helponesoftware.com/animal-rescues) [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture) [Community Groups](https://www.helponesoftware.com/community-groups) [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+
+## A page for each module
+
+More detail, more screenshots. All of it is in the one plan.
+
+- [**Volunteer Management** Sign-ups, shifts, check-in and approved hours.](https://www.helponesoftware.com/volunteer-management)
+- [**Event Management** RSVPs, tickets, schedules and event P&L.](https://www.helponesoftware.com/event-management)
+- [**Fundraising** Gifts, pledges, auctions and sponsorships.](https://www.helponesoftware.com/fundraising)
+- [**Donors & Contacts** One record per person, with giving and follow-ups.](https://www.helponesoftware.com/donors-and-contacts)
+- [**Participants** The people you serve, in one list.](https://www.helponesoftware.com/participants)
+- [**Finances** GAAP-ready statements, fund balances, Schedule B and year-end reports.](https://www.helponesoftware.com/finances)
+- [**Memberships** Levels, renewals, a member directory and dues.](https://www.helponesoftware.com/memberships)
+- [**Programs** Usual splits, weekly timesheets, and grant reports.](https://www.helponesoftware.com/programs)
+- [**HR Solutions** Onboarding, e-sign, reviews and time off.](https://www.helponesoftware.com/hr-solutions)
+- [**Policies & Procedures** Policy books, approvals and signed copies.](https://www.helponesoftware.com/policies-and-procedures)
+- [**Training Tracking** Who has finished which training, and who is due.](https://www.helponesoftware.com/training-tracking)
+- [**Board Management** Meetings, votes, documents and conflict-of-interest forms.](https://www.helponesoftware.com/board-management)
+- [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
+- [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
+
+FUTURE-PROOF FROM DAY ONE
+
+## Even if you don't need every module today,
+you're still ready for tomorrow.
+
+Start with only what you need. Simply hide the rest – they disappear from your dashboard.
+
+Your clean dashboard today
+
+👥
+
+Volunteer Mgmt
+
+ACTIVE
+
+🎟️
+
+Events
+
+ACTIVE
+
+💰
+
+Fundraising
+
+HIDDEN – tap to activate
+
+📊
+
+Finances
+
+HIDDEN – tap to activate
+
+Grow at your pace. One platform forever.
+
+One plan. Every module.
+
+## Try every module free for 60 days
+
+MonthlyYearly two months free
+
+$299/month
+
+or $2,990/year (two months free)
+
+Choose yearly at checkout or when your trial ends.
+
+No contracts. Cancel anytime in two clicks, and take your data with you.
+
+60-day free trial, no card needed. When it ends, everything is saved and read-only until you choose a plan.
+
+Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
+
+Bringing your data from other tools? We'll move it in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)

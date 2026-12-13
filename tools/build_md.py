@@ -64,8 +64,6 @@ class MD(HTMLParser):
             self.out.append("\x00LINK\x00")
         elif tag in ("strong", "b"):
             self.out.append("**")
-        elif tag in ("em", "i"):
-            self.out.append("*")
         elif tag == "tr":
             self.row = []; self.nl(1)
         elif tag in ("td", "th"):
@@ -105,17 +103,14 @@ class MD(HTMLParser):
                 base += f"[{text}]({self.href})"
             else:
                 base += text
-            self.out = [base]; self.href = None
+            self.out = [base + " "]; self.href = None
         elif tag in ("strong", "b", "summary"):
             cur = "".join(self.out)
             if cur.endswith("**"):
                 self.out = [cur[:-2]]
             else:
-                self.out.append("**")
+                self.out.append("** ")
             if tag == "summary": self.nl()
-        elif tag in ("em", "i"):
-            cur = "".join(self.out)
-            self.out = [cur[:-1]] if cur.endswith("*") else self.out + ["*"]
         elif tag in ("td", "th"):
             pass
         elif tag == "tr":
@@ -141,6 +136,7 @@ class MD(HTMLParser):
         lines = [re.sub(r"^ (?=[^ ])", "", l) for l in lines]
         s = "\n".join(lines)
         s = re.sub(r"\*\*\s*\*\*", "", s)
+        s = re.sub(r" +([.,;:!?)])", r"\1", s)
         s = re.sub(r"^(#+ |- |\d+\. )?\s*$", "", s, flags=re.M)
         s = re.sub(r"\n{3,}", "\n\n", s)
         # drop table header separator need: add one after first row of each table block
@@ -155,6 +151,8 @@ class MD(HTMLParser):
 
 
 def page_content(html_text):
+    # Time-limited offers stay out of the agent copies (they expire and would go stale).
+    html_text = re.sub(r"<!-- GIVING-TUESDAY-BANNER START.*?GIVING-TUESDAY-BANNER END -->", "", html_text, flags=re.S)
     a = html_text.find("<main")
     b = html_text.rfind("</main>")
     if a < 0 or b < 0:

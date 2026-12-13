@@ -1,0 +1,21 @@
+/* HelpOne at a glance + page FAQ blocks (SEO phase 1) */
+.h1gl-sec{padding:72px 24px;background:#0A1428;color:#fff}
+.h1gl-sec--dark{background:#050b17}
+.h1gl-sec--black{background:#000}
+.h1gl{max-width:820px;margin:0 auto;padding:30px 34px;border:1px solid rgba(255,255,255,.1);border-radius:20px;background:rgba(255,255,255,.03)}
+.h1gl h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.6rem;line-height:1.15;letter-spacing:-.015em;margin:0 0 16px;color:#fff}
+.h1gl ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.h1gl li{position:relative;padding-left:22px;color:rgba(255,255,255,.75);line-height:1.6;font-size:1rem}
+.h1gl li:before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:#00E6C3}
+.h1gl li b{color:#fff;font-weight:600}
+.h1pf-sec{padding:80px 24px;background:#050b17;color:#fff}
+.h1pf-wrap{max-width:820px;margin:0 auto}
+.h1pf-wrap h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.1;letter-spacing:-.02em;margin:0;color:#fff;text-align:center}
+.h1pf{margin-top:28px;display:grid;gap:10px}
+.h1pf details{border:1px solid rgba(255,255,255,.1);border-radius:16px;background:rgba(255,255,255,.03);padding:0 22px}
+.h1pf summary{cursor:pointer;list-style:none;padding:18px 28px 18px 0;position:relative;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.08rem;color:#fff}
+.h1pf summary::-webkit-details-marker{display:none}
+.h1pf summary:after{content:"+";position:absolute;right:0;top:14px;font-size:1.4rem;color:#00E6C3}
+.h1pf details[open] summary:after{content:"\2212"}
+.h1pf details p{margin:0 0 18px;color:rgba(255,255,255,.72);line-height:1.6}
+@media (max-width:640px){.h1gl-sec,.h1pf-sec{padding:52px 18px}.h1gl{padding:22px 20px}.h1gl h2{font-size:1.35rem}.h1pf details{padding:0 16px}}
