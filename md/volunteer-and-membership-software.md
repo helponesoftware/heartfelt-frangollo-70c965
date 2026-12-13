@@ -41,11 +41,12 @@ One plan with every module: $299 a month or $2,990 a year, unlimited users, no s
 | **A membership-only tool** | You only manage members and dues, and nothing else. |
 | **HelpOne** | You run volunteers and members, and also donors, events, the books or a board, and want one login and one price. |
 
-## Probably not the fit if…
+## Who HelpOne is built for
 
-- You need one small thing, like a sign-up sheet for a single yearly event. A free or low-cost single tool will cost less.
-- Your main job is major-gift fundraising with a team of gift officers. A specialized fundraising CRM may fit better.
-- Your books are very complex. HelpOne doesn't replace your CPA, and a dedicated accounting system may fit better.
+- **Small and mid-size nonprofits.** HelpOne is all-in-one nonprofit software for volunteers, members, fundraising and events, donors, finances, HR and board reports.
+- **Associations and community groups.** Run volunteers, members, donors and events in one login.
+- **Faith communities, schools and youth groups, animal rescues and arts groups.** Everyone works from the same records.
+- **One login and one price.** $299 a month or $2,990 a year with every module and unlimited users, and a 60-day free trial, no card needed.
 
 ## Keep reading
 

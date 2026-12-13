@@ -7,7 +7,7 @@ Buyer's guide
 # Best membership software
 for nonprofits.
 
-The best membership software for a nonprofit makes joining and renewing easy, sends reminders on its own, keeps dues in your books and lets you export your list. If members are your only job, a membership-only tool may cost less. If you also run volunteers, donors and events, HelpOne covers all of it for $299 a month.
+The best membership software for a nonprofit makes joining and renewing easy, sends reminders on its own, keeps dues in your books and lets you export your list. HelpOne is membership software for nonprofits that also run volunteers, donors and events, and it covers all of it for $299 a month.
 
 Last updated: December 2026
 
@@ -57,11 +57,12 @@ For other tools, check the company's own pricing page before you decide. More de
 | **Wild Apricot** | Members and a member website are your main job, and your contact list is small. |
 | **HelpOne** | Members are one part of a bigger job: volunteers, donors, events, the books and a board, in one login at one price. |
 
-## Probably not the fit if…
+## Who HelpOne is built for
 
-- Members are your only job and your list is small. A membership-only tool may cost less.
-- Your main job is major-gift fundraising with a team of gift officers. A specialized fundraising CRM may fit better.
-- Your books are very complex. HelpOne doesn't replace your CPA, and a dedicated accounting system may fit better.
+- **Small and mid-size nonprofits.** HelpOne is all-in-one nonprofit software for volunteers, members, fundraising and events, donors, finances, HR and board reports.
+- **Associations and community groups.** Run volunteers, members, donors and events in one login.
+- **Faith communities, schools and youth groups, animal rescues and arts groups.** Everyone works from the same records.
+- **One login and one price.** $299 a month or $2,990 a year with every module and unlimited users, and a 60-day free trial, no card needed.
 
 ## Keep reading
 
@@ -82,7 +83,7 @@ It varies. It depends on the tool: some membership tools charge by your number o
 
 **Should I pick a membership-only tool or an all-in-one?**
 
-It depends on what else you run. If members are your only need, a membership-only tool can cost less. If you also run volunteers, donors, events or the books, an all-in-one such as HelpOne keeps them in one record per person at one price.
+HelpOne is an all-in-one. If you run members along with volunteers, donors, events or the books, HelpOne keeps them in one record per person at one price.
 
 **Can I move my members from my current tool?**
 
