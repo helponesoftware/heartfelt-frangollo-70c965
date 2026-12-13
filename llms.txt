@@ -7,7 +7,7 @@ Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a 
 ## Quick answers
 
 - **What is HelpOne?** All-in-one software for nonprofits: volunteer management, memberships, fundraising and events, donors and contacts, finances, HR, policies, training, board management, and reports, all in one login.
-- **How much does HelpOne cost?** One plan, every module: $299 a month, or $2,990 a year (two months free). Unlimited users, volunteers, contacts, donors and events. No per-seat or per-record fees. [Pricing](https://www.helponesoftware.com/pricing)
+- **How much does HelpOne cost?** One plan, every module: $299 a month, or $2,990 a year (two months free). Unlimited users, volunteers, contacts, donors and events. No per-seat or per-record fees, no setup fees, no contracts. [Pricing](https://www.helponesoftware.com/pricing)
 - **Is there a free trial?** Yes. 60 days, every module, no card needed. When it ends, everything is saved and read-only until you choose a plan. Start at https://app.helponesoftware.com/demo
 - **Does it handle volunteers and memberships in one place?** Yes. Volunteer sign-up, shifts, waitlists, self check-in and text reminders sit next to membership levels, a public join page, renewal reminders, member pages and dues posted to the books. [Volunteers](https://www.helponesoftware.com/volunteer-management), [Memberships](https://www.helponesoftware.com/memberships)
 - **Can it replace a separate membership tool?** HelpOne Memberships can import members from a CSV file and puts members next to volunteers, donors, events and finances at one flat price. See the comparison pages below.
@@ -24,11 +24,12 @@ Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a 
 
 ## Key facts
 
-- Plan: one plan, every module. $299/month or $2,990/year. 60-day free trial, no card needed. Free trial link: https://app.helponesoftware.com/demo. Book a demo: https://www.helponesoftware.com/contact-us.
+- Plan: one plan, every module. $299/month or $2,990/year. 60-day free trial, no card needed. No setup fees, no contracts. Free trial link: https://app.helponesoftware.com/demo. Book a demo: https://www.helponesoftware.com/contact-us.
+- NYCON members: $249/month or $2,490/year (https://www.helponesoftware.com/nycon).
 - Included: unlimited users, volunteers, contacts, donors and events; no monthly email limit; 1,000 texts a month included (fair use).
-- Cancelling: no contracts; cancel anytime from the Account page and download all your data.
+- Cancelling: no setup fees and no contracts; cancel anytime from the Account page and download all your data.
 - Security: AES-256 encryption, multi-factor authentication (required for owners and administrators of paid organizations), and GDPR-aligned data practices. Details: https://www.helponesoftware.com/security
-- Affiliations: NYCON Corporate Partner; Nonprofit Westchester Business Partner; Nonprofit New York Business Member; Element 46 Accelerator, Fall 2026 cohort. https://www.helponesoftware.com/affiliations
+- Affiliations: NYCON Corporate Partner; Nonprofit Westchester Business Partner; Nonprofit New York Business Member; Business Council of Westchester Executive Member; Element 46 Accelerator, Fall 2026 cohort. https://www.helponesoftware.com/affiliations
 - Contact: hello@helponesoftware.com
 - Also available: white label for associations and networks (https://www.helponesoftware.com/white-label); HelpOne Gives, six months free plus hands-on setup for a small number of nonprofits each quarter (https://www.helponesoftware.com/gives).
 
@@ -48,12 +49,13 @@ Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a 
 
 ## Pricing and getting started
 
-- [Pricing](https://www.helponesoftware.com/pricing)
+- [Pricing](https://www.helponesoftware.com/pricing): one plan, $299/month or $2,990/year.
+- NYCON members: $249/month or $2,490/year
 - [Getting Started](https://www.helponesoftware.com/getting-started): your first 60 days, from setup to a real week of work.
 - [Switch to HelpOne](https://www.helponesoftware.com/switch-to-helpone): bring donors, gifts, volunteers and members over, with a preview before anything is saved.
 - [FAQ](https://www.helponesoftware.com/faq)
 - [Savings calculator](https://www.helponesoftware.com/calculator)
-- [NYCON members](https://www.helponesoftware.com/nycon)
+- [NYCON members](https://www.helponesoftware.com/nycon): the member rate page
 
 ## Comparisons and buyer guides
 

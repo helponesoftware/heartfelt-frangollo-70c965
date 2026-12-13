@@ -65,13 +65,13 @@ HelpOne under your name, for associations, networks and consultants.
 - **Price:** one plan with every module, $299 a month or $2,990 a year. Unlimited users.
 - **Free trial:** 60 days, every module, no card needed.
 - **Founder:** Edward Zaremba, who has been building software since 2004.
-- **Affiliations:** NYCON Corporate Partner, Nonprofit Westchester Business Partner, Nonprofit New York Business Member, Element 46 Accelerator (Fall 2026).
+- **Affiliations:** NYCON Corporate Partner, Nonprofit Westchester Business Partner, Nonprofit New York Business Member, Business Council of Westchester Executive Member, Element 46 Accelerator (Fall 2026).
 
 ## Pricing questions
 
 **How much does HelpOne cost?**
 
-One plan with every module: $299 a month, or $2,990 a year (two months free). Unlimited users, volunteers, contacts, donors and events.
+One plan with every module: $299 a month, or $2,990 a year (two months free). Unlimited users, volunteers, contacts, donors and events. No setup fees.
 
 **Is there a free trial?**
 
