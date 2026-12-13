@@ -92,6 +92,14 @@ Bring your current tools list—we’ll map overlap, gaps, and a realistic migra
 - [Volunteer software guide →](https://www.helponesoftware.com/best-volunteer-management-software-nonprofits)
 - [Savings calculator →](https://www.helponesoftware.com/calculator)
 
+## Buyer's guides
+
+- [Best software for small nonprofits](https://www.helponesoftware.com/best-software-for-small-nonprofits)
+- [Best membership software for nonprofits](https://www.helponesoftware.com/best-membership-software-nonprofits)
+- [Volunteer and membership software in one place](https://www.helponesoftware.com/volunteer-and-membership-software)
+- [Best donor management software for small nonprofits](https://www.helponesoftware.com/best-donor-management-software-small-nonprofits)
+- [Best volunteer management software for nonprofits](https://www.helponesoftware.com/best-volunteer-management-software-nonprofits)
+
 One plan. Every module.
 
 ## Try every module free for 60 days
