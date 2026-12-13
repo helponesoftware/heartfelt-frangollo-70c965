@@ -93,7 +93,7 @@
 <div class="h1calc-wrap">
 <p class="h1calc-eyebrow">Savings Calculator</p>
 <h1 id="h1calc-title">Calculate Your Current Spending vs. HelpOne</h1>
-<p class="h1calc-sub">Compare your current tools, staff time, accountant hours and processing fees against one flat HelpOne price.</p>
+<p class="h1calc-sub">Compare your current tools, staff time and accountant hours against one flat HelpOne price.</p>
 <p class="h1calc-note">HelpOne does not replace your accounting software. Its Finances module covers the nonprofit reports (fund balances, Schedule B, giving statements, budget vs actual) and exports every area to Excel for your accountant.</p>
 <div class="h1calc-ctas">
 <a class="h1calc-btn h1calc-btn--primary" href="/contact-us">Book a demo →</a>
@@ -116,20 +116,6 @@
 <p class="h1calc-help">Typical nonprofit bookkeeper/accountant range: $50–$85/hr.</p>
 </div>
 
-<h2 class="h1calc-h2" style="margin-top:28px">3. Payment processing</h2>
-<div class="h1calc-mod" style="padding:16px 18px">
-<div class="h1calc-field"><label for="h1calc-vol">Monthly processing volume</label><span class="h1calc-input"><span>$</span><input id="h1calc-vol" type="number" min="0" step="100" value="15000" inputmode="decimal"/></span></div>
-<div class="h1calc-field"><label for="h1calc-avg">Average gift / transaction</label><span class="h1calc-input"><span>$</span><input id="h1calc-avg" type="number" min="1" step="1" value="100" inputmode="decimal"/></span></div>
-<div class="h1calc-field"><label for="h1calc-plat">Extra platform/tip fee</label><span class="h1calc-input"><input id="h1calc-plat" type="number" min="0" step="0.05" value="0" inputmode="decimal"/><span>%</span></span></div>
-<p class="h1calc-help">Current processor assumed at 2.9% + $0.30 per transaction. Some giving platforms add ~1.75–4% on top; enter it if yours does. HelpOne Payments is coming soon. Planned pricing at launch: flat $1.75/transaction + $15/mo (bring your own processor).</p>
-<div class="h1calc-line"><span>Transactions per month</span><span id="h1calc-txn"></span></div>
-<div class="h1calc-line"><span>Current fees (2.9% + $0.30 + platform %)</span><span id="h1calc-pcur"></span></div>
-<div class="h1calc-line"><span>HelpOne fees (planned at launch: $1.75/tx + $15/mo)</span><span id="h1calc-ph1"></span></div>
-<div class="h1calc-line is-total"><span>Processing difference</span><span id="h1calc-pdiff"></span></div>
-<p class="h1calc-help" id="h1calc-pnote"></p>
-</div>
-</div>
-
 <aside class="h1calc-panel" id="h1calc-results" aria-live="polite" tabindex="-1">
 <h2 class="h1calc-h2">Your results</h2>
 <div class="h1calc-toggle" role="group" aria-label="HelpOne billing">
@@ -141,12 +127,10 @@
 <div class="h1calc-line"><span>Software subscriptions</span><span id="h1calc-r-soft"></span></div>
 <div class="h1calc-line"><span>Spreadsheet staff time</span><span id="h1calc-r-xl"></span></div>
 <div class="h1calc-line"><span>Accountant hours (5 hrs)</span><span id="h1calc-r-acct"></span></div>
-<div class="h1calc-line"><span>Processing fees</span><span id="h1calc-r-pcur"></span></div>
 <div class="h1calc-line is-total"><span>Current monthly total</span><span id="h1calc-r-cur"></span></div>
 </div>
 <div class="h1calc-group"><h3>HelpOne</h3>
 <div class="h1calc-line"><span id="h1calc-r-planlbl">Plan</span><span id="h1calc-r-plan"></span></div>
-<div class="h1calc-line"><span>HelpOne processing fees (planned)</span><span id="h1calc-r-ph1"></span></div>
 <div class="h1calc-line is-total"><span>HelpOne monthly total</span><span id="h1calc-r-h1"></span></div>
 </div>
 <div class="h1calc-save" id="h1calc-savebox">
@@ -207,20 +191,10 @@ function calc(){
  var soft=0;MODS.forEach(function(m){var v=num($("h1calc-cost-"+m.id));soft+=v;$("h1calc-amt-"+m.id).textContent=money(v)+"/mo"});
  var xl=num($("h1calc-xhrs"))*num($("h1calc-xrate"));
  var acct=5*num($("h1calc-arate"));
- var vol=num($("h1calc-vol")),avg=num($("h1calc-avg")),plat=num($("h1calc-plat"));
- var tx=avg>0?vol/avg:0;
- var pcur=vol*0.029+tx*0.30+vol*plat/100;
- var ph1=tx*1.75+(vol>0?15:0);
- var pdiff=pcur-ph1;
- $("h1calc-txn").textContent=Math.round(tx).toLocaleString("en-US");
- $("h1calc-pcur").textContent=money(pcur,1);$("h1calc-ph1").textContent=money(ph1,1);
- var pd=$("h1calc-pdiff");pd.textContent=(pdiff>=0?"You save ":"HelpOne costs ")+money(Math.abs(pdiff),1)+"/mo";pd.className=pdiff>=0?"h1calc-pos":"h1calc-neg";
- var be=1.75/0.029;
- $("h1calc-pnote").textContent=pdiff>=0?"At this average gift, HelpOne's flat fee is lower than your percentage-based fees.":"At this average gift, HelpOne's planned flat $1.75/tx costs more than percentage fees. Flat-rate pricing pays off on larger gifts (break-even around $"+Math.round((1.75-0.30)/(0.029+plat/100))+" per gift).";
  var P=PLANS[plan];
- var cur=soft+xl+acct+pcur,h1=P.price+ph1,sav=cur-h1;
- $("h1calc-r-soft").textContent=money(soft);$("h1calc-r-xl").textContent=money(xl);$("h1calc-r-acct").textContent=money(acct);$("h1calc-r-pcur").textContent=money(pcur);$("h1calc-r-cur").textContent=money(cur);
- $("h1calc-r-planlbl").textContent=P.label;$("h1calc-r-plan").textContent=money(P.price,P.price%1!==0);$("h1calc-r-ph1").textContent=money(ph1);$("h1calc-r-h1").textContent=money(h1);
+ var cur=soft+xl+acct,h1=P.price,sav=cur-h1;
+ $("h1calc-r-soft").textContent=money(soft);$("h1calc-r-xl").textContent=money(xl);$("h1calc-r-acct").textContent=money(acct);$("h1calc-r-cur").textContent=money(cur);
+ $("h1calc-r-planlbl").textContent=P.label;$("h1calc-r-plan").textContent=money(P.price,P.price%1!==0);$("h1calc-r-h1").textContent=money(h1);
  $("h1calc-plannote").textContent=P.note;
  $("h1calc-r-mo").textContent=money(sav)+"/mo";$("h1calc-r-yr").textContent=money(sav*12);
  $("h1calc-savelbl").textContent=sav>=0?"Estimated monthly savings":"HelpOne would cost more by";
