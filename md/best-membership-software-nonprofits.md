@@ -41,14 +41,14 @@ A way to bring your current list in, and to download all your data whenever you 
 
 Check whether the price rises with your number of contacts or users.
 
-## Published prices, checked December 13, 2026
+## HelpOne pricing, and where to check other prices
 
 | Option | Published starting price | Notes |
 | --- | --- | --- |
 | **HelpOne** | $299/month or $2,990/year | Every module, unlimited users and contacts. 60-day free trial, no card. Source: [helponesoftware.com/pricing](https://www.helponesoftware.com/pricing) |
-| **Wild Apricot** | $66/month for 100 contacts, billed monthly | The price rises with your number of contacts. Lists a 60-day free trial. Source: [wildapricot.com/pricing](https://www.wildapricot.com/pricing) |
+| **Wild Apricot** | See its pricing page | The price depends on your number of contacts. Lists a 60-day free trial. Source: [wildapricot.com/pricing](https://www.wildapricot.com/pricing) |
 
-We only list a price we checked on the company's own pricing page on the date above. Check each company's site before you decide. More detail: [Wild Apricot alternative](https://www.helponesoftware.com/wild-apricot-alternative).
+For other tools, check the company's own pricing page before you decide. More detail: [Wild Apricot alternative](https://www.helponesoftware.com/wild-apricot-alternative).
 
 ## Which one fits?
 
@@ -78,7 +78,7 @@ It is software that helps an organization sign up members, collect dues, send re
 
 **How much does membership software cost?**
 
-It varies. As of December 13, 2026, Wild Apricot lists $66 a month for 100 contacts on monthly billing, and the price rises with your number of contacts. HelpOne is $299 a month or $2,990 a year with unlimited contacts and every module. Check each company's site before you decide.
+It varies. It depends on the tool: some membership tools charge by your number of contacts. HelpOne is $299 a month or $2,990 a year with unlimited contacts and every module. Check each company's site before you decide.
 
 **Should I pick a membership-only tool or an all-in-one?**
 
@@ -88,7 +88,7 @@ It depends on what else you run. If members are your only need, a membership-onl
 
 Yes. HelpOne imports members from a CSV file and shows a preview before anything is saved.
 
-HelpOne Software, LLC. Company and product names belong to their owners. Prices come from each company's own pricing page on December 13, 2026. Details can change; check each company's site before you decide.
+HelpOne Software, LLC. Company and product names belong to their owners. Details can change; check each company's site before you decide.
 
 One plan. Every module.
 
