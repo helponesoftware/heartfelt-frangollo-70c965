@@ -50,7 +50,7 @@ You need a highly configurable platform, you have an admin or a partner to set i
 | Volunteers | Yes. Online sign-up with waivers, shifts, waitlists, self check-in, approved hours. | Yes. Volunteer Management is listed on the pricing page. |
 | Programs, outcomes & grants | Participants (the people you serve) in one list. Grants timesheets and budget vs actual. | Yes. Program Management and Outcomes and Grantmaking are listed on the pricing page. |
 | Events | Yes. Free RSVPs with QR codes, tickets in each person's giving history, event P&L. | Not listed |
-| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. 990-ready statements and schedules for your accountant. | An accounting subledger is listed. Full nonprofit financial statements are not listed. |
+| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. | An accounting subledger is listed. Full nonprofit financial statements are not listed. |
 | Board management | Yes. Board portal, meetings, votes, conflict-of-interest forms, terms, skills matrix. | Not listed |
 | HR, onboarding & e-sign | Yes. Onboarding documents with e-sign, reviews, time off, timesheets. | Not listed |
 | Training, policies, IT & equipment | Yes. Training records, policies, equipment and software tracking. | Not listed |
@@ -68,7 +68,7 @@ You need a highly configurable platform, you have an admin or a partner to set i
 
 - **Ready to use.** Volunteers, donors, events, HR, board and finance are already built and share one login and one record per person.
 - **One price, unlimited users.** $299 a month or $2,990 a year. No per-user fees and no annual contract.
-- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and 990-ready statements and schedules for your accountant. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
+- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
 - **Easy to leave.** No contracts. Cancel anytime in two clicks, and take your data with you.
 
 Typical cost of separate tools for volunteers, HR, e-sign, events and a donor database: about $1,500 a month on average (our estimate; yours will vary).

@@ -123,7 +123,7 @@ Three example sizes: a small team with about 1,000 records and 3 users, a growin
 
 ### HelpOne is a good fit if…
 
-You run volunteers, events, staff, a board and the books as well as fundraising, and you would rather have one login and one price. It covers donor records, gifts, pledges, auctions, sponsorships and giving statements, volunteer sign-up with waivers and shifts, events with free RSVPs and QR codes, nonprofit financial statements and 990-ready reports, board portal and votes, and HR onboarding with e-sign.
+You run volunteers, events, staff, a board and the books as well as fundraising, and you would rather have one login and one price. It covers donor records, gifts, pledges, auctions, sponsorships and giving statements, volunteer sign-up with waivers and shifts, events with free RSVPs and QR codes, nonprofit financial statements, 990-ready reports and a draft CHAR500 page, board portal and votes, and HR onboarding with e-sign.
 
 ### Who HelpOne is built for
 

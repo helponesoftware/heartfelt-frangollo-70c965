@@ -64,7 +64,7 @@ Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 - Unlimited users, volunteers, contacts, donors and events
 - One connected platform: volunteers, donors, events, fundraising, finances and payments
-- Finances module cuts accountant prep with 990-ready reports and restricted funds tracking
+- Finances module cuts accountant prep with 990-ready reports, a draft CHAR500 page and restricted funds tracking
 - 60-day free trial, no card needed. No setup fees, no contracts, cancel anytime
 - Built exclusively for nonprofits
 

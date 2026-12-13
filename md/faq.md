@@ -97,7 +97,7 @@ Each organization's data is walled off at the database level with row-level secu
 
 Is HelpOne compliant with IRS Form 990?
 
-HelpOne builds 990-ready reports straight from your books, including Schedule B and functional expenses built automatically, plus volunteer hours, donations and in-kind gifts. Your organization or its accountant prepares, signs and files the return.
+HelpOne builds 990-ready reports straight from your books, including Schedule B and functional expenses built automatically, plus volunteer hours, donations and in-kind gifts. For New York charities, it also builds a draft CHAR500 page for accountant review. Your organization or its accountant prepares, signs and files the return.
 
 Do you have a data breach plan?
 

@@ -885,7 +885,7 @@ Each organization's data is walled off at the database level with row-level secu
 
 Is HelpOne compliant with IRS Form 990?
 
-HelpOne builds 990-ready reports straight from your books, including Schedule B and functional expenses built automatically, plus volunteer hours, donations and in-kind gifts. Your organization or its accountant prepares, signs and files the return.
+HelpOne builds 990-ready reports straight from your books, including Schedule B and functional expenses built automatically, plus volunteer hours, donations and in-kind gifts. For New York charities, it also builds a draft CHAR500 page for accountant review. Your organization or its accountant prepares, signs and files the return.
 
 Do you have a data breach plan?
 
@@ -2358,7 +2358,7 @@ Finances • Part of HelpOne
 # Nonprofit Finances,
 Rebuilt for Clarity.
 
-Nonprofit-specific chart of accounts. Real-time P&L. GAAP-ready statements under ASC 958. Fund accounting, accruals and a locked, audited ledger. 990-ready statements and schedules for your accountant. Restricted funds tracking. Unlimited transactions and deep integrations, all in one login.
+Nonprofit-specific chart of accounts. Real-time P&L. GAAP-ready statements under ASC 958. Fund accounting, accruals and a locked, audited ledger. 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. Restricted funds tracking. Unlimited transactions and deep integrations, all in one login.
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
@@ -2412,7 +2412,7 @@ Outcome: Proper accounting without the headache.
 
 ### Compliance & Reporting
 
-990-ready reports and schedules for your accountant, built from your books, including Schedule B and functional expenses, plus Excel and PDF exports.
+990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. Download them as PDF, an All statements PDF or an Excel workbook.
 
 Outcome: Hand your accountant the statements and schedules the 990 needs, straight from your books.
 
@@ -3493,7 +3493,7 @@ Still choosing? Read the [buyer's guide to donor management software for small n
 | Donor CRM / retention | Yes (contacts & fundraising) | Strength | No | Limited / via integrations |
 | Volunteer scheduling | Yes | Module | No | Strength |
 | Events & registration | Yes | With fundraising tools | No | Volunteer events focus |
-| Bookkeeping / GL depth | GAAP-ready ASC 958 statements, fund accounting + 990-ready reports | Not a GL | Strength | No |
+| Bookkeeping / GL depth | GAAP-ready ASC 958 statements, fund accounting + 990-ready reports and a draft CHAR500 page | Not a GL | Strength | No |
 | Policies & HR/training | Yes | No | No | No |
 | One login for ops | Yes | CRM-centric | Finance-centric | Volunteer-centric |
 
