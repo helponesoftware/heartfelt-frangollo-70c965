@@ -26,7 +26,7 @@ Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a 
 
 - Plan: one plan, every module. $299/month or $2,990/year. 60-day free trial, no card needed. No setup fees, no contracts. Free trial link: https://app.helponesoftware.com/demo. Book a demo: https://www.helponesoftware.com/contact-us.
 - NYCON members: $249/month or $2,490/year (https://www.helponesoftware.com/nycon).
-- Included: unlimited users, volunteers, contacts, donors and events; no monthly email limit; 1,000 texts a month included (fair use).
+- Included: unlimited users, volunteers, contacts, donors and events; Unlimited emails; 1,000 texts a month included (fair use).
 - Cancelling: no setup fees and no contracts; cancel anytime from the Account page and download all your data.
 - Security: AES-256 encryption, multi-factor authentication (required for owners and administrators of paid organizations), and GDPR-aligned data practices. Details: https://www.helponesoftware.com/security
 - Affiliations: NYCON Corporate Partner; Nonprofit Westchester Business Partner; Nonprofit New York Business Member; Business Council of Westchester Executive Member; Element 46 Accelerator, Fall 2026 cohort. https://www.helponesoftware.com/affiliations
@@ -191,7 +191,7 @@ or $2,990/year (two months free)
 - Every module: volunteers, members, donors, events, fundraising, board, finances, HR, training and more
 - Unlimited users, volunteers, contacts, donors and events
 - We move your data in for you
-- 1,000 texts a month included (fair use); no monthly email limit.
+- 1,000 texts a month included (fair use); Unlimited emails.
 - Download all your data anytime
 
 Start your free 60-day trial
