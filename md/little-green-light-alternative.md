@@ -7,7 +7,7 @@ Compare • Little Green Light alternative
 # A Little Green Light alternative
 that runs your whole nonprofit.
 
-Little Green Light is a simple, low-cost donor database, and many small nonprofits like it. HelpOne does a bigger job: it runs the whole organization, not just donor records. If donor tracking is all you need, Little Green Light costs much less. Here's how the two compare, using Little Green Light's own pricing page.
+Little Green Light is a simple, low-cost donor database, and many small nonprofits like it. HelpOne does a bigger job: it runs the whole organization, not just donor records. Here's how the two compare, using Little Green Light's own pricing page.
 
 Last updated: December 2026
 
@@ -57,14 +57,11 @@ You mainly need an affordable donor database, your list is small, and you want u
 
 "Not listed" means we didn't find it on the Little Green Light pages linked above. If you need one of these, ask Little Green Light directly.
 
-## Where Little Green Light is stronger
+## What Little Green Light offers
 
-- **Price.** $45 to $135 a month covers up to 50,000 constituents. That is well below HelpOne for a donor database alone.
 - **Simple.** One plan, every feature in every account, unlimited users, no contract and no setup or cancellation fees.
 - **Donor tools in every account.** Mailings, acknowledgments, lists, scheduled reports and bulk data clean-up.
 - **Support.** Office hours Monday to Friday, 9am to 7pm Eastern, email support and live Q&A webinars twice a week.
-
-If you only need to track donors and gifts on a small budget, Little Green Light is a strong choice.
 
 ## Where HelpOne is different
 
@@ -88,17 +85,17 @@ We'll move your data in for you. [See how switching works](https://www.helponeso
 
 ## Questions
 
-**Is HelpOne cheaper than Little Green Light?**
+**How does HelpOne's pricing compare?**
 
-No. For donor tracking alone, Little Green Light costs much less: it starts at $45/month for up to 2,500 constituents, and $135/month for up to 50,000. HelpOne is $299/month or $2,990/year, and covers volunteers, events, HR, finances and your board as well. HelpOne can cost less overall if you pay for several other tools today. Typical separate-tool cost is about $1,500 a month on average.
+One price covers volunteers, members, donors, events and board reports, with unlimited users. No add-ons as you grow.
 
 **Who is Little Green Light best for?**
 
 Small and growing nonprofits that mainly need an affordable donor database. It's simple, has unlimited users, and doesn't lock you into a contract.
 
-**Does HelpOne do everything Little Green Light does for donors?**
+**What donor tools does HelpOne include?**
 
-Not everything. HelpOne covers donor records, giving history, pledges, auctions, sponsorships, giving statements, duplicate merge and Mailchimp sync. Little Green Light is a focused donor database, and some teams prefer how simple it is.
+HelpOne covers the donor work most small and mid-size nonprofits need: donation pages, emailed receipts and full donor history, plus volunteers, members and board reports in the same login.
 
 **Can I move my data from Little Green Light to HelpOne?**
 

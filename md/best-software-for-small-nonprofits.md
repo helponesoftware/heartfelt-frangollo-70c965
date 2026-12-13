@@ -41,13 +41,15 @@ Volunteers, members, donors, events and the books in one place, so one person is
 
 Try it with your own work before you pay. HelpOne gives you 60 days, every module, no card needed.
 
-## Which kind of setup fits?
+## What you get in one place
 
-| Choose… | If… |
+| Area | What you get |
 | --- | --- |
-| **A few separate tools** | You only need one or two small jobs done, and you don't mind keeping lists in sync. |
-| **A donor CRM** | Fundraising is your main job and you have staff focused on donors. |
-| **HelpOne** | You run volunteers, members, donors, events and a board, and want one login and one price. |
+| **Volunteers and members** | Volunteer sign-up, shifts and self check-in, plus membership levels, a join page and renewals. |
+| **Donors and events** | Donation pages, emailed receipts and donor history, plus event RSVPs. |
+| **Finances and board** | Nonprofit financial statements, an auto-filled Form 990, and Insight board reports with a one-click board package. |
+| **Moving in** | Edward moves your data in, even during your free trial, and you can download all your data anytime. |
+| **One price** | $299 a month or $2,990 a year with every module and unlimited users. 60-day free trial, no card needed. |
 
 ## Who HelpOne is built for
 

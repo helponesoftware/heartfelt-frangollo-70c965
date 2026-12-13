@@ -57,14 +57,11 @@ Donors and fundraising are the main job. You like a CRM that charges by revenue,
 
 "Not listed" means we didn't find it on the Neon CRM pages linked above. If you need one of these, ask Neon One directly.
 
-## Where Neon CRM is stronger
+## What Neon CRM offers
 
 - **Built around fundraising.** Neon CRM lists a 360° donor view, 50+ pre-built reports, automated workflows and peer-to-peer fundraising.
 - **Memberships.** A Memberships module with auto-renewals, levels and tiers, and a member portal.
 - **Support.** Neon says free live support by phone, email and chat is included for every Neon CRM customer.
-- **A lower starting price.** $99/month is less than $299/month if donors are all you need.
-
-If fundraising and memberships are your main need, Neon CRM is a strong choice.
 
 ## Where HelpOne is different
 
@@ -88,13 +85,13 @@ We'll move your data in for you. [See how switching works](https://www.helponeso
 
 ## Questions
 
-**Is HelpOne cheaper than Neon CRM?**
+**How does HelpOne's pricing compare?**
 
-Not always. Neon CRM starts at $99/month, which is less than HelpOne's $299/month, and the total depends on your revenue and the modules you add. The Volunteers and Memberships modules add 10% of the CRM fee and Events adds 20%. HelpOne is $299/month or $2,990/year with every module, at any size. If you also pay for HR, board, e-sign or accounting tools, HelpOne usually costs less overall. Check both pricing pages for your size.
+One price covers volunteers, members, donors, events and board reports, with unlimited users. No add-ons as you grow.
 
-**Does HelpOne do everything Neon CRM does for donors?**
+**What donor tools does HelpOne include?**
 
-Not everything. HelpOne covers donor records, giving history, pledges, auctions, sponsorships, giving statements, duplicate merge and Mailchimp sync. Neon CRM also lists peer-to-peer fundraising, a memberships module and a large set of pre-built reports. If those matter most to you, look closely at Neon CRM.
+HelpOne covers the donor work most small and mid-size nonprofits need: donation pages, emailed receipts and full donor history, plus volunteers, members and board reports in the same login.
 
 **Are volunteers and events extra with HelpOne?**
 

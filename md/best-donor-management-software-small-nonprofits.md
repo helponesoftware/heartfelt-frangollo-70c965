@@ -19,11 +19,7 @@ Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 ## The short answer
 
-There is no single best tool. The right one depends on how big your list is, who will run it, and whether donors are your only job. Here is where each kind of option tends to fit.
-
-### Only need a donor database, lowest price
-
-Little Green Light starts at $45/month for up to 2,500 records, with unlimited users. It is a donor database, so you will use other tools for the rest.
+HelpOne puts donors, volunteers, events, HR, finances and your board in one login, at one price.
 
 ### Donor CRM with fundraising depth
 
@@ -39,7 +35,7 @@ DonorPerfect lists Constant Contact email built in, donation forms, volunteer tr
 
 ### One login for the whole organization
 
-HelpOne covers donors, volunteers, events, HR, finances and your board for $299/month, with unlimited users and contacts. It is not a specialist fundraising CRM.
+HelpOne covers donors, volunteers, events, HR, finances and your board for $299/month, with unlimited users and contacts.
 
 ### Not sure yet
 
@@ -162,7 +158,7 @@ Published starting prices for donor databases run from about $45 to $125 a month
 
 **Do I need a donor CRM, or an all-in-one system?**
 
-If fundraising is your main job and you already have good tools for everything else, a donor CRM may be all you need. If you also run volunteers, events, staff, a board and the books, an all-in-one system can mean fewer logins, no duplicate records and one bill. HelpOne is built for the second case.
+HelpOne is an all-in-one system. If you run volunteers, events, staff, a board and the books along with fundraising, it means fewer logins, no duplicate records and one bill.
 
 **Which small nonprofits is HelpOne built for?**
 

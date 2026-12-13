@@ -33,13 +33,14 @@ A member who volunteers and gives is one person in HelpOne, with giving and volu
 
 One plan with every module: $299 a month or $2,990 a year, unlimited users, no setup fees. [Pricing](https://www.helponesoftware.com/pricing)
 
-## Which kind of tool fits?
+## What you get in one place
 
-| Choose… | If… |
+| Area | What you get |
 | --- | --- |
-| **A volunteer-only tool** | You only schedule volunteers and want the lowest monthly price. |
-| **A membership-only tool** | You only manage members and dues, and nothing else. |
-| **HelpOne** | You run volunteers and members, and also donors, events, the books or a board, and want one login and one price. |
+| **Volunteers** | Online sign-up and waivers, shifts and waitlists, self check-in by phone, QR card or kiosk, and text and email shift reminders. |
+| **Members** | Membership levels, a public join page, renewal reminders, member pages with no password, and dues posted to the books. |
+| **One record per person** | A member who volunteers and gives is one person in HelpOne, with giving and volunteer hours on the same record. |
+| **One price** | $299 a month or $2,990 a year with every module and unlimited users. 60-day free trial, no card needed. |
 
 ## Who HelpOne is built for
 

@@ -19,10 +19,7 @@ Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 ## The short answer
 
-- **Only need volunteers?** A dedicated tool usually costs less. Track it Forward lists plans from $13.25/month, Bloomerang Volunteer starts at $119/month and VolunteerHub from $143/month.
-- **Already use a donor CRM?** Look at that company's volunteer add-on first, such as Bloomerang Volunteer or the Neon CRM Volunteers module, so volunteer and donor records stay together.
-- **Large or multi-location program?** Look closely at Galaxy Digital and Better Impact. Both list features for multi-location programs, and both are quote-only.
-- **Volunteers are one part of a bigger job?** If you also run donors, events, staff, a board and the books, HelpOne puts them in one login at $299/month, with unlimited volunteers.
+- **Volunteers are one part of a bigger job.** If you also run donors, events, staff, a board and the books, HelpOne puts them in one login at $299/month, with unlimited volunteers.
 
 ## What to look for
 

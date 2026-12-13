@@ -50,12 +50,15 @@ Check whether the price rises with your number of contacts or users.
 
 For other tools, check the company's own pricing page before you decide. More detail: [Wild Apricot alternative](https://www.helponesoftware.com/wild-apricot-alternative).
 
-## Which one fits?
+## What you get in one place
 
-| Choose… | If… |
+| Area | What you get |
 | --- | --- |
-| **Wild Apricot** | Members and a member website are your main job, and your contact list is small. |
-| **HelpOne** | Members are one part of a bigger job: volunteers, donors, events, the books and a board, in one login at one price. |
+| **Joining and renewing** | Membership levels, a public join page, renewal reminders, and renew in a couple of clicks or automatically with a saved card. |
+| **Members** | Member pages with no password and a member directory. |
+| **Dues and imports** | Dues posted to the books, and members imported from a CSV file with a preview before anything is saved. |
+| **Everything else** | Volunteers, donors, events, finances and board reports in the same login. |
+| **One price** | $299 a month or $2,990 a year with every module and unlimited users. 60-day free trial, no card needed. |
 
 ## Who HelpOne is built for
 
