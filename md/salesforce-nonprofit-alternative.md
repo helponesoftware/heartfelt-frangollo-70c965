@@ -68,7 +68,7 @@ You need a highly configurable platform, you have an admin or a partner to set i
 
 - **Ready to use.** Volunteers, donors, events, HR, board and finance are already built and share one login and one record per person.
 - **One price, unlimited users.** $299 a month or $2,990 a year. No per-user fees and no annual contract.
-- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and an auto-filled Form 990 and CHAR500. It doesn't replace your CPA.
+- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and an auto-filled Form 990 and CHAR500. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
 - **Easy to leave.** No contracts. Cancel anytime in two clicks, and take your data with you.
 
 Typical cost of separate tools for volunteers, HR, e-sign, events and a donor database: about $1,500 a month on average (our estimate; yours will vary).

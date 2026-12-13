@@ -58,7 +58,7 @@ Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 - **One price.** $299 a month or $2,990 a year covers every module. Volunteers and events aren't separate products.
 - **The whole organization.** Volunteers, donors, events, HR, training, policies, board and finance share one login and one record per person.
-- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and an auto-filled Form 990 and CHAR500. It doesn't replace your CPA.
+- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and an auto-filled Form 990 and CHAR500. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
 - **A price you can see.** You can read HelpOne's price today, with no quote call needed.
 - **Easy to leave.** No contracts. Cancel anytime in two clicks, and take your data with you.
 

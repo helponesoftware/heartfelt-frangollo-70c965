@@ -66,7 +66,7 @@ Prices checked Oct 2026 from [bloomerang.com/pricing](https://bloomerang.com/pri
 
 - **One price.** $299 a month or $2,990 a year covers every module. It doesn't change as your list grows.
 - **The whole organization.** Volunteers, donors, events, HR, training, policies, board and finance share one login and one record per person.
-- **Real nonprofit accounting.** GAAP-ready statements under ASC 958, fund accounting, accruals and a locked, audited ledger, with Excel and PDF export. It doesn't replace your CPA.
+- **Real nonprofit accounting.** GAAP-ready statements under ASC 958, fund accounting, accruals and a locked, audited ledger, with Excel and PDF export. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
 - **Form 990 and CHAR500.** Approved volunteer hours and your finance data flow into an auto-filled Form 990 and CHAR500.
 - **Easy to leave.** No contracts. Cancel anytime in two clicks, and take your data with you.
 

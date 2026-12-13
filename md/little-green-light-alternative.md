@@ -67,7 +67,7 @@ You mainly need an affordable donor database, your list is small, and you want u
 
 - **More than donors.** Volunteer shifts and sign-up, events and tickets, HR, training, board and finance share one login and one record per person.
 - **One price.** $299 a month or $2,990 a year covers every module. It doesn't change as your list grows.
-- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and an auto-filled Form 990 and CHAR500. It doesn't replace your CPA.
+- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and an auto-filled Form 990 and CHAR500. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
 - **Fewer tools.** Replace the volunteer, e-sign, HR and event tools you may be paying for next to your donor database.
 
 Typical cost of separate tools for volunteers, HR, e-sign, events and a donor database: about $1,500 a month on average (our estimate; yours will vary).
