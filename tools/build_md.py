@@ -203,6 +203,7 @@ def build():
         if name in docs:
             parts.append("\n---\n\n" + docs[name])
     full = "".join(parts)
+    full = full.replace("no monthly email limit", "Unlimited emails")  # llms-full.txt only; md copies mirror the pages
     with open(os.path.join(ROOT, "llms-full.txt"), "w", encoding="utf-8") as f:
         f.write(full)
     print(f"md files: {len(keep)}; llms-full.txt: {len(full.encode('utf-8'))} bytes")
