@@ -1,0 +1,108 @@
+# Software for Small Nonprofits, One Flat Price | HelpOne
+
+Source: https://www.helponesoftware.com/small-nonprofits
+
+Who It's For • Small Nonprofits
+
+# Small Nonprofit.
+Big Heart. One Platform.
+
+Affordable, unlimited software built for small teams doing big work. No per-record fees. No complicated contracts. Just everything you need to fundraise, organize volunteers, stay compliant, and focus on your mission.
+
+Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
+
+60-day free trial, no card needed.
+
+Online payments built in
+
+No per-record fees
+
+Unlimited users & volunteers
+
+Built for small teams
+
+## Small Team. Big
+Mission.
+We've Got You.
+
+You wear many hats. HelpOne takes the weight off so you can focus on what matters – changing lives. No more spreadsheets, no more expensive per-user fees, no more complicated tools.
+
+### Budget-Friendly
+
+One flat price. Unlimited users, volunteers, contacts and events. Scales with you as you grow.
+
+### Easy For Small Teams
+
+Intuitive, fast to learn, and loved by volunteers and staff alike.
+
+## A page for each module
+
+More detail, more screenshots. All of it is in the one plan.
+
+- [**Volunteer Management** Sign-ups, shifts, check-in and approved hours.](https://www.helponesoftware.com/volunteer-management)
+- [**Event Management** RSVPs, tickets, schedules and event P&L.](https://www.helponesoftware.com/event-management)
+- [**Fundraising** Gifts, pledges, auctions and sponsorships.](https://www.helponesoftware.com/fundraising)
+- [**Donors & Contacts** One record per person, with giving and follow-ups.](https://www.helponesoftware.com/donors-and-contacts)
+- [**Participants** The people you serve, in one list.](https://www.helponesoftware.com/participants)
+- [**Finances** GAAP-ready statements, fund balances, Schedule B and year-end reports.](https://www.helponesoftware.com/finances)
+- [**Memberships** Levels, renewals, a member directory and dues.](https://www.helponesoftware.com/memberships)
+- [**Programs** Usual splits, weekly timesheets, and grant reports.](https://www.helponesoftware.com/programs)
+- [**HR Solutions** Onboarding, e-sign, reviews and time off.](https://www.helponesoftware.com/hr-solutions)
+- [**Policies & Procedures** Policy books, approvals and signed copies.](https://www.helponesoftware.com/policies-and-procedures)
+- [**Training Tracking** Who has finished which training, and who is due.](https://www.helponesoftware.com/training-tracking)
+- [**Board Management** Meetings, votes, documents and conflict-of-interest forms.](https://www.helponesoftware.com/board-management)
+- [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
+- [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
+
+FUTURE-PROOF FROM DAY ONE
+
+## Even if you don't need every module today,
+you're still ready for tomorrow.
+
+Start with only what you need. Simply hide the rest – they disappear from your dashboard.
+
+Your clean dashboard today
+
+👥
+
+Volunteer Mgmt
+
+ACTIVE
+
+🎟️
+
+Events
+
+ACTIVE
+
+💰
+
+Fundraising
+
+HIDDEN – tap to activate
+
+📊
+
+Finances
+
+HIDDEN – tap to activate
+
+Grow at your pace. One platform forever.
+
+One plan. Every module.
+
+## Ready to do more with less?
+
+MonthlyYearly two months free
+
+$299/month
+
+or $2,990/year (two months free)
+
+Choose yearly at checkout or when your trial ends.
+
+No contracts. Cancel anytime in two clicks, and take your data with you.
+
+60-day free trial, no card needed. When it ends, everything is saved and read-only until you choose a plan.
+
+Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)

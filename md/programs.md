@@ -1,0 +1,187 @@
+# Nonprofit Timesheets & Grant Time Tracking | HelpOne
+
+Source: https://www.helponesoftware.com/programs
+
+Programs • Part of HelpOne
+
+# Time in.
+Costs on the right program.
+Reports ready.
+
+Set each person's usual split once. Each week they confirm it, and the cost lands on the right program.
+
+Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
+
+60-day free trial, no card needed. Watch the 93-second video
+
+## See Programs in action
+
+A 93-second look at how time lands on the right program.
+
+### MOST PROGRAM COSTS ARE
+
+## Hard to place until the report is due.
+
+Set each person's usual split across programs once, and it has to add up to 100%. Each week, staff confirm it or change a day. When the week is approved, the cost lands on the right program.
+
+### USUAL SPLIT
+
+Set it once. It has to add up to 100%.
+
+### EARLY FLAGS
+
+Each grant shows spent against time elapsed, in green, yellow, or red.
+
+## How it works
+
+Time in. Costs on the right program. Reports ready.
+
+Set each person's usual split across programs. Every row has to add up to 100%.
+
+📌
+
+### Set the usual split once
+
+Set each person's usual split across programs once, and it has to add up to 100%.
+
+🗓️
+
+### Confirm it each week
+
+Each week, staff confirm it or change a day.
+
+📂
+
+### Grant money, match, or your own funds
+
+Time can be charged to grant money, match, or your own funds. When the week is approved, the cost lands on the right program.
+
+✅
+
+### Signed, approved, ready in Excel
+
+Staff sign their timesheets, a supervisor approves, and the report is ready in Excel.
+
+[Timesheets in HR Solutions →](https://www.helponesoftware.com/hr-solutions)
+
+Staff sign their timesheets, and a supervisor approves.
+
+Each grant shows spent against time elapsed, so you can see over- and under-runs early.
+
+🚦
+
+### Green, yellow, or red
+
+Each grant shows spent against time elapsed, in green, yellow, or red, so you can see over- and under-runs early.
+
+📊
+
+### Budget versus actual
+
+Budget versus actual, by program, with the totals waiting.
+
+[Finances →](https://www.helponesoftware.com/finances)
+
+📈
+
+### The same numbers in Insight
+
+Insight shows the same program and grant numbers in charts.
+
+[Insight →](https://www.helponesoftware.com/insight)
+
+Budget versus actual, by program, with the totals waiting.
+
+Programs
+
+## Time in. Costs on the right program.
+
+- Set each person's usual split across programs once, and it has to add up to 100%.
+- Each week, staff confirm it or change a day. Time can be charged to grant money, match, or your own funds.
+- When the week is approved, the cost lands on the right program. Staff sign their timesheets, a supervisor approves, and the report is ready in Excel.
+
+## Timesheets, finances and Insight
+
+Programs uses the work already in HelpOne. All of it is in the one plan.
+
+- [**HR Solutions** Staff sign their timesheets, and a supervisor approves.](https://www.helponesoftware.com/hr-solutions)
+- [**Finances** Budget versus actual, by program, with the totals waiting.](https://www.helponesoftware.com/finances)
+- [**Insight** The same program and grant numbers, in charts.](https://www.helponesoftware.com/insight)
+
+## Who It's For
+
+[Faith Communities](https://www.helponesoftware.com/faith-communities) [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth) [Animal Rescues](https://www.helponesoftware.com/animal-rescues) [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture) [Community Groups](https://www.helponesoftware.com/community-groups) [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+
+## A page for each module
+
+More detail, more screenshots. All of it is in the one plan.
+
+- [**Volunteer Management** Sign-ups, shifts, check-in and approved hours.](https://www.helponesoftware.com/volunteer-management)
+- [**Event Management** RSVPs, tickets, schedules and event P&L.](https://www.helponesoftware.com/event-management)
+- [**Fundraising** Gifts, pledges, auctions and sponsorships.](https://www.helponesoftware.com/fundraising)
+- [**Donors & Contacts** One record per person, with giving and follow-ups.](https://www.helponesoftware.com/donors-and-contacts)
+- [**Participants** The people you serve, in one list.](https://www.helponesoftware.com/participants)
+- [**Finances** Fund balances, statements and year-end reports.](https://www.helponesoftware.com/finances)
+- [**Memberships** Levels, renewals, a member directory and dues.](https://www.helponesoftware.com/memberships)
+- [**Programs** Usual splits, weekly timesheets, and grant reports.](https://www.helponesoftware.com/programs)
+- [**HR Solutions** Onboarding, e-sign, reviews and time off.](https://www.helponesoftware.com/hr-solutions)
+- [**Policies & Procedures** Policy books, approvals and signed copies.](https://www.helponesoftware.com/policies-and-procedures)
+- [**Training Tracking** Who has finished which training, and who is due.](https://www.helponesoftware.com/training-tracking)
+- [**Board Management** Meetings, votes, documents and conflict-of-interest forms.](https://www.helponesoftware.com/board-management)
+- [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
+- [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
+
+FUTURE-PROOF FROM DAY ONE
+
+## Even if you don't need every module today,
+you're still ready for tomorrow.
+
+Start with only what you need. Simply hide the rest – they disappear from your dashboard.
+
+Your clean dashboard today
+
+👥
+
+Volunteer Mgmt
+
+ACTIVE
+
+🎟️
+
+Events
+
+ACTIVE
+
+💰
+
+Fundraising
+
+HIDDEN – tap to activate
+
+📊
+
+Finances
+
+HIDDEN – tap to activate
+
+Grow at your pace. One platform forever.
+
+One plan. Every module.
+
+## Try every module free for 60 days
+
+MonthlyYearly two months free
+
+$299/month
+
+or $2,990/year (two months free)
+
+Choose yearly at checkout or when your trial ends.
+
+No contracts. Cancel anytime in two clicks, and take your data with you.
+
+60-day free trial, no card needed. When it ends, everything is saved and read-only until you choose a plan.
+
+Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
+
+Bringing your data from other tools? We'll move it in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
