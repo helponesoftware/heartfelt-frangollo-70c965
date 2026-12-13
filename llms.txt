@@ -12,7 +12,7 @@ Key facts (from this website):
 - White label (HelpOne under your name, for associations, networks and consultants): contact us. See https://www.helponesoftware.com/white-label.
 - Assistant: "Ask HelpOne" answers plain questions from your own data (only what your login can see); the "Daily brief" lists today's to-dos on the dashboard or by email at 7 AM.
 - NYCON members: $249/month per organization or $2,490/year, plus free migration. Every module included; same 60-day free trial. Mention NYCON when you start, or email hello@helponesoftware.com, to claim the member rate.
-- Payments: HelpOne Payments is coming soon and is not live yet. Planned pricing at launch: flat rate $1.75/transaction + $15/month when you bring your own processor, or interchange-plus (IC+) when HelpOne handles processing. When it launches, a HelpOne subscription will not be required to use HelpOne Payments.
+- Payments: HelpOne accepts card payments online for donations, events and memberships.
 - Security: AES-256 encryption; GDPR-aligned data practices; hashed passwords, rate-limited sign-in and optional Google sign-in (multi-factor authentication is live and required for owners and administrators of paid organizations); automated security and tenant-isolation tests on every release.
 - Onboarding: start with the 60-day free trial (no card needed), or book a demo and we'll walk you through it; most organizations are up and running within 2–4 weeks.
 - Founder & CEO: Edward Zaremba. Strategic technology partner: Citinet Solutions.
@@ -40,8 +40,8 @@ Key facts (from this website):
 - [IT & Operations](https://www.helponesoftware.com/it-asset-tracking-management): Equipment and subscription tracking, plus operations: grants timesheets and budget vs actual, access groups, editable pick lists, Mailchimp sync.
 - [My HelpOne](https://www.helponesoftware.com/my-helpone): Personal dashboard for staff: action items, events, calendar, timesheets and time-off requests.
 - [Admin](https://www.helponesoftware.com/admin): One page to see who has access to what, who is signed in and what changed: a searchable people list with access groups, 2-step status and last sign-in, bulk actions, a what-can-this-person-do view, an activity trail with CSV download, and security controls.
-- [Payments](https://www.helponesoftware.com/payments): Coming soon. Planned flat-rate or IC+ payment processing with QR codes, hosted pages and embeddable forms.
-- [Switching to HelpOne Payments](https://www.helponesoftware.com/switching-to-helpone-payments): How switching payment processing to HelpOne will work once payments launch (coming soon).
+- [Payments](https://www.helponesoftware.com/payments): HelpOne accepts card payments online for donations, events and memberships.
+- [Switching to HelpOne Payments](https://www.helponesoftware.com/switching-to-helpone-payments): How switching payment processing to HelpOne works.
 
 ## Pricing and getting started
 
