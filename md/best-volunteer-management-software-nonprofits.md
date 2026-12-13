@@ -180,7 +180,7 @@ For most small nonprofits: online sign-up, shift scheduling with waitlists, digi
 
 **What does HelpOne include for volunteer scheduling?**
 
-Yes. HelpOne includes volunteer scheduling and hours, along with much more than volunteers, for $299/month or $2,990/year with every module. HelpOne fits best when volunteers are one part of a bigger job.
+HelpOne includes volunteer scheduling and hours, along with much more than volunteers, for $299/month or $2,990/year with every module. HelpOne fits best when volunteers are one part of a bigger job.
 
 **Can I try HelpOne first?**
 
