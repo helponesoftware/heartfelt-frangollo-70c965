@@ -65,7 +65,7 @@ Not every nonprofit needs everything. Prices checked Oct 2026 on each vendor's p
 
 - HelpOne is newer than Bloomerang. We ship fast, but some edge cases are still being smoothed out.
 - Bloomerang's donor analytics go further than HelpOne's today.
-- HelpOne produces GAAP-ready statements under ASC 958. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
+- HelpOne produces GAAP-ready statements under ASC 958. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down.
 
 ## Moving over
 
