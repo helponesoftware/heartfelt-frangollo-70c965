@@ -50,7 +50,7 @@ Donors and fundraising are the main job. You like a CRM that charges by revenue,
 | Email & text | Yes. Email, and 1,000 texts a month included. | Yes. Email marketing and text messaging. |
 | Volunteers | Yes. Online sign-up with waivers, shifts, waitlists, self check-in, approved hours. | Yes, with the Volunteers module (extra cost): roles, shift management, timesheets, self-service. |
 | Events | Yes. Free RSVPs with QR codes, tickets in each person's giving history, event P&L. | Yes, with the Events module (extra cost): ticketing, seating charts, registrations, waitlists, auto-reminders. |
-| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. | Not listed. Neon lists a QuickBooks sync for accounting. |
+| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. A draft Form 990 worksheet and a CHAR500 worksheet, built automatically from your books for your accountant to review. | Not listed. Neon lists a QuickBooks sync for accounting. |
 | Board management | Yes. Board portal, meetings, votes, conflict-of-interest forms, terms, skills matrix. | Not listed |
 | HR, onboarding & e-sign | Yes. Onboarding documents with e-sign, reviews, time off, timesheets. | Not listed |
 | Training, policies, IT & equipment | Yes. Training records, policies, equipment and software tracking. | Not listed |
@@ -67,7 +67,7 @@ Donors and fundraising are the main job. You like a CRM that charges by revenue,
 
 - **One price.** $299 a month or $2,990 a year covers every module. Volunteers and events aren't add-ons.
 - **The whole organization.** Volunteers, donors, events, HR, training, policies, board and finance share one login and one record per person.
-- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
+- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and A draft Form 990 worksheet and a CHAR500 worksheet, built automatically from your books for your accountant to review. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
 - **Easy to leave.** No contracts. Cancel anytime in two clicks, and take your data with you.
 
 Typical cost of separate tools for volunteers, HR, e-sign, events and a donor database: about $1,500 a month on average (our estimate; yours will vary).

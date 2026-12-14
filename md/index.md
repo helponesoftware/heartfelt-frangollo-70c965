@@ -85,13 +85,13 @@ The 990
 
 ## The 990 is the part everyone dreads.
 
-Every year it means chasing numbers across emails and spreadsheets, and asking people for the one report nobody saved. HelpOne builds the statements and schedules the 990 needs straight from your books, so your accountant isn't starting from scratch.
+Every year it means chasing numbers across emails and spreadsheets, and asking people for the one report nobody saved. HelpOne builds a draft Form 990 worksheet from your books, with the lines already filled and each account mapped to its line, so your accountant isn't starting from scratch.
 
-- The four nonprofit financial statements, plus the trial balance and general ledger
-- Functional expenses, split into program, management and fundraising
-- Schedule B and a Schedule G Part II event view
-- Volunteer count and hours
-- A draft CHAR500 page for New York charities, for your accountant to review
+- A draft Form 990 worksheet, with the lines already filled from your books
+- Each account mapped to its line on the 990, and you can change any mapping with one tap
+- Schedule B, kept confidential, plus the four nonprofit financial statements
+- A CHAR500 worksheet for New York charities, following the real CHAR500 parts and lines
+- Download the draft 990 worksheet as a PDF for your accountant
 
 HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down.
 
