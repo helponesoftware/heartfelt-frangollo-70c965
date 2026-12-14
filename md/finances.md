@@ -35,6 +35,24 @@ No transaction caps. No per-record fees. No vendor limits. Ever.
 
 Schedule B and functional expenses built automatically, from the same GAAP-ready books.
 
+The 990
+
+## The 990 is the part everyone dreads.
+
+Every year it means chasing numbers across emails and spreadsheets, and asking people for the one report nobody saved. HelpOne builds the statements and schedules the 990 needs straight from your books, so your accountant isn't starting from scratch.
+
+- The four nonprofit financial statements, plus the trial balance and general ledger
+- Functional expenses, split into program, management and fundraising
+- Schedule B and a Schedule G Part II event view
+- Volunteer count and hours
+- A draft CHAR500 page for New York charities, for your accountant to review
+
+HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down.
+
+[See the board package in Insight](https://www.helponesoftware.com/insight#board-package)
+
+Compliance: filing dates and the reports your accountant needs. Real screen, sample data.
+
 ## Core Features. Pure Clarity.
 
 From chart of accounts to one-click compliance – everything flows together.

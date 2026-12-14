@@ -81,6 +81,24 @@ Start with your board [See the graphs and reports behind it in Insight](https://
 
 Board package, At a glance page. Real screen, sample data. Financial statements in the package are unaudited.
 
+The 990
+
+## The 990 is the part everyone dreads.
+
+Every year it means chasing numbers across emails and spreadsheets, and asking people for the one report nobody saved. HelpOne builds the statements and schedules the 990 needs straight from your books, so your accountant isn't starting from scratch.
+
+- The four nonprofit financial statements, plus the trial balance and general ledger
+- Functional expenses, split into program, management and fundraising
+- Schedule B and a Schedule G Part II event view
+- Volunteer count and hours
+- A draft CHAR500 page for New York charities, for your accountant to review
+
+HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down.
+
+[See the finance reports](https://www.helponesoftware.com/finances)
+
+Compliance: filing dates and the reports your accountant needs. Real screen, sample data.
+
 Ask HelpOne
 
 ## Ask a plain question. Get the answer from your own data.
