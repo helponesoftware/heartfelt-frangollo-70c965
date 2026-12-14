@@ -95,9 +95,9 @@ How secure is HelpOne?
 
 Each organization's data is walled off at the database level with row-level security, so one organization can never see another's records. AES-256 encryption and role-based access control. Hashed passwords, rate-limited sign-in, and optional Google sign-in. Multi-factor authentication is live and required for owners and administrators of paid organizations. We run automated security and tenant-isolation tests on every release.
 
-Is HelpOne compliant with IRS Form 990?
+Does HelpOne do our 990?
 
-HelpOne builds 990-ready reports straight from your books, including Schedule B and functional expenses built automatically, plus volunteer hours, donations and in-kind gifts. For New York charities, it also builds a draft CHAR500 page for accountant review. Your organization or its accountant prepares, signs and files the return.
+HelpOne doesn't prepare or file the 990. It builds the 990-ready statements and schedules your accountant prepares the return from, straight from your books: the four nonprofit financial statements, functional expenses, Schedule B, event receipts and volunteer hours. For New York charities, the board package includes a draft CHAR500 page for your accountant to review. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down. Your organization or its accountant prepares, signs and files the return.
 
 Do you have a data breach plan?
 
