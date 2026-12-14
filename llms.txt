@@ -20,7 +20,6 @@ Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a 
 - Small and mid-size nonprofits, faith communities, schools and youth groups, animal rescues, arts groups, community groups and associations that want one system and one price instead of separate tools for volunteers, members, donors, events and the books.
 - Teams that were quoted per-user or per-contact pricing and want a flat price with unlimited users.
 - Organizations switching from spreadsheets, sign-up sheets, a membership tool or a donor database who want help moving their data.
-- Where another tool may fit better (for example a specialized major-gift fundraising CRM), the comparison pages below say so plainly.
 
 ## Key facts
 
@@ -43,7 +42,7 @@ Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a 
 - [Donors & Contacts](https://www.helponesoftware.com/donors-and-contacts): one record per person with giving and volunteer hours, notes, duplicate merge, email list sync.
 - [Insight](https://www.helponesoftware.com/insight): board-ready reports and the one-click board package.
 - [Ask HelpOne](https://www.helponesoftware.com/product#ask): Ask HelpOne: a built-in AI assistant for staff. Ask questions in plain English and get answers from your own records. It's read-only and limited to what your login can see.
-- [Finances](https://www.helponesoftware.com/finances): nonprofit financial statements, fund accounting, giving statements, auto-filled Form 990.
+- [Finances](https://www.helponesoftware.com/finances): nonprofit financial statements, fund accounting, giving statements, 990-ready reports and a draft CHAR500 page.
 - [Board Management](https://www.helponesoftware.com/board-management): members, committees, meetings, minutes, votes, e-signatures, conflict-of-interest tracking, board portal.
 - [HR Solutions](https://www.helponesoftware.com/hr-solutions), [Policies & Procedures](https://www.helponesoftware.com/policies-and-procedures), [Training Tracking](https://www.helponesoftware.com/training-tracking), [Participants](https://www.helponesoftware.com/participants), [Programs and grant timesheets](https://www.helponesoftware.com/programs), [IT & Operations](https://www.helponesoftware.com/it-asset-tracking-management), [My HelpOne](https://www.helponesoftware.com/my-helpone), [Admin](https://www.helponesoftware.com/admin), [Payments](https://www.helponesoftware.com/payments).
 
@@ -69,6 +68,9 @@ Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a 
 - [Virtuous alternative](https://www.helponesoftware.com/virtuous-alternative)
 - [Best donor management software for small nonprofits](https://www.helponesoftware.com/best-donor-management-software-small-nonprofits)
 - [Best volunteer management software for nonprofits](https://www.helponesoftware.com/best-volunteer-management-software-nonprofits)
+- [Best membership software for nonprofits](https://www.helponesoftware.com/best-membership-software-nonprofits)
+- [Best software for small nonprofits](https://www.helponesoftware.com/best-software-for-small-nonprofits)
+- [Volunteer and membership software in one place](https://www.helponesoftware.com/volunteer-and-membership-software)
 
 Competitor prices on those pages are taken from each company's public pages on the date shown on the page. Check the competitor's site for current prices.
 

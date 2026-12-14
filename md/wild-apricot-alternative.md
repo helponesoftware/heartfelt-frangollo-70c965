@@ -77,9 +77,9 @@ We'll move your data in for you. [See how switching works](https://www.helponeso
 
 ## Questions
 
-**Is HelpOne cheaper than Wild Apricot?**
+**How does HelpOne's pricing compare?**
 
-It depends on your size. Wild Apricot starts at $66 a month for 100 contacts and goes up as your contact count grows. HelpOne is $299 a month or $2,990 a year at any size, and it also covers volunteers, donors, events, finances, HR and board. If you pay for other tools too, HelpOne usually costs less overall.
+One price covers volunteers, members, donors, events and board reports, with unlimited users. No add-ons as you grow.
 
 **Can I import my members from Wild Apricot?**
 

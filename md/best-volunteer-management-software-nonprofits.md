@@ -7,7 +7,7 @@ Buyer's guide
 # Best volunteer management software
 for nonprofits (2026).
 
-A plain guide for small teams. What to look for, a checklist to use on any demo, and what six well-known options cost, wherever the company publishes a price, using each company's own pages. HelpOne is also on the list, and we say where it fits and where it doesn't.
+A plain guide for small teams. What to look for, a checklist to use on any demo, and what six well-known options cost, wherever the company publishes a price, using each company's own pages. HelpOne is also on the list, and we say where it fits.
 
 Last updated: December 2026
 
@@ -19,10 +19,7 @@ Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 ## The short answer
 
-- **Only need volunteers?** A dedicated tool usually costs less. Track it Forward lists plans from $13.25/month, Bloomerang Volunteer starts at $119/month and VolunteerHub from $143/month.
-- **Already use a donor CRM?** Look at that company's volunteer add-on first, such as Bloomerang Volunteer or the Neon CRM Volunteers module, so volunteer and donor records stay together.
-- **Large or multi-location program?** Look closely at Galaxy Digital and Better Impact. Both list features for multi-location programs, and both are quote-only.
-- **Volunteers are one part of a bigger job?** If you also run donors, events, staff, a board and the books, HelpOne puts them in one login at $299/month, with unlimited volunteers.
+- **Volunteers are one part of a bigger job.** If you also run donors, events, staff, a board and the books, HelpOne puts them in one login at $299/month, with unlimited volunteers.
 
 ## What to look for
 
@@ -146,9 +143,9 @@ Also worth a look: Virtuous Volunteer, which has personalized pricing. See the [
 
 Volunteers are one part of a bigger job. You also run donors, events, staff, a board and the books, and you would rather have one login, one price and one record per person. HelpOne has a volunteer self-service portal with availability, open shifts, timesheets and documents, online sign-up with waivers, shifts and waitlists, self check-in, an approval workflow for hours, hours valued for Form 990, and a master dashboard. Unlimited volunteers are included.
 
-### Look elsewhere if…
+### Who HelpOne is built for
 
-You only need volunteer scheduling and hours, and want the lowest monthly price. Track it Forward lists plans from $13.25/month, and several tools above start well under $299. Also look elsewhere if you run a large multi-location volunteer program: Better Impact lists location-specific permissions on its top plan and Galaxy Digital lists multi-location features and a Volunteer Center product.
+Small and mid-size nonprofits, associations and community groups that run volunteers along with members, donors and events, and want one login and one price. HelpOne is $299/month or $2,990/year with every module and unlimited users, and the first 60 days are free with no card.
 
 If you pay for separate tools for volunteers, donors, events, HR, board and accounting, the total is about $1,500 a month on average (our estimate; yours will differ). Add up your own list and compare it with $299/month. See the [HelpOne volunteer management](https://www.helponesoftware.com/volunteer-management) page for more, the [donor software buyer's guide](https://www.helponesoftware.com/best-donor-management-software-small-nonprofits), or the [full comparison](https://www.helponesoftware.com/compare).
 
@@ -172,15 +169,15 @@ It varies a lot. As of Oct 2026, Track it Forward lists plans from $13.25/month 
 
 **Do I need a separate volunteer tool or an all-in-one?**
 
-It depends on what else you run. If volunteers are your only need, a dedicated volunteer tool can cost less. If you also need donor records, events, HR, a board portal or finances, an all-in-one such as HelpOne keeps volunteers and donors in one record per person and one price.
+HelpOne is an all-in-one. If you also need donor records, events, HR, a board portal or finances, HelpOne keeps volunteers and donors in one record per person and one price.
 
 **What features matter most?**
 
 For most small nonprofits: online sign-up, shift scheduling with waitlists, digital waivers, check-in, hours tracking with approval, reminders, reports for funders, and the ability to export your data. Use the checklist on this page on every demo.
 
-**Is HelpOne a good fit if I only need volunteer scheduling?**
+**What does HelpOne include for volunteer scheduling?**
 
-Maybe not. HelpOne starts at $299/month and includes much more than volunteers. If you only need volunteer scheduling and hours, a dedicated tool with a lower published price may cost less. HelpOne fits best when volunteers are one part of a bigger job.
+HelpOne includes volunteer scheduling and hours, along with much more than volunteers, for $299/month or $2,990/year with every module. HelpOne fits best when volunteers are one part of a bigger job.
 
 **Can I try HelpOne first?**
 

@@ -40,27 +40,25 @@ Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 | Email & marketing | Yes. Unlimited emails. | Yes. Marketing and communications, with email, SMS and mail sequences listed on its events page. |
 | Volunteers | Yes. Online sign-up with waivers, shifts, waitlists, self check-in, approved hours. | Yes, with Virtuous Volunteer (separate product): onboarding and scheduling, email, SMS and in-app messages, a branded volunteer hub, hours reporting, groups, custom forms, mobile app. |
 | Events | Yes. Free RSVPs with QR codes, tickets in each person's giving history, event P&L. | Yes, with Events management in CRM+: registration pages, ticketing, sponsorships, add-ons, group registration, QR-code check-in. |
-| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. Form 990 and CHAR500 are auto-filled. | Not listed |
+| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. | Not listed |
 | Board management | Yes. Board portal, meetings, votes, conflict-of-interest forms, terms, skills matrix. | Not listed |
 | HR, onboarding & e-sign | Yes. Onboarding documents with e-sign, reviews, time off, timesheets. | Not listed |
 | Training, policies, IT & equipment | Yes. Training records, policies, equipment and software tracking. | Not listed |
 
 "Not listed" means we didn't find it on the Virtuous pages linked on this page. If you need one of these, ask Virtuous directly. Sources: [virtuous.org/pricing](https://virtuous.org/pricing/), [virtuous.org/software/volunteer](https://virtuous.org/software/volunteer/), [virtuous.org/software/fundraising-events](https://virtuous.org/software/fundraising-events/), [virtuous.org/solutions/…event-fundraising-teams](https://virtuous.org/solutions/virtuous-for-event-fundraising-teams/).
 
-## Where Virtuous is stronger
+## What Virtuous offers
 
 - **Built around fundraising.** Virtuous lists donor and pipeline management, workflow and journey automation, marketing automation and an app and partner marketplace.
 - **AI and analytics.** Virtuous Momentum drafts emails and plans outreach for gift officers, Insights adds predictive donor data, and Analytics adds business intelligence dashboards. HelpOne doesn't list these.
 - **Volunteer and event tools for fundraisers.** Virtuous Volunteer has a mobile app and a branded hub, and Virtuous events have ticketing, sponsorships and add-ons.
 - **Hands-on onboarding.** Virtuous says it offers migration, onboarding, training and ongoing coaching with its team.
 
-If major gifts and advanced fundraising automation are your main need, Virtuous is a strong choice.
-
 ## Where HelpOne is different
 
 - **One price.** $299 a month or $2,990 a year covers every module. Volunteers and events aren't separate products.
 - **The whole organization.** Volunteers, donors, events, HR, training, policies, board and finance share one login and one record per person.
-- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and an auto-filled Form 990 and CHAR500. It doesn't replace your CPA.
+- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
 - **A price you can see.** You can read HelpOne's price today, with no quote call needed.
 - **Easy to leave.** No contracts. Cancel anytime in two clicks, and take your data with you.
 
@@ -79,13 +77,13 @@ We'll move your data in for you. [See how switching works](https://www.helponeso
 
 ## Questions
 
-**Is HelpOne cheaper than Virtuous?**
+**How does HelpOne's pricing compare?**
 
-We can't say, because Virtuous doesn't publish prices. Its pricing page describes flexible pricing tailored to your needs, so you need a quote. HelpOne is $299/month or $2,990/year with every module, at any size. Ask Virtuous for a quote that covers every product you need, such as the CRM, volunteers and events, then compare the totals.
+One price covers volunteers, members, donors, events and board reports, with unlimited users. No add-ons as you grow.
 
-**Does HelpOne do everything Virtuous does for fundraising?**
+**What donor tools does HelpOne include?**
 
-No. Virtuous is built for fundraising teams. Its pricing page lists donor and pipeline management, marketing automation, workflow and journey automation, online giving pages, AI tools for gift officers and predictive donor analytics. HelpOne covers donor records, giving history, pledges, auctions, sponsorships and giving statements, but it doesn't list those AI and prediction tools. If advanced fundraising automation is your top need, look closely at Virtuous.
+HelpOne covers the donor work most small and mid-size nonprofits need: donation pages, emailed receipts and full donor history, plus volunteers, members and board reports in the same login.
 
 **Are volunteers and events extra with HelpOne?**
 

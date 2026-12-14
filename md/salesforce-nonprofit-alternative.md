@@ -50,27 +50,25 @@ You need a highly configurable platform, you have an admin or a partner to set i
 | Volunteers | Yes. Online sign-up with waivers, shifts, waitlists, self check-in, approved hours. | Yes. Volunteer Management is listed on the pricing page. |
 | Programs, outcomes & grants | Participants (the people you serve) in one list. Grants timesheets and budget vs actual. | Yes. Program Management and Outcomes and Grantmaking are listed on the pricing page. |
 | Events | Yes. Free RSVPs with QR codes, tickets in each person's giving history, event P&L. | Not listed |
-| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. Form 990 and CHAR500 are auto-filled. | An accounting subledger is listed. Full nonprofit financial statements are not listed. |
+| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. | An accounting subledger is listed. Full nonprofit financial statements are not listed. |
 | Board management | Yes. Board portal, meetings, votes, conflict-of-interest forms, terms, skills matrix. | Not listed |
 | HR, onboarding & e-sign | Yes. Onboarding documents with e-sign, reviews, time off, timesheets. | Not listed |
 | Training, policies, IT & equipment | Yes. Training records, policies, equipment and software tracking. | Not listed |
 
 "Not listed" means we didn't find it on the Salesforce pages linked above. If you need one of these, ask Salesforce directly.
 
-## Where Salesforce is stronger
+## What Salesforce offers
 
 - **Configurable.** You can shape Salesforce to unusual programs and processes, and build on it with partners and apps.
 - **Programs and grants.** Program Management and Outcomes and Grantmaking are listed on the pricing page.
 - **10 free licenses.** Through Power of Us, eligible nonprofits get 10 Nonprofit Cloud Core licenses at no cost.
 - **Scale and community.** Salesforce says over 60,000 nonprofits use it, and there is a large community of users and partners.
 
-If you need a custom-built system or heavy program tracking, Salesforce is a strong choice.
-
 ## Where HelpOne is different
 
 - **Ready to use.** Volunteers, donors, events, HR, board and finance are already built and share one login and one record per person.
 - **One price, unlimited users.** $299 a month or $2,990 a year. No per-user fees and no annual contract.
-- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and an auto-filled Form 990 and CHAR500. It doesn't replace your CPA.
+- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
 - **Easy to leave.** No contracts. Cancel anytime in two clicks, and take your data with you.
 
 Typical cost of separate tools for volunteers, HR, e-sign, events and a donor database: about $1,500 a month on average (our estimate; yours will vary).
@@ -88,17 +86,17 @@ We'll move your data in for you. [See how switching works](https://www.helponeso
 
 ## Questions
 
-**Is HelpOne cheaper than Salesforce for nonprofits?**
+**How does HelpOne's pricing compare?**
 
-It depends on how many people need a login. Salesforce Nonprofit Cloud Core starts at $70 per user per month, billed annually, and eligible nonprofits get 10 Core licenses at no cost through Power of Us. For example, at the listed price, 15 staff would be 10 free licenses plus 5 at $70, or $350 a month. HelpOne is $299 a month with unlimited users and every module. Salesforce may also need setup help, and HR, board or accounting tools are not listed on its pricing page. Check both pages for your numbers.
+One price covers volunteers, members, donors, events and board reports, with unlimited users. No add-ons as you grow.
 
 **What is NPSP, and is it going away?**
 
 NPSP is the Nonprofit Success Pack, a nonprofit data model for fundraising and program management built on the Salesforce platform. Salesforce says NPSP will continue to be supported. Nonprofit Cloud is the newer Salesforce nonprofit product. You don't have to move off NPSP because of this page; the choice is yours.
 
-**Does HelpOne do everything Salesforce does?**
+**What does HelpOne include?**
 
-No. Salesforce is a configurable platform with a large partner network, and it lists tools such as program outcomes and a grantmaking suite. HelpOne is ready to use as it comes. It covers volunteers, donors, events, HR, finances and your board, but it is not a build-it-yourself platform.
+HelpOne is ready to use as it comes. It covers volunteers, donors, events, HR, finances and your board, with every module in one plan and unlimited users.
 
 **Can I move my data from Salesforce to HelpOne?**
 

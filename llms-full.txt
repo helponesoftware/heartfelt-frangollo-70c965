@@ -20,7 +20,6 @@ Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a 
 - Small and mid-size nonprofits, faith communities, schools and youth groups, animal rescues, arts groups, community groups and associations that want one system and one price instead of separate tools for volunteers, members, donors, events and the books.
 - Teams that were quoted per-user or per-contact pricing and want a flat price with unlimited users.
 - Organizations switching from spreadsheets, sign-up sheets, a membership tool or a donor database who want help moving their data.
-- Where another tool may fit better (for example a specialized major-gift fundraising CRM), the comparison pages below say so plainly.
 
 ## Key facts
 
@@ -886,7 +885,7 @@ Each organization's data is walled off at the database level with row-level secu
 
 Is HelpOne compliant with IRS Form 990?
 
-Yes – auto-track volunteer hours, donations, and in-kind contributions. Generate audit-ready reports that map directly to IRS Form 990 line items.
+HelpOne builds 990-ready reports straight from your books, including Schedule B and functional expenses built automatically, plus volunteer hours, donations and in-kind gifts. For New York charities, it also builds a draft CHAR500 page for accountant review. Your organization or its accountant prepares, signs and files the return.
 
 Do you have a data breach plan?
 
@@ -1496,7 +1495,7 @@ Outcome: Audit-ready compliance.
 
 Every hour is automatically valued (customizable rate) and ready for Form 990 and P&L. One-click export. No spreadsheets.
 
-Outcome: Hours that file themselves.
+Outcome: Hours ready for your 990 reports.
 
 Verified volunteer hours and their estimated value, ready for Form 990 and grant reports.
 
@@ -2359,7 +2358,7 @@ Finances • Part of HelpOne
 # Nonprofit Finances,
 Rebuilt for Clarity.
 
-Nonprofit-specific chart of accounts. Real-time P&L. GAAP-ready statements under ASC 958. Fund accounting, accruals and a locked, audited ledger. Auto 990/CHAR500. Restricted funds tracking. Unlimited transactions and deep integrations, all in one login.
+Nonprofit-specific chart of accounts. Real-time P&L. GAAP-ready statements under ASC 958. Fund accounting, accruals and a locked, audited ledger. 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. Restricted funds tracking. Unlimited transactions and deep integrations, all in one login.
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
@@ -2383,9 +2382,9 @@ HelpOne Finances gives you the nonprofit reports: gifts with benefits, Schedule 
 
 No transaction caps. No per-record fees. No vendor limits. Ever.
 
-### AUTO 990 & CHAR500
+### 990-READY REPORTS
 
-One-click, auto-populated reports from the same GAAP-ready books.
+Schedule B and functional expenses built automatically, from the same GAAP-ready books.
 
 ## Core Features. Pure Clarity.
 
@@ -2413,9 +2412,9 @@ Outcome: Proper accounting without the headache.
 
 ### Compliance & Reporting
 
-Pre-built templates for IRS Form 990, 990-T, CHAR500. Auto-population, easy customization, and QuickBooks-ready exports.
+990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. Download them as PDF, an All statements PDF or an Excel workbook.
 
-Outcome: Stress-free audits and filings.
+Outcome: Hand your accountant the statements and schedules the 990 needs, straight from your books.
 
 💰
 
@@ -3280,9 +3279,9 @@ We'll move your data in for you. [See how switching works](https://www.helponeso
 
 ## Questions
 
-**Is HelpOne cheaper than Wild Apricot?**
+**How does HelpOne's pricing compare?**
 
-It depends on your size. Wild Apricot starts at $66 a month for 100 contacts and goes up as your contact count grows. HelpOne is $299 a month or $2,990 a year at any size, and it also covers volunteers, donors, events, finances, HR and board. If you pay for other tools too, HelpOne usually costs less overall.
+One price covers volunteers, members, donors, events and board reports, with unlimited users. No add-ons as you grow.
 
 **Can I import my members from Wild Apricot?**
 
@@ -3407,7 +3406,7 @@ We'll move your data in for you. [See how switching works](https://www.helponeso
 
 **Is HelpOne free like a basic sign-up sheet?**
 
-No. HelpOne is $299 a month or $2,990 a year with unlimited volunteers and every module, including donors, events, HR and finances. If you only need one sign-up sheet, a free sign-up tool may be enough.
+No. HelpOne is $299 a month or $2,990 a year with unlimited volunteers and every module, including donors, events, HR and finances.
 
 **Can volunteers sign up without staff help?**
 
@@ -3460,7 +3459,7 @@ Compare • Honest by design
 # Compare without
 the sales fog.
 
-Bloomerang, QuickBooks, and VolunteerHub each excel at something. HelpOne is all-in-one nonprofit software. Here’s a fair look at pricing shape, fit, and where we still have gaps.
+Bloomerang, QuickBooks, and VolunteerHub each excel at something. HelpOne is all-in-one nonprofit software. Here’s a fair look at pricing and fit.
 
 Last updated: December 2026
 
@@ -3494,36 +3493,19 @@ Still choosing? Read the [buyer's guide to donor management software for small n
 | Donor CRM / retention | Yes (contacts & fundraising) | Strength | No | Limited / via integrations |
 | Volunteer scheduling | Yes | Module | No | Strength |
 | Events & registration | Yes | With fundraising tools | No | Volunteer events focus |
-| Bookkeeping / GL depth | GAAP-ready ASC 958 statements, fund accounting + 990/CHAR500 | Not a GL | Strength | No |
+| Bookkeeping / GL depth | GAAP-ready ASC 958 statements, fund accounting + 990-ready reports and a draft CHAR500 page | Not a GL | Strength | No |
 | Policies & HR/training | Yes | No | No | No |
 | One login for ops | Yes | CRM-centric | Finance-centric | Volunteer-centric |
 
-## When each is the better fit
+## Who HelpOne is built for
 
-### Choose HelpOne if…
+### Small and mid-size nonprofits
 
-You’re paying for 4–8 tools, want one flat rate, and need volunteers + events + fundraising + nonprofit accounting/ops in one place—and you’re okay growing with a newer platform that still ships fast.
+You’re paying for several tools, want one flat rate, and need volunteers + events + fundraising + nonprofit accounting/ops in one place. HelpOne is $299 a month or $2,990 a year, with unlimited users.
 
-### Choose Bloomerang if…
+### Associations and community groups
 
-Donor retention CRM is the center of gravity and you want a mature fundraising specialist—even if volunteer/finance stay elsewhere and pricing climbs with your database. [Full comparison](https://www.helponesoftware.com/helpone-vs-bloomerang).
-
-### Choose QuickBooks if…
-
-You need serious bookkeeping, audit trails, and accountant workflows. Many nonprofits should keep QBO (especially via TechSoup) even if they adopt HelpOne for operations.
-
-### Choose VolunteerHub if…
-
-Volunteer program complexity is the main pain (large schedules, kiosk, specialized volunteer workflows) and you already have CRM/finance covered.
-
-## Honest limitations (HelpOne)
-
-- We’re newer than Bloomerang or QuickBooks—expect rapid iteration, not 15 years of niche edge cases polished.
-- Donor CRM depth won’t match a dedicated Bloomerang power-user setup on day one.
-- HelpOne produces GAAP-ready statements under ASC 958, but it doesn't replace your CPA. Very complex books may still fit QuickBooks better.
-- Specialized volunteer shops may still prefer VolunteerHub’s depth for large-scale scheduling alone.
-
-We’d rather lose a deal on honesty than win one on fog. Fact-check us on a demo.
+Run volunteers, members, donors and events from one login, at one price.
 
 ## See your stack side by side
 
@@ -3544,6 +3526,14 @@ Bring your current tools list—we’ll map overlap, gaps, and a realistic migra
 - [Donor software buyer's guide →](https://www.helponesoftware.com/best-donor-management-software-small-nonprofits)
 - [Volunteer software guide →](https://www.helponesoftware.com/best-volunteer-management-software-nonprofits)
 - [Savings calculator →](https://www.helponesoftware.com/calculator)
+
+## Buyer's guides
+
+- [Best software for small nonprofits](https://www.helponesoftware.com/best-software-for-small-nonprofits)
+- [Best membership software for nonprofits](https://www.helponesoftware.com/best-membership-software-nonprofits)
+- [Volunteer and membership software in one place](https://www.helponesoftware.com/volunteer-and-membership-software)
+- [Best donor management software for small nonprofits](https://www.helponesoftware.com/best-donor-management-software-small-nonprofits)
+- [Best volunteer management software for nonprofits](https://www.helponesoftware.com/best-volunteer-management-software-nonprofits)
 
 One plan. Every module.
 

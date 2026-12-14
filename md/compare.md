@@ -7,7 +7,7 @@ Compare • Honest by design
 # Compare without
 the sales fog.
 
-Bloomerang, QuickBooks, and VolunteerHub each excel at something. HelpOne is all-in-one nonprofit software. Here’s a fair look at pricing shape, fit, and where we still have gaps.
+Bloomerang, QuickBooks, and VolunteerHub each excel at something. HelpOne is all-in-one nonprofit software. Here’s a fair look at pricing and fit.
 
 Last updated: December 2026
 
@@ -41,36 +41,19 @@ Still choosing? Read the [buyer's guide to donor management software for small n
 | Donor CRM / retention | Yes (contacts & fundraising) | Strength | No | Limited / via integrations |
 | Volunteer scheduling | Yes | Module | No | Strength |
 | Events & registration | Yes | With fundraising tools | No | Volunteer events focus |
-| Bookkeeping / GL depth | GAAP-ready ASC 958 statements, fund accounting + 990/CHAR500 | Not a GL | Strength | No |
+| Bookkeeping / GL depth | GAAP-ready ASC 958 statements, fund accounting + 990-ready reports and a draft CHAR500 page | Not a GL | Strength | No |
 | Policies & HR/training | Yes | No | No | No |
 | One login for ops | Yes | CRM-centric | Finance-centric | Volunteer-centric |
 
-## When each is the better fit
+## Who HelpOne is built for
 
-### Choose HelpOne if…
+### Small and mid-size nonprofits
 
-You’re paying for 4–8 tools, want one flat rate, and need volunteers + events + fundraising + nonprofit accounting/ops in one place—and you’re okay growing with a newer platform that still ships fast.
+You’re paying for several tools, want one flat rate, and need volunteers + events + fundraising + nonprofit accounting/ops in one place. HelpOne is $299 a month or $2,990 a year, with unlimited users.
 
-### Choose Bloomerang if…
+### Associations and community groups
 
-Donor retention CRM is the center of gravity and you want a mature fundraising specialist—even if volunteer/finance stay elsewhere and pricing climbs with your database. [Full comparison](https://www.helponesoftware.com/helpone-vs-bloomerang).
-
-### Choose QuickBooks if…
-
-You need serious bookkeeping, audit trails, and accountant workflows. Many nonprofits should keep QBO (especially via TechSoup) even if they adopt HelpOne for operations.
-
-### Choose VolunteerHub if…
-
-Volunteer program complexity is the main pain (large schedules, kiosk, specialized volunteer workflows) and you already have CRM/finance covered.
-
-## Honest limitations (HelpOne)
-
-- We’re newer than Bloomerang or QuickBooks—expect rapid iteration, not 15 years of niche edge cases polished.
-- Donor CRM depth won’t match a dedicated Bloomerang power-user setup on day one.
-- HelpOne produces GAAP-ready statements under ASC 958, but it doesn't replace your CPA. Very complex books may still fit QuickBooks better.
-- Specialized volunteer shops may still prefer VolunteerHub’s depth for large-scale scheduling alone.
-
-We’d rather lose a deal on honesty than win one on fog. Fact-check us on a demo.
+Run volunteers, members, donors and events from one login, at one price.
 
 ## See your stack side by side
 
@@ -91,6 +74,14 @@ Bring your current tools list—we’ll map overlap, gaps, and a realistic migra
 - [Donor software buyer's guide →](https://www.helponesoftware.com/best-donor-management-software-small-nonprofits)
 - [Volunteer software guide →](https://www.helponesoftware.com/best-volunteer-management-software-nonprofits)
 - [Savings calculator →](https://www.helponesoftware.com/calculator)
+
+## Buyer's guides
+
+- [Best software for small nonprofits](https://www.helponesoftware.com/best-software-for-small-nonprofits)
+- [Best membership software for nonprofits](https://www.helponesoftware.com/best-membership-software-nonprofits)
+- [Volunteer and membership software in one place](https://www.helponesoftware.com/volunteer-and-membership-software)
+- [Best donor management software for small nonprofits](https://www.helponesoftware.com/best-donor-management-software-small-nonprofits)
+- [Best volunteer management software for nonprofits](https://www.helponesoftware.com/best-volunteer-management-software-nonprofits)
 
 One plan. Every module.
 

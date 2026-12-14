@@ -45,7 +45,7 @@ Free RSVPs with QR codes. Tickets and gifts land in each person's giving history
 
 Finances
 
-GAAP-ready nonprofit statements under ASC 958, with fund accounting and restricted funds. Form 990 and CHAR500 are auto-filled. Export to Excel or PDF.
+GAAP-ready nonprofit statements under ASC 958, with fund accounting and restricted funds. 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. Export to Excel or PDF.
 
 [Finances](https://www.helponesoftware.com/finances)
 
@@ -103,7 +103,7 @@ Yes. Migration is free for NYCON members. Send us your spreadsheets or an export
 
 60 days with every module, and no card needed. When the trial ends, everything is saved and read-only until you choose a plan. Mention NYCON when you start to get the member rate.
 
-**What if it's not a fit?**
+**Can I cancel anytime?**
 
 No contracts. Cancel anytime in two clicks, and take your data with you.
 

@@ -79,7 +79,7 @@ We'll move your data in for you. [See how switching works](https://www.helponeso
 
 **Is HelpOne free like a basic sign-up sheet?**
 
-No. HelpOne is $299 a month or $2,990 a year with unlimited volunteers and every module, including donors, events, HR and finances. If you only need one sign-up sheet, a free sign-up tool may be enough.
+No. HelpOne is $299 a month or $2,990 a year with unlimited volunteers and every module, including donors, events, HR and finances.
 
 **Can volunteers sign up without staff help?**
 

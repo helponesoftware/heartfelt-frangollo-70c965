@@ -49,27 +49,25 @@ Prices checked Oct 2026 from [bloomerang.com/pricing](https://bloomerang.com/pri
 | Online giving & fundraising | Yes. Gifts, pledges, auctions, sponsorships, giving statements. | Yes. Donation forms, peer-to-peer, auctions, text fundraising. |
 | Volunteers | Yes. Online sign-up with waivers, shifts, waitlists, self check-in, approved hours. | Yes, with Bloomerang Volunteer: scheduling, waivers, background checks, mobile app. |
 | Events | Yes. Free RSVPs with QR codes, tickets in each person's giving history, event P&L. | Yes, as part of Bloomerang Fundraising. |
-| Accounting & finance | GAAP-ready nonprofit financial statements under ASC 958 (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting, accruals and a locked, audited ledger. Set your own fiscal year. Export to Excel or typeset PDF statements. Form 990 and CHAR500 are auto-filled. | Not listed |
+| Accounting & finance | GAAP-ready nonprofit financial statements under ASC 958 (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting, accruals and a locked, audited ledger. Set your own fiscal year. Export to Excel or typeset PDF statements. 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. | Not listed |
 | Board management | Yes. Board portal, meetings, votes, conflict-of-interest forms, terms, skills matrix. | Not listed |
 | HR, onboarding & e-sign | Yes | Not listed |
 | Training, policies, IT & equipment | Yes | Not listed |
 
 "Not listed" means we didn't find it on Bloomerang's pricing page. If you need one of these, ask Bloomerang directly.
 
-## Where Bloomerang is stronger
+## What Bloomerang offers
 
 - Bloomerang has been a donor CRM for much longer than HelpOne has existed. Its retention and donor-insight tools go deeper.
 - The Giving Platform includes predictive donor insights and Prospect AI.
 - It has mobile apps for fundraisers, donors and volunteers.
 
-If deep donor analytics is the main thing you need, Bloomerang is a strong choice.
-
 ## Where HelpOne is different
 
 - **One price.** $299 a month or $2,990 a year covers every module. It doesn't change as your list grows.
 - **The whole organization.** Volunteers, donors, events, HR, training, policies, board and finance share one login and one record per person.
-- **Real nonprofit accounting.** GAAP-ready statements under ASC 958, fund accounting, accruals and a locked, audited ledger, with Excel and PDF export. It doesn't replace your CPA.
-- **Form 990 and CHAR500.** Approved volunteer hours and your finance data flow into an auto-filled Form 990 and CHAR500.
+- **Real nonprofit accounting.** GAAP-ready statements under ASC 958, fund accounting, accruals and a locked, audited ledger, with Excel and PDF export. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down.
+- **990-ready reports.** Approved volunteer hours and your finance data flow into 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review.
 - **Easy to leave.** No contracts. Cancel anytime in two clicks, and take your data with you.
 
 ## Switching from Bloomerang
@@ -85,13 +83,13 @@ We'll move your data in for you. [See how switching works](https://www.helponeso
 
 ## Questions
 
-**Is HelpOne cheaper than Bloomerang?**
+**How does HelpOne's pricing compare?**
 
-It depends on what you need. Bloomerang's CRM starts at $125/month, billed annually, with Fundraising from $40/month (sold with the CRM) and Volunteer from $119/month, and its pricing is constituent-based. Pricing as of Oct 2026, check their site. HelpOne is $299/month or $2,990/year for every module, at any size. If you also pay for HR, board, e-sign or accounting tools, HelpOne usually costs less overall. Check both pricing pages for your size.
+One price covers volunteers, members, donors, events and board reports, with unlimited users. No add-ons as you grow.
 
-**Does HelpOne do everything Bloomerang does for donors?**
+**What donor tools does HelpOne include?**
 
-Not everything. HelpOne covers donor records, giving history, pledges, giving statements, duplicate merge and Mailchimp sync. Bloomerang's donor analytics, such as predictive giving insights and Prospect AI, go further.
+HelpOne covers the donor work most small and mid-size nonprofits need: donation pages, emailed receipts and full donor history, plus volunteers, members and board reports in the same login.
 
 **Does HelpOne have accounting?**
 

@@ -50,27 +50,24 @@ Donors and fundraising are the main job. You like a CRM that charges by revenue,
 | Email & text | Yes. Email, and 1,000 texts a month included. | Yes. Email marketing and text messaging. |
 | Volunteers | Yes. Online sign-up with waivers, shifts, waitlists, self check-in, approved hours. | Yes, with the Volunteers module (extra cost): roles, shift management, timesheets, self-service. |
 | Events | Yes. Free RSVPs with QR codes, tickets in each person's giving history, event P&L. | Yes, with the Events module (extra cost): ticketing, seating charts, registrations, waitlists, auto-reminders. |
-| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. Form 990 and CHAR500 are auto-filled. | Not listed. Neon lists a QuickBooks sync for accounting. |
+| Accounting & finance | Yes. Nonprofit financial statements (financial position, activities by donor restriction, functional expenses and cash flows), with fund accounting. Export to Excel or PDF. 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. | Not listed. Neon lists a QuickBooks sync for accounting. |
 | Board management | Yes. Board portal, meetings, votes, conflict-of-interest forms, terms, skills matrix. | Not listed |
 | HR, onboarding & e-sign | Yes. Onboarding documents with e-sign, reviews, time off, timesheets. | Not listed |
 | Training, policies, IT & equipment | Yes. Training records, policies, equipment and software tracking. | Not listed |
 
 "Not listed" means we didn't find it on the Neon CRM pages linked above. If you need one of these, ask Neon One directly.
 
-## Where Neon CRM is stronger
+## What Neon CRM offers
 
 - **Built around fundraising.** Neon CRM lists a 360° donor view, 50+ pre-built reports, automated workflows and peer-to-peer fundraising.
 - **Memberships.** A Memberships module with auto-renewals, levels and tiers, and a member portal.
 - **Support.** Neon says free live support by phone, email and chat is included for every Neon CRM customer.
-- **A lower starting price.** $99/month is less than $299/month if donors are all you need.
-
-If fundraising and memberships are your main need, Neon CRM is a strong choice.
 
 ## Where HelpOne is different
 
 - **One price.** $299 a month or $2,990 a year covers every module. Volunteers and events aren't add-ons.
 - **The whole organization.** Volunteers, donors, events, HR, training, policies, board and finance share one login and one record per person.
-- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and an auto-filled Form 990 and CHAR500. It doesn't replace your CPA.
+- **Nonprofit finances.** Financial statements with fund accounting, Excel and PDF export, and 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down..
 - **Easy to leave.** No contracts. Cancel anytime in two clicks, and take your data with you.
 
 Typical cost of separate tools for volunteers, HR, e-sign, events and a donor database: about $1,500 a month on average (our estimate; yours will vary).
@@ -88,13 +85,13 @@ We'll move your data in for you. [See how switching works](https://www.helponeso
 
 ## Questions
 
-**Is HelpOne cheaper than Neon CRM?**
+**How does HelpOne's pricing compare?**
 
-Not always. Neon CRM starts at $99/month, which is less than HelpOne's $299/month, and the total depends on your revenue and the modules you add. The Volunteers and Memberships modules add 10% of the CRM fee and Events adds 20%. HelpOne is $299/month or $2,990/year with every module, at any size. If you also pay for HR, board, e-sign or accounting tools, HelpOne usually costs less overall. Check both pricing pages for your size.
+One price covers volunteers, members, donors, events and board reports, with unlimited users. No add-ons as you grow.
 
-**Does HelpOne do everything Neon CRM does for donors?**
+**What donor tools does HelpOne include?**
 
-Not everything. HelpOne covers donor records, giving history, pledges, auctions, sponsorships, giving statements, duplicate merge and Mailchimp sync. Neon CRM also lists peer-to-peer fundraising, a memberships module and a large set of pre-built reports. If those matter most to you, look closely at Neon CRM.
+HelpOne covers the donor work most small and mid-size nonprofits need: donation pages, emailed receipts and full donor history, plus volunteers, members and board reports in the same login.
 
 **Are volunteers and events extra with HelpOne?**
 
