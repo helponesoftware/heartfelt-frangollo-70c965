@@ -4,22 +4,24 @@ Source: https://www.helponesoftware.com/schools-youth
 
 Who It's For • Schools & Youth
 
-# Schools & Youth.
-Shaping the Next Generation.
+# Schools & Youth. Shaping the Next Generation.
 
 All-in-one nonprofit software for K-12 schools, after-school programs, and youth ministries. Unlimited volunteer coordination, parent communication, event management, fundraising, and student tracking – so you can focus on education and life-changing impact.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 60-day free trial, no card needed.
 
-Online payments built in
+- Online payments built in
+- Unlimited volunteers & parents
+- Event & field trip tools
+- Built for educators
 
-Unlimited volunteers & parents
-
-Event & field trip tools
-
-Built for educators
+Real screen, sample data
 
 ## Built for schools
 and youth programs.
@@ -33,6 +35,8 @@ Easy communication, event sign-ups, and volunteer coordination for busy families
 ### Volunteer Readiness
 
 Background-checked volunteers, shift scheduling, and training tracking made simple.
+
+Go deeper
 
 ## A page for each module
 
@@ -53,40 +57,9 @@ More detail, more screenshots. All of it is in the one plan.
 - [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
 - [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
 
-FUTURE-PROOF FROM DAY ONE
-
-## Even if you don't need every module today,
-you're still ready for tomorrow.
+## Even if you don't need every module today, you're still ready for tomorrow.
 
 Start with only what you need. Simply hide the rest – they disappear from your dashboard.
-
-Your clean dashboard today
-
-👥
-
-Volunteer Mgmt
-
-ACTIVE
-
-🎟️
-
-Events
-
-ACTIVE
-
-💰
-
-Fundraising
-
-HIDDEN – tap to activate
-
-📊
-
-Finances
-
-HIDDEN – tap to activate
-
-Grow at your pace. One platform forever.
 
 One plan. Every module.
 
@@ -105,3 +78,11 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 60-day free trial, no card needed. When it ends, everything is saved and read-only until you choose a plan.
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
