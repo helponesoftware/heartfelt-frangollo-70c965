@@ -257,11 +257,11 @@ No. The import matches on email, then on the Wild Apricot User ID. Run it twice 
 
 Yes. Download every member as a CSV any time, from Import & export. No contracts, and you can cancel any time.
 
-Go deeper
+Related
 
-## A page for each module
+## Works with the rest of HelpOne
 
-More detail, more screenshots. All of it is in the one plan.
+Members, events, donors and the books, in one login. All of it is in the one plan.
 
 - [**Event Management** Member prices on any ticket type.](https://www.helponesoftware.com/event-management)
 - [**Donors & Contacts** One record per person, with giving and follow-ups.](https://www.helponesoftware.com/donors-and-contacts)
