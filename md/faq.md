@@ -4,10 +4,17 @@ Source: https://www.helponesoftware.com/faq
 
 HelpOne FAQ
 
-# Frequently Asked
-Questions
+# Frequently Asked Questions
 
 Everything you need to know about HelpOne.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
+
+Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
+
+60-day free trial, no card needed.
 
 ## General Questions
 
@@ -126,3 +133,13 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Already using other tools? We'll move your data in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+Already using other tools? We'll move your data in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
