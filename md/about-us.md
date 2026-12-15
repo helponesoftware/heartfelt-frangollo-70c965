@@ -4,10 +4,13 @@ Source: https://www.helponesoftware.com/about-us
 
 About HelpOne
 
-# Tools That Actually Work.
-For Nonprofits That Actually Change the World.
+# Tools That Actually Work. For Nonprofits That Actually Change the World.
 
 We built HelpOne because nonprofits deserve better than scattered tools, high fees, and endless logins.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
@@ -95,3 +98,11 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 60-day free trial, no card needed. When it ends, everything is saved and read-only until you choose a plan.
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
