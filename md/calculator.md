@@ -10,7 +10,7 @@ Compare your current tools, staff time and accountant hours against one flat Hel
 
 HelpOne does not replace your accounting software. Its Finances module covers the nonprofit reports (fund balances, Schedule B, giving statements, budget vs actual) and exports every area to Excel for your accountant.
 
-[Book a demo →](https://www.helponesoftware.com/contact-us) Calculate Your Current Spending
+Calculate Your Current Spending [Book a demo](https://www.helponesoftware.com/contact-us)
 
 No credit card required. Takes about 60 seconds.
 
@@ -69,3 +69,11 @@ Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 - Built exclusively for nonprofits
 
 Estimates are based on publicly available 2026 starting rates and typical nonprofit ranges. Actual costs and savings vary by organization size, volume, and current tools. HelpOne does not replace your core accounting software. Book a demo for a precise analysis tailored to your stack. Prices marked “est.” are quote-based or vary by size; third-party prices are vendors' published starting rates (billed annually where noted) and may change.
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
