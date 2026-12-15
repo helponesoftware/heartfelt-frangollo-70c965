@@ -32,7 +32,7 @@ How fast your site loads and how well it works on a phone, plus the trust signal
 
 ### Being found
 
-Whether Google and other search tools can find and describe your organization.
+Whether Google and search and answer apps can find and describe your organization.
 
 What you get
 
