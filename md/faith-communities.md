@@ -4,22 +4,24 @@ Source: https://www.helponesoftware.com/faith-communities
 
 Who It's For • Faith Communities
 
-# Faith Communities.
-Equipping the Saints, One Platform at a Time.
+# Faith Communities. Equipping the Saints, One Platform at a Time.
 
 All-in-one nonprofit software for churches, ministries, and faith-based organizations. Unlimited volunteer coordination, online giving, worship events, small groups, and member care – so you can focus on discipleship and kingdom impact.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 60-day free trial, no card needed.
 
-Online payments built in
+- Online payments built in
+- Unlimited volunteers & members
+- Small group tools
+- Built for the Church
 
-Unlimited volunteers & members
-
-Small group tools
-
-Built for the Church
+Real screen, sample data
 
 ## Serving God's People.
 Made Simple.
@@ -33,6 +35,8 @@ Secure online giving, flat-rate processing, and clear financial reporting for fa
 ### Volunteer Readiness
 
 Easy scheduling, training tracking, and ministry sign-ups for your servant-hearted team.
+
+Go deeper
 
 ## A page for each module
 
@@ -53,40 +57,9 @@ More detail, more screenshots. All of it is in the one plan.
 - [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
 - [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
 
-FUTURE-PROOF FROM DAY ONE
-
-## Even if you don't need every module today,
-you're still ready for tomorrow.
+## Even if you don't need every module today, you're still ready for tomorrow.
 
 Start with only what you need. Simply hide the rest – they disappear from your dashboard.
-
-Your clean dashboard today
-
-👥
-
-Volunteer Mgmt
-
-ACTIVE
-
-🎟️
-
-Events
-
-ACTIVE
-
-💰
-
-Fundraising
-
-HIDDEN – tap to activate
-
-📊
-
-Finances
-
-HIDDEN – tap to activate
-
-Grow at your pace. One platform forever.
 
 One plan. Every module.
 
@@ -105,3 +78,11 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 60-day free trial, no card needed. When it ends, everything is saved and read-only until you choose a plan.
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
