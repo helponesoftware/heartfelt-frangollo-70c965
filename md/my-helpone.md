@@ -4,14 +4,19 @@ Source: https://www.helponesoftware.com/my-helpone
 
 My HelpOne • Your Daily Command Center
 
-# Welcome to My HelpOne.
-Your Mission, Simplified.
+# Welcome to My HelpOne. Your Mission, Simplified.
 
 The beautiful, personalized dashboard built exclusively for nonprofit teams. Action items, time-off, events, calendar, timesheets – all in one intuitive place.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 60-day free trial, no card needed.
+
+Real screen, sample data
 
 ## Your Personal Nonprofit Command Center
 
@@ -116,3 +121,11 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Bringing your data from other tools? We'll move it in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.

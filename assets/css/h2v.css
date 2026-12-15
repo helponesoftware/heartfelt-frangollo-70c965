@@ -336,3 +336,7 @@
 .h2v-hero--solo .h2v-hero-copy{max-width:820px;margin:0 auto}
 .h2v-hero--solo .h2v-hook,.h2v-hero--solo .h2v-ctas,.h2v-hero--solo .h2v-chips{justify-content:center}
 .h2v-hero--solo .h2v-sub{margin-left:auto;margin-right:auto}
+.h2v-evsec .h1side-lead,.h2v-evsec .h1b-plain li{color:rgba(10,20,40,.75)!important}
+.h2v-evsec .h1b-plain li::before{color:var(--td)!important}
+.h2v-evsec [class*="bg-[#0D1117]"]{background:#fff!important;border-color:rgba(10,20,40,.08)!important;box-shadow:0 18px 36px -30px rgba(10,20,40,.4)}
+.h2v-evsec--white [class*="bg-[#0D1117]"]{background:var(--cr)!important;box-shadow:none}
