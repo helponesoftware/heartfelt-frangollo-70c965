@@ -2444,20 +2444,23 @@ Source: https://www.helponesoftware.com/finances
 
 Finances • Part of HelpOne
 
-# Nonprofit Finances,
-Rebuilt for Clarity.
+# Nonprofit Finances, Rebuilt for Clarity.
 
 Nonprofit-specific chart of accounts. Real-time P&L. GAAP-ready statements under ASC 958. Fund accounting, accruals and a locked, audited ledger. A draft Form 990 worksheet and a CHAR500 worksheet, built automatically from your books for your accountant to review. Restricted funds tracking. Unlimited transactions and deep integrations, all in one login.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 60-day free trial, no card needed.
 
-Role-based access
+- Role-based access
+- AES-256 • GDPR
+- Built exclusively for nonprofits
 
-AES-256 • GDPR
-
-Built exclusively for nonprofits
+Real screen, sample data
 
 ### MOST FINANCE TOOLS ARE
 
@@ -2473,19 +2476,15 @@ No transaction caps. No per-record fees. No vendor limits. Ever.
 
 ### DRAFT 990 WORKSHEET
 
-Lines filled from your books, with each account mapped to its line.
+A draft Form 990 worksheet and a CHAR500 worksheet, built automatically from your books for your accountant to review.
 
 The 990
 
 ## The 990 is the part everyone dreads.
 
-Every year it means chasing numbers across emails and spreadsheets, and asking people for the one report nobody saved. HelpOne builds a draft Form 990 worksheet from your books, with the lines already filled and each account mapped to its line, so your accountant isn't starting from scratch.
+Every year it means chasing numbers across emails and spreadsheets, and asking people for the one report nobody saved.
 
-- A draft Form 990 worksheet, with the lines already filled from your books
-- Each account mapped to its line on the 990, and you can change any mapping with one tap
-- Schedule B, kept confidential, plus the four nonprofit financial statements
-- A CHAR500 worksheet for New York charities, following the real CHAR500 parts and lines
-- Download the draft 990 worksheet as a PDF for your accountant
+- A draft Form 990 worksheet and a CHAR500 worksheet, built automatically from your books for your accountant to review.
 
 HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down.
 
@@ -2511,7 +2510,7 @@ Outcome: Instant clarity, no more surprises.
 
 ### Nonprofit-Specific Chart of Accounts
 
-Double-entry fund accounting with accruals, donor restriction tracking and restriction releases, on a locked, audited ledger. Add, rename or retire accounts and map each one to QuickBooks. Journal entries can carry supporting files and reverse automatically. Every fund balances on its own.
+Double-entry fund accounting with accruals, donor restriction tracking and restriction releases, on a locked, audited ledger. Add, rename or retire accounts and map each one to your bookkeeping software. Journal entries can carry supporting files and reverse automatically. Every fund balances on its own.
 
 Outcome: Proper accounting without the headache.
 
@@ -2519,9 +2518,9 @@ Outcome: Proper accounting without the headache.
 
 ### Compliance & Reporting
 
-A draft Form 990 worksheet and a CHAR500 worksheet, built automatically from your books for your accountant to review. Download the draft 990 worksheet as a PDF, and the statements as PDF, an All statements PDF or an Excel workbook.
+A draft Form 990 worksheet and a CHAR500 worksheet, built automatically from your books for your accountant to review. Download the statements as PDF, an All statements PDF or an Excel workbook.
 
-Outcome: Hand your accountant the statements and schedules the 990 needs, straight from your books.
+Outcome: Hand your accountant the statements and schedules, straight from your books.
 
 💰
 
@@ -2559,9 +2558,18 @@ Full debit/credit, restrictions, descriptions, dates. Searchable, exportable, an
 
 Outcome: Complete transparency and control.
 
+Who it's for
+
 ## Who It's For
 
-[Faith Communities](https://www.helponesoftware.com/faith-communities) [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth) [Animal Rescues](https://www.helponesoftware.com/animal-rescues) [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture) [Community Groups](https://www.helponesoftware.com/community-groups) [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+- [Faith Communities](https://www.helponesoftware.com/faith-communities)
+- [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth)
+- [Animal Rescues](https://www.helponesoftware.com/animal-rescues)
+- [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture)
+- [Community Groups](https://www.helponesoftware.com/community-groups)
+- [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+
+Go deeper
 
 ## A page for each module
 
@@ -2582,40 +2590,9 @@ More detail, more screenshots. All of it is in the one plan.
 - [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
 - [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
 
-FUTURE-PROOF FROM DAY ONE
-
-## Even if you don't need every module today,
-you're still ready for tomorrow.
+## Even if you don't need every module today, you're still ready for tomorrow.
 
 Start with only what you need. Simply hide the rest – they disappear from your dashboard.
-
-Your clean dashboard today
-
-👥
-
-Volunteer Mgmt
-
-ACTIVE
-
-🎟️
-
-Events
-
-ACTIVE
-
-💰
-
-Fundraising
-
-HIDDEN – tap to activate
-
-📊
-
-Finances
-
-HIDDEN – tap to activate
-
-Grow at your pace. One platform forever.
 
 One plan. Every module.
 
@@ -2636,6 +2613,14 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Bringing your data from other tools? We'll move it in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
 
 ---
 
