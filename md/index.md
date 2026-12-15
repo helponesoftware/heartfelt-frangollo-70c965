@@ -133,8 +133,6 @@ Typical estimates for small and mid-size nonprofits. Your costs vary.
 
 [See what you'd save](https://www.helponesoftware.com/calculator) Takes about a minute.
 
-The savings calculator, with sample numbers.
-
 Bringing your data from other tools? We'll move it in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
 
 One price. We move you in.
