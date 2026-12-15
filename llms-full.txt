@@ -2663,24 +2663,24 @@ Source: https://www.helponesoftware.com/board-management
 
 Platform • Board Management
 
-# Board governance,
-built for nonprofits.
+# Board governance, built for nonprofits.
 
 One hub for board members, committees, meetings, attendance, minutes, documents, votes, e-signatures, COI compliance, and tasks, plus a simpler portal for board members outside the admin desk.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 60-day free trial, no card needed.
 
-Terms & roles COI compliance Votes & quorum Board portal
+- Terms & roles
+- COI compliance
+- Votes & quorum
+- Board portal
 
-Board roster
-
-Committees
-
-Meetings
-
-COI & votes
+Real screen, sample data
 
 ### MOST BOARD TOOLS ARE
 
@@ -2845,9 +2845,18 @@ Each member sees only the meetings, files and votes meant for them
 
 Screenshots on this page are from the Board product UI with fictional sample data, not a mock.
 
+Who it's for
+
 ## Who It's For
 
-[Faith Communities](https://www.helponesoftware.com/faith-communities) [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth) [Animal Rescues](https://www.helponesoftware.com/animal-rescues) [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture) [Community Groups](https://www.helponesoftware.com/community-groups) [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+- [Faith Communities](https://www.helponesoftware.com/faith-communities)
+- [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth)
+- [Animal Rescues](https://www.helponesoftware.com/animal-rescues)
+- [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture)
+- [Community Groups](https://www.helponesoftware.com/community-groups)
+- [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+
+Go deeper
 
 ## A page for each module
 
@@ -2931,6 +2940,14 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Bringing your data from other tools? We'll move it in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
 
 ---
 
