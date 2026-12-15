@@ -223,11 +223,35 @@ Edward moves your data in for you, quickly. Your current tools keep running unti
 
 Prefer to do it yourself? You can import your data yourself. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
 
+Good to know
+
 ## Questions before you start
+
+Short, straight answers to what nonprofits usually ask before they try HelpOne.
+
+**How much does HelpOne cost?**
+
+One plan: $299 a month, or $2,990 a year (two months free). Every module is included, with unlimited users. Start with a 60-day free trial, no card needed.
+
+**What's included?**
+
+Every module: volunteers, members, donors, events, fundraising, board, finances, HR, training and more. Unlimited users, volunteers, contacts, donors and events.
 
 **Will you really move our data in?**
 
 Yes, even during your free trial. Send your spreadsheets or exports and Edward moves them in, quickly. Keep your current tools running until you're sure.
+
+**Will my team actually use it?**
+
+Start with the one or two parts you need and hide the rest; hidden modules disappear from the menu until you want them. Everyone gets a login, and Edward will show your team around on a short call.
+
+**Do we still need our accountant?**
+
+HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down.
+
+**Is our data safe?**
+
+Your data is protected with AES-256 encryption, and sign-in can use multi-factor authentication (MFA). HelpOne follows GDPR-aligned data handling practices.
 
 **Is our data ours?**
 
@@ -237,11 +261,7 @@ Yes. Download all your data anytime from your account. If you cancel, you keep f
 
 Choose monthly or yearly. If you don't, nothing is charged, because you never gave us a card. Your work stays saved and read-only until you choose a plan.
 
-**Will my team actually use it?**
-
-Start with the one or two parts you need and hide the rest; hidden modules disappear from the menu until you want them. Everyone gets a login, and Edward will show your team around on a short call.
-
-More answers on the [FAQ page](https://www.helponesoftware.com/faq), or email [hello@helponesoftware.com](mailto:hello@helponesoftware.com).
+Still have a question? See the [FAQ page](https://www.helponesoftware.com/faq), or email [hello@helponesoftware.com](mailto:hello@helponesoftware.com).
 
 ## HelpOne at a glance
 
