@@ -4,14 +4,19 @@ Source: https://www.helponesoftware.com/participants
 
 Platform • Participants
 
-# Participants
-Know Your People Better.
+# Participants Know Your People Better.
 
 Powerful participant management and reporting with real-time dashboards, engagement scoring, activity breakdowns, and smart exports.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 60-day free trial, no card needed.
+
+Real screen, sample data
 
 ## Participant Dashboard
 
@@ -107,6 +112,8 @@ Low 10%
 
 Instantly segment your audience and focus stewardship where it matters most.
 
+Go deeper
+
 ## A page for each module
 
 More detail, more screenshots. All of it is in the one plan.
@@ -126,40 +133,9 @@ More detail, more screenshots. All of it is in the one plan.
 - [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
 - [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
 
-FUTURE-PROOF FROM DAY ONE
-
-## Even if you don't need every module today,
-you're still ready for tomorrow.
+## Even if you don't need every module today, you're still ready for tomorrow.
 
 Start with only what you need. Simply hide the rest – they disappear from your dashboard.
-
-Your clean dashboard today
-
-👥
-
-Volunteer Mgmt
-
-ACTIVE
-
-🎟️
-
-Events
-
-ACTIVE
-
-💰
-
-Fundraising
-
-HIDDEN – tap to activate
-
-📊
-
-Finances
-
-HIDDEN – tap to activate
-
-Grow at your pace. One platform forever.
 
 One plan. Every module.
 
@@ -180,3 +156,11 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Bringing your data from other tools? We'll move it in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
