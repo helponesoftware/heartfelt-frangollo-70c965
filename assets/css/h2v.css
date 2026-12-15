@@ -380,3 +380,5 @@
 .h2v-g-mail a{color:var(--nv);font-weight:700;text-decoration:underline}
 @media (max-width:900px){.h2v-g2{grid-template-columns:1fr;gap:24px}.h2v-g-band{padding:28px 22px}}
 .h2v-int-grid .h2v-g-ico{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:14px;background:var(--mtt,rgba(0,230,195,.16));color:var(--td);font-size:1.15rem;margin-bottom:6px}
+.h2v-ctas button.h2v-btn{border:0;cursor:pointer;font:inherit;font-weight:700}
+.h2v-ctas button.h2v-btn svg{margin-right:8px}
