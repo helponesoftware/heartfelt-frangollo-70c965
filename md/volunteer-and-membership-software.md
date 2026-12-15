@@ -4,12 +4,13 @@ Source: https://www.helponesoftware.com/volunteer-and-membership-software
 
 Buyer's guide
 
-# Volunteer and membership software
-in one place.
+# Volunteer and membership software in one place.
 
 HelpOne puts volunteers and members in one record. Volunteers sign up for shifts, get text reminders and check themselves in. Members join online, renew in a couple of clicks or automatically with a saved card, and their dues post to your books. It is one plan at $299 a month with unlimited users, and the first 60 days are free with no card.
 
-Last updated: December 2026
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
@@ -55,6 +56,8 @@ One plan with every module: $299 a month or $2,990 a year, unlimited users, no s
 - [Best volunteer management software for nonprofits](https://www.helponesoftware.com/best-volunteer-management-software-nonprofits): what to look for and what options cost.
 - [Compare](https://www.helponesoftware.com/compare): HelpOne next to other tools.
 
+Questions
+
 ## Questions
 
 **Can one person be both a volunteer and a member?**
@@ -94,3 +97,13 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Already using other tools? We'll move your data in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+Already using other tools? We'll move your data in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
