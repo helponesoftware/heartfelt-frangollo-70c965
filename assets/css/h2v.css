@@ -304,3 +304,12 @@
 .h2v-evsec .h1mb-q summary::after{color:var(--td)!important}
 .h2v-evsec .h1mb-q p{color:rgba(10,20,40,.72)!important}
 .h2v-evsec .h1mb-q a{color:var(--td)!important}
+.h2v .h1in-chips{margin:20px 0 0}
+.h2v .h1in-chips li{border:1px solid rgba(10,20,40,.14);color:rgba(10,20,40,.78);background:#fff}
+.h2v .h1in-chips li[data-on]{border-color:var(--td);color:var(--td);background:var(--mtt,rgba(0,230,195,.14))}
+.h2v-bi{margin-top:14px;max-width:560px;font-size:.98rem;line-height:1.55;color:rgba(10,20,40,.7)}
+.h2v-bi strong{color:var(--nv)}
+.h2v-evvid--cream{background:var(--cr)}
+.h2v-evvid .h1in-video{border:0;box-shadow:0 40px 80px -40px rgba(10,20,40,.55);border-radius:24px;background:#000}
+.h2v-evvid .h2v-lead+.h2v-lead{margin-top:12px}
+.h2v-pm-stack .h2v-shot{min-width:0}
