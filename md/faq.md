@@ -97,7 +97,7 @@ Each organization's data is walled off at the database level with row-level secu
 
 Does HelpOne do our 990?
 
-HelpOne doesn't prepare or file the 990. It builds the 990-ready statements and schedules your accountant prepares the return from, straight from your books: the four nonprofit financial statements, functional expenses, Schedule B, event receipts and volunteer hours. For New York charities, the board package includes a draft CHAR500 page for your accountant to review. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down. Your organization or its accountant prepares, signs and files the return.
+HelpOne doesn't file the 990. It builds a draft Form 990 worksheet and Schedule B from your books, and shows which line each account maps to, so you can change any mapping. For New York charities, the Board package also includes a draft CHAR500 worksheet. HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down. Your accountant reviews it, prepares, signs and files the return.
 
 Do you have a data breach plan?
 

@@ -7,7 +7,7 @@ Finances • Part of HelpOne
 # Nonprofit Finances,
 Rebuilt for Clarity.
 
-Nonprofit-specific chart of accounts. Real-time P&L. GAAP-ready statements under ASC 958. Fund accounting, accruals and a locked, audited ledger. 990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. Restricted funds tracking. Unlimited transactions and deep integrations, all in one login.
+Nonprofit-specific chart of accounts. Real-time P&L. GAAP-ready statements under ASC 958. Fund accounting, accruals and a locked, audited ledger. A draft Form 990 worksheet and a CHAR500 worksheet, built automatically from your books for your accountant to review. Restricted funds tracking. Unlimited transactions and deep integrations, all in one login.
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
@@ -31,21 +31,21 @@ HelpOne Finances gives you the nonprofit reports: gifts with benefits, Schedule 
 
 No transaction caps. No per-record fees. No vendor limits. Ever.
 
-### 990-READY REPORTS
+### DRAFT 990 WORKSHEET
 
-Schedule B and functional expenses built automatically, from the same GAAP-ready books.
+Lines filled from your books, with each account mapped to its line.
 
 The 990
 
 ## The 990 is the part everyone dreads.
 
-Every year it means chasing numbers across emails and spreadsheets, and asking people for the one report nobody saved. HelpOne builds the statements and schedules the 990 needs straight from your books, so your accountant isn't starting from scratch.
+Every year it means chasing numbers across emails and spreadsheets, and asking people for the one report nobody saved. HelpOne builds a draft Form 990 worksheet from your books, with the lines already filled and each account mapped to its line, so your accountant isn't starting from scratch.
 
-- The four nonprofit financial statements, plus the trial balance and general ledger
-- Functional expenses, split into program, management and fundraising
-- Schedule B and a Schedule G Part II event view
-- Volunteer count and hours
-- A draft CHAR500 page for New York charities, for your accountant to review
+- A draft Form 990 worksheet, with the lines already filled from your books
+- Each account mapped to its line on the 990, and you can change any mapping with one tap
+- Schedule B, kept confidential, plus the four nonprofit financial statements
+- A CHAR500 worksheet for New York charities, following the real CHAR500 parts and lines
+- Download the draft 990 worksheet as a PDF for your accountant
 
 HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down.
 
@@ -79,7 +79,7 @@ Outcome: Proper accounting without the headache.
 
 ### Compliance & Reporting
 
-990-ready statements and Schedule B, plus a draft CHAR500 page, built automatically from your books for your accountant to review. Download them as PDF, an All statements PDF or an Excel workbook.
+A draft Form 990 worksheet and a CHAR500 worksheet, built automatically from your books for your accountant to review. Download the draft 990 worksheet as a PDF, and the statements as PDF, an All statements PDF or an Excel workbook.
 
 Outcome: Hand your accountant the statements and schedules the 990 needs, straight from your books.
 

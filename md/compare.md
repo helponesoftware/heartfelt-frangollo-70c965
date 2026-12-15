@@ -41,7 +41,7 @@ Still choosing? Read the [buyer's guide to donor management software for small n
 | Donor CRM / retention | Yes (contacts & fundraising) | Strength | No | Limited / via integrations |
 | Volunteer scheduling | Yes | Module | No | Strength |
 | Events & registration | Yes | With fundraising tools | No | Volunteer events focus |
-| Bookkeeping / GL depth | GAAP-ready ASC 958 statements, fund accounting + 990-ready reports and a draft CHAR500 page | Not a GL | Strength | No |
+| Bookkeeping / GL depth | GAAP-ready ASC 958 statements, fund accounting + a draft 990 worksheet and CHAR500 worksheet | Not a GL | Strength | No |
 | Policies & HR/training | Yes | No | No | No |
 | One login for ops | Yes | CRM-centric | Finance-centric | Volunteer-centric |
 
