@@ -20,6 +20,8 @@ Real screen, sample data
 
 Edward Zaremba, founder. Building software since 2004.
 
+A proud member and partner of
+
 - Element 46 Accelerator · Fall 2026
 - **NYCON** NYCON · Corporate Partner
 - Nonprofit New York · Business Member
