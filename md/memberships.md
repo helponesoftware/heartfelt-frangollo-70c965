@@ -4,15 +4,19 @@ Source: https://www.helponesoftware.com/memberships
 
 Memberships • Part of HelpOne
 
-# Members join.
-Renewals go out on their own.
-Dues land in the books.
+# Members join. Renewals go out on their own. Dues land in the books.
 
 Levels, a join page, renewal reminders, a member directory and member prices on events. All in the same place as your donors, events and finances.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 60-day free trial, no card needed. Moving from Wild Apricot? Bring your CSV → [Compare with Wild Apricot →](https://www.helponesoftware.com/wild-apricot-alternative)
+
+Real screen, sample data
 
 ### RUNNING MEMBERSHIP USUALLY MEANS
 
@@ -253,13 +257,21 @@ No. The import matches on email, then on the Wild Apricot User ID. Run it twice 
 
 Yes. Download every member as a CSV any time, from Import & export. No contracts, and you can cancel any time.
 
-## Works with the rest of HelpOne
+Go deeper
 
-Members, events, donors and the books, in one login. All of it is in the one plan.
+## A page for each module
+
+More detail, more screenshots. All of it is in the one plan.
 
 - [**Event Management** Member prices on any ticket type.](https://www.helponesoftware.com/event-management)
 - [**Donors & Contacts** One record per person, with giving and follow-ups.](https://www.helponesoftware.com/donors-and-contacts)
 - [**Finances** Dues post to the books as Membership Dues.](https://www.helponesoftware.com/finances)
+
+## Even if you don't need every module today, you're still ready for tomorrow.
+
+Start with only what you need. Simply hide the rest – they disappear from your dashboard.
+
+Go deeper
 
 ## A page for each module
 
@@ -280,40 +292,9 @@ More detail, more screenshots. All of it is in the one plan.
 - [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
 - [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
 
-FUTURE-PROOF FROM DAY ONE
-
-## Even if you don't need every module today,
-you're still ready for tomorrow.
+## Even if you don't need every module today, you're still ready for tomorrow.
 
 Start with only what you need. Simply hide the rest – they disappear from your dashboard.
-
-Your clean dashboard today
-
-👥
-
-Volunteer Mgmt
-
-ACTIVE
-
-🎟️
-
-Events
-
-ACTIVE
-
-💰
-
-Fundraising
-
-HIDDEN – tap to activate
-
-📊
-
-Finances
-
-HIDDEN – tap to activate
-
-Grow at your pace. One platform forever.
 
 One plan. Every module.
 
@@ -334,3 +315,11 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Bringing your data from other tools? We'll move it in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
