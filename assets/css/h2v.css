@@ -294,3 +294,13 @@
 .h2v-evsec [class*="bg-gradient-to"]{background:#fff!important;border-color:rgba(10,20,40,.08)!important}
 .h2v-evsec--white [class*="bg-gradient-to"]{background:var(--cr)!important}
 .h2v-evsec [class*="bg-[#00E6C3]/"]{background:var(--mtt)!important;border-color:rgba(0,230,195,.35)!important}
+.h2v-evsec .h1mb-steps li{background:#fff!important;border-color:rgba(10,20,40,.08)!important;color:rgba(10,20,40,.72)!important}
+.h2v-evsec--white .h1mb-steps li{background:var(--cr)!important}
+.h2v-evsec .h1mb-steps b{color:var(--nv)!important}
+.h2v-evsec .h1mb-steps li::before{background:var(--mtt,rgba(0,230,195,.18))!important;color:var(--td)!important}
+.h2v-evsec .h1mb-q{background:#fff!important;border-color:rgba(10,20,40,.08)!important}
+.h2v-evsec--white .h1mb-q{background:var(--cr)!important}
+.h2v-evsec .h1mb-q summary{color:var(--nv)!important}
+.h2v-evsec .h1mb-q summary::after{color:var(--td)!important}
+.h2v-evsec .h1mb-q p{color:rgba(10,20,40,.72)!important}
+.h2v-evsec .h1mb-q a{color:var(--td)!important}
