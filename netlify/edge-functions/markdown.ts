@@ -14,16 +14,7 @@ const MD_HEADERS = {
 };
 
 const NOT_FOUND =
-  "# Page not found (404)
-
-The page you asked for does not exist on helponesoftware.com. It may have moved or the address may be mistyped.
-
-Start here instead:
-
-- [Site summary for agents (llms.txt)](https://www.helponesoftware.com/llms.txt)
-- [Sitemap (sitemap.xml)](https://www.helponesoftware.com/sitemap.xml)
-- [Home page](https://www.helponesoftware.com/)
-";
+  "# Page not found (404)\n\nThe page you asked for does not exist on helponesoftware.com. It may have moved or the address may be mistyped.\n\nStart here instead:\n\n- [Site summary for agents (llms.txt)](https://www.helponesoftware.com/llms.txt)\n- [Sitemap (sitemap.xml)](https://www.helponesoftware.com/sitemap.xml)\n- [Home page](https://www.helponesoftware.com/)\n";
 
 // Quality value for one media type in an Accept header (0 when absent).
 function quality(accept: string, type: string): number {
@@ -46,7 +37,7 @@ export default async (req: Request, context: Context) => {
   if (wantsMd <= 0 || wantsMd < quality(accept, "text/html")) return; // browsers and analytics: unchanged
 
   const url = new URL(req.url);
-  const path = url.pathname === "/" ? "/index" : url.pathname.replace(//$/, "").replace(/.html$/, "");
+  const path = url.pathname === "/" ? "/index" : url.pathname.replace(/\/$/, "").replace(/\.html$/, "");
   if (path.includes(".")) return; // files such as images or scripts
 
   const md = await fetch(new URL("/md" + path + ".md", url));
