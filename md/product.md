@@ -8,7 +8,13 @@ All-in-one nonprofit software
 
 Each part of HelpOne starts with a problem you know, then shows what it does about it. Every module is in the one plan.
 
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
+
 Start free trial [See pricing](https://www.helponesoftware.com/pricing)
+
+Real screen, sample data
 
 Volunteers
 
@@ -85,7 +91,7 @@ Donors & contacts
 - Merge duplicates with one button. A contact with giving history can't be deleted.
 - Notes and a clear next follow-up date on every contact.
 - An engagement badge on each contact shows who keeps coming back.
-- Your groups sync to Mailchimp as tags.
+- Your groups sync to your email list tool as tags.
 
 [Donors & Contacts](https://www.helponesoftware.com/donors-and-contacts) [Participants](https://www.helponesoftware.com/participants)
 
@@ -170,9 +176,9 @@ Connections
 
 - HelpOne can run in parallel with the systems you already use. Bring in existing data and keep current tools open while you switch at your pace.
 - Background checks for employees, candidates and volunteers. You sign up with the screening company and pay them directly.
-- Mailchimp: your HelpOne groups sync as tags. Monday.com boards can pull into Contacts.
+- Your HelpOne groups sync to your email list tool as tags, and project boards can pull into Contacts.
 - Texts for shift reminders and notices, with consent, STOP handling and quiet hours. 1,000 texts a month included (fair use).
-- Take payments through your own card processor account. Donor and book tools like Bloomerang and QuickBooks Online connect too.
+- Take payments through your own card processor account. Donor and bookkeeping tools connect too.
 
 [See the full list of connections](https://www.helponesoftware.com/connections) [Payments](https://www.helponesoftware.com/payments)
 
@@ -224,6 +230,8 @@ Help center
 
 [Open the help center](https://helpone.knowledgeowl.com/help)
 
+Go deeper
+
 ## A page for each module
 
 More detail, more screenshots. All of it is in the one plan.
@@ -245,6 +253,8 @@ More detail, more screenshots. All of it is in the one plan.
 - [**Admin** Who has access to what, who is signed in, and what changed.](https://www.helponesoftware.com/admin)
 - [**Insight** Giving trends, funds, donors, volunteers and events — graphs a board can read.](https://www.helponesoftware.com/insight)
 
+Questions
+
 ## Questions about HelpOne
 
 **What is Ask HelpOne?**
@@ -263,6 +273,8 @@ Yes. 60 days, every module, no card needed. When it ends, everything is saved an
 
 Yes. Set groups and privileges, and hide the modules you don't need yet.
 
+[See all questions](https://www.helponesoftware.com/faq)
+
 ## All of it for $299 a month.
 
 Or $2,990 a year, two months free. Choose yearly at checkout or when your trial ends.
@@ -273,3 +285,11 @@ Or $2,990 a year, two months free. Choose yearly at checkout or when your trial 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Already using other tools? We'll move your data in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
