@@ -274,20 +274,22 @@ Source: https://www.helponesoftware.com/pricing
 
 Pricing • One plan
 
-# One plan. Every module.
-$299 a month.
+# One plan. Every module. $299 a month.
 
 Or $2,990 a year, two months free. Start with a 60-day free trial, no card needed.
 
-Start free trial → [Book a demo](https://www.helponesoftware.com/contact-us)
+**$299 a month** every module, unlimited users
 
-Every module included
+**60 days free** no card
 
-60-day free trial, no card needed
+Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
-No setup fees, no contracts
+60-day free trial, no card needed.
 
-Role-based access
+- Every module included
+- 60-day free trial, no card needed
+- No setup fees, no contracts
+- Role-based access
 
 Pricing
 
@@ -337,6 +339,8 @@ HelpOne under your name, for associations, networks and consultants.
 - **Founder:** Edward Zaremba, who has been building software since 2004.
 - **Affiliations:** NYCON Corporate Partner, Nonprofit Westchester Business Partner, Nonprofit New York Business Member, Business Council of Westchester Executive Member, Element 46 Accelerator (Fall 2026).
 
+Questions
+
 ## Pricing questions
 
 **How much does HelpOne cost?**
@@ -382,7 +386,7 @@ No add-ons and no feature tiers. Unlimited users, volunteers, contacts, donors a
 
 - One record per person, with giving and hours
 - Gifts, pledges, auctions and sponsorships
-- Groups synced to Mailchimp
+- Groups synced to your email tool
 - Giving statements
 
 ### [Events](https://www.helponesoftware.com/product#events)
@@ -458,6 +462,8 @@ You save: **$741 a month, $8,892 a year**
 
 Start free trial
 
+Go deeper
+
 ## A page for each module
 
 More detail, more screenshots. All of it is in the one plan.
@@ -477,40 +483,9 @@ More detail, more screenshots. All of it is in the one plan.
 - [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
 - [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
 
-FUTURE-PROOF FROM DAY ONE
-
-## Even if you don't need every module today,
-you're still ready for tomorrow.
+## Even if you don't need every module today, you're still ready for tomorrow.
 
 Start with only what you need. Simply hide the rest – they disappear from your dashboard.
-
-Your clean dashboard today
-
-👥
-
-Volunteer Mgmt
-
-ACTIVE
-
-🎟️
-
-Events
-
-ACTIVE
-
-💰
-
-Fundraising
-
-HIDDEN – tap to activate
-
-📊
-
-Finances
-
-HIDDEN – tap to activate
-
-Grow at your pace. One platform forever.
 
 One plan. Every module.
 
@@ -531,6 +506,14 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Already using other tools? We'll move your data in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
 
 ---
 
