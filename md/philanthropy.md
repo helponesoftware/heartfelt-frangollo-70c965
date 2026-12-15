@@ -20,49 +20,30 @@ Everyone on the team can use it, from the board to the newest volunteer. Less ti
 
 Built on our scar tissue and yours, from supporting nonprofits since 2004.
 
-VolunteersStaffEventsFundraisingGrantsBackground checksAny phone
+- Volunteers
+- Staff
+- Events
+- Fundraising
+- Grants
+- Background checks
+- Any phone
 
 Who sponsors
 
 ## Who sponsors a nonprofit's HelpOne
 
-### Foundations and funders
-
-Who want grantees that are stronger, better organized, and easier to report on.
-
-### Businesses
-
-Looking for a giving program with a lasting local impact.
-
-### Umbrella groups and agencies
-
-That support many smaller nonprofits.
-
-### Donors and board members
-
-Who want to give a nonprofit something it can use every day.
+- **Foundations and funders** Who want grantees that are stronger, better organized, and easier to report on.
+- **Businesses** Looking for a giving program with a lasting local impact.
+- **Umbrella groups and agencies** That support many smaller nonprofits.
+- **Donors and board members** Who want to give a nonprofit something it can use every day.
 
 How it works
 
 ## Three simple steps
 
-1
-
-### Choose
-
-Choose the nonprofits you want to support.
-
-2
-
-### We set them up
-
-We set them up on HelpOne, and Edward helps with setup personally.
-
-3
-
-### They get to work
-
-They get to work, and you can see your gift making a difference.
+1. **Choose** Choose the nonprofits you want to support.
+2. **We set them up** We set them up on HelpOne, and Edward helps with setup personally.
+3. **They get to work** They get to work, and you can see your gift making a difference.
 
 Sponsorship
 
@@ -84,7 +65,7 @@ HelpOne gives back too. Through HelpOne Gives, we donate access and hands-on set
 
 [Learn about HelpOne Gives](https://www.helponesoftware.com/gives)
 
-Money keeps the lights on. The right tools help a mission grow.
+## Money keeps the lights on. The right tools help a mission grow.
 
 [Talk to us about sponsoring a nonprofit](mailto:hello@helponesoftware.com?subject=Sponsoring%20a%20nonprofit%20with%20HelpOne)
 
