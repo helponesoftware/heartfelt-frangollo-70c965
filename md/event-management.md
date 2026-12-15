@@ -5,9 +5,9 @@ Source: https://www.helponesoftware.com/event-management
 Event Management • Part of HelpOne
 
 # Event Management,
-Rebuilt for Impact.
+Start to finish, easily.
 
-Unified hub. Dynamic ticketing. Multi-day schedules. Volunteer sync. Real-time fundraising counts & live dashboards. All inside the most beautiful nonprofit platform ever built.
+Your gala shouldn't take a pile of tools and a box of sticky notes. Tickets, table seating, sponsors, the bid page, peer-to-peer pages, door check-in and thank-you letters live in one event, and every guest lands on the donor record.
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
@@ -23,9 +23,125 @@ Built exclusively for nonprofits
 
 Tickets, sponsor levels, the bid page, table seating, peer-to-peer pages and thank-you letters, all in one place.
 
-## What's new for events
+## Table seating, without the sticky notes
 
-Guests can already change or cancel on their own. Door check-in, RSVPs and pledges are in the same event. Here's what just landed.
+Seat the whole room on one screen. When you're ready, guests can pick their own table.
+
+Every table and seat on one chart. Drag a guest to an open seat, or drag a table to move it.
+
+🪑
+
+### Drag a guest to a seat
+
+The seating chart shouldn't live on sticky notes and a spreadsheet that's out of date by lunch. Everyone with a ticket is on one chart. Drag a guest to an open seat, or drag a table to move it around the room. On a phone, tap a guest, then a seat.
+
+✨
+
+### Seat everyone, groups together
+
+Seat everyone fills the open chairs and keeps each group together when a table has room. No tables yet? Start with 10 tables of 8 and change it from there.
+
+↔️
+
+### Shrink a table without losing anyone
+
+Cut a table from 10 seats to 8 and the guests who no longer fit are highlighted. Drag each one to an open chair, or move them all at once.
+
+👯
+
+### Guests pick their table
+
+Friends want to sit together, and you shouldn't have to answer ten emails about it. Turn on guest seating and the ticket page asks guests to pick a table or choose their chairs. Their seats are held for 10 minutes while they check out.
+
+🔒
+
+### Staff-only until you say so
+
+The chart stays with your staff until you turn on guest seating, so you can place sponsors and special guests first.
+
+Guests pick a table with enough open seats, or choose their own chairs.
+
+Hold a table for a group, or make it private.
+
+Held and private tables are marked right on the chart.
+
+🏷️
+
+### Hold a table for a sponsor
+
+Your top sponsor's table shouldn't get picked by someone else. Mark a table held for a group and guests can't pick it, and Seat everyone skips it. You can still seat people there yourself.
+
+🗝️
+
+### Private tables with a code
+
+Make a table private and it's hidden from the ticket page unless someone has the link or the code. Leave the code blank to hide it from every guest.
+
+🖨️
+
+### Table cards print in one click
+
+No more retyping names into a template the night before. Print table cards and a seating list straight from the chart.
+
+🎟️
+
+### The seat is on the ticket and at the door
+
+Each guest's table and seat show on their guest pass, and door staff see it the moment they check someone in.
+
+Table cards and the seating list print straight from the chart.
+
+Door staff see each guest's table and seat at check-in.
+
+## Sponsors, the bid page and peer-to-peer
+
+The same event gets a sponsor page, a bid page and fundraiser pages. Every name lands on the donor record.
+
+Post your sponsor levels with their benefits and how many are left.
+
+🤝
+
+### A sponsor page with your levels
+
+Sponsors shouldn't need three emails and a PDF to say yes. Post your levels, like Gold and Silver, with their benefits and how many are still open. Sponsors pick one, tell you who to thank, and reserve it from one link.
+
+📋
+
+### See who reserved
+
+Reservations from the sponsor page show up on the event, next to the sponsorships you add yourself.
+
+📱
+
+### Bid from a phone
+
+No more clipboards on the auction table. Guests open the bid page on their phone, add their name and email, and bid. The top bid when bidding closes wins.
+
+🏆
+
+### Every winner on one list
+
+When bidding closes, every winner is on one checkout list. Email each one a link to pay, or mark it paid when cash or a check comes in.
+
+Guests bid from their own phone.
+
+Supporters set up their own page in about a minute.
+
+🙌
+
+### Supporters start their own page
+
+Your biggest fans want to help, and a form to fill out kills the moment. They start their own fundraiser page for your event in about a minute, with a photo, a goal and why they're doing it.
+
+📣
+
+### Teams and a leaderboard
+
+Fundraisers can join a team, earn milestone badges and climb the leaderboard on the give page.
+
+## Tickets guests can finish on a phone
+
+A dinner ticket or a table of ten, with a gift added if they like. Name and email, no account needed. Guests can change or cancel on their own.
 
 Type the quantity. The total bar stays at the bottom and does not cover the screen.
 
@@ -141,87 +257,52 @@ Members are recognized by email and get member prices. Everyone else sees Member
 
 If they're not a member yet, they can join on the same order.
 
-### MOST EVENT TOOLS ARE
+## After the night, the numbers are ready
 
-## Fragmented.
-You need one unified hub.
+No rebuilding the event in a spreadsheet on Monday. The P&L and the thank-you letters are ready when you are.
 
-HelpOne has unlimited events, and every ticket, gift and auction win lands in the person's giving history. Volunteer time shows on each event's P&L as estimated value.
-
-### UNLIMITED EVENTS
-
-No per-event fees. No caps. Ever.
-
-### REAL-TIME FUNDRAISING COUNTS
-
-Live dashboards that tie directly to your
-finances.
-
-## Core Features. Pure Impact.
-
-From recruitment to reporting – everything flows together.
-
-A simple public page to buy tickets. No account needed.
-
-🎟️
-
-### Dynamic Ticketing & Registration
-
-Sponsorship tiers, waitlists, and instant QR tickets. All customizable without code.
-
-Outcome: Higher attendance. Less manual work.
-
-🗓️
-
-### Multi-Day & Complex Scheduling
-
-Multi-day events and schedules that sync automatically with volunteers and attendees.
-
-Outcome: Flawless multi-day events.
-
-👥
-
-### Volunteer Sync & Check-Ins
-
-Real-time volunteer shifts linked to events. QR check-in/out that auto-updates hours in Volunteer Management.
-
-Outcome: Zero coordination headaches.
-
-💰
-
-### Integrated Payments & Sponsorships
-
-Take payments through your own card processor. Sponsorship tiers, auction integration, and automatic financial reporting.
-
-Outcome: Money flows straight to your books.
-
-Fill shifts and see who's on them.
-
-What each event raised, spent and netted.
+Money in, paid costs, budget vs actual and the net, with a P&L PDF.
 
 📊
 
-### Powerful Reporting
+### The P&L is already done
 
-One-click exports for grants, impact reports, and audits. Real-time dashboards. Custom filters. Everything you need to tell your story.
+Tickets, gifts, sponsorships and auction wins add up on their own, next to paid expenses. Download the P&L as a PDF in one click.
 
-Outcome: Grant writers love you.
+🎯
 
-📈
+### Budget vs actual
 
-### Real-Time Dashboards
+Type what you expect for each line before the event. Afterward, HelpOne shows the difference, so an overrun is easy to spot.
 
-Bird's-eye view of all events with live attendance, revenue, volunteer hours, and metrics. Auto-syncs for instant P&L insights.
+💌
 
-Outcome: Data that tells your story in real time.
+### Thank-you letters with each person's amount
+
+Letters are written for everyone on the roster with their own amount filled in. Email all the unsent ones in one click. A letter is marked sent only after the email goes out.
+
+👥
+
+### Volunteers on the same event
+
+Shifts, skill matches and volunteer check-in QR cards live on the event. Volunteer hours show as estimated value for grant reports, not as a cost.
+
+🗓️
+
+### Multi-day events
+
+Add each day of the event with its own times, and anyone can save it to their calendar.
+
+Fill shifts and see who's on them.
 
 Event Management
 
 ## Simple for guests, connected for you
 
+- Guests buy a ticket or a table, pick their seats and sit with friends. No account needed.
 - Guests can change or cancel on their own. Door check-in is ready at the door.
 - Free RSVPs on one screen with a QR confirmation and a share link.
-- Every ticket, pledge, gift and auction win lands in the person's giving history.
+- Every ticket, pledge, gift, sponsorship and auction win lands in the person's giving history.
 
 ## Who It's For
 
