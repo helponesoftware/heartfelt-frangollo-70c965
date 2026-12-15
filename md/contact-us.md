@@ -4,10 +4,17 @@ Source: https://www.helponesoftware.com/contact-us
 
 Company • Contact Us
 
-# Let's talk about
-your mission.
+# Let's talk about your mission.
 
 Want a demo, have a question, or just want to say hello? Send a note and we'll get back to you.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
+
+Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
+
+60-day free trial, no card needed.
 
 ## Send us a message
 
@@ -17,26 +24,11 @@ Want a demo, have a question, or just want to say hello? Send a note and we'll g
 
 [hello@helponesoftware.com](mailto:hello@helponesoftware.com)
 
-### Demos & sales
-
-[sales@helponesoftware.com](mailto:sales@helponesoftware.com)
-
-### Support
-
-[support@helponesoftware.com](mailto:support@helponesoftware.com)
-
 ## Rather just try it?
 
 Every module, 60 days, no card.
 
 Start free trial
-
-## Mailing address
-
-HelpOne Software, LLC
-108 Village Square, Suite 189
-Somers, NY 10589
-United States
 
 One plan. Every module.
 
@@ -57,3 +49,11 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Already using other tools? We'll move your data in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
