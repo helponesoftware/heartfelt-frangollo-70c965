@@ -332,3 +332,7 @@
 .h2v-evsec [class*="bg-[#050914]"]{background:#fff!important;border-color:rgba(10,20,40,.1)!important;box-shadow:0 18px 36px -30px rgba(10,20,40,.4)}
 .h2v-evsec--white [class*="bg-[#050914]"]{background:var(--cr)!important}
 .h2v-evsec [class*="bg-[#050914]"] a[class*="bg-[#00E6C3]"]{color:var(--nv)!important}
+.h2v-hero--solo .h2v-hero-grid{grid-template-columns:1fr}
+.h2v-hero--solo .h2v-hero-copy{max-width:820px;margin:0 auto}
+.h2v-hero--solo .h2v-hook,.h2v-hero--solo .h2v-ctas,.h2v-hero--solo .h2v-chips{justify-content:center}
+.h2v-hero--solo .h2v-sub{margin-left:auto;margin-right:auto}

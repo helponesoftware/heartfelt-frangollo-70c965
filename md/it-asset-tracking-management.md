@@ -4,20 +4,21 @@ Source: https://www.helponesoftware.com/it-asset-tracking-management
 
 IT Asset Tracking • Part of HelpOne
 
-# IT Asset Tracking,
-Rebuilt for Impact.
+# IT Asset Tracking, Rebuilt for Impact.
 
 Centralized dashboard with real-time charts, budget meters, and condition tracking. Unlimited hardware/software inventory, vendor management, license/warranty tracking, user assignments, expiration alerts. All in one beautiful platform built exclusively for nonprofits.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 60-day free trial, no card needed.
 
-Role-based access
-
-AES-256 • GDPR
-
-Built exclusively for nonprofits
+- Role-based access
+- AES-256 • GDPR
+- Built exclusively for nonprofits
 
 ### MOST IT ASSET TOOLS ARE
 
@@ -25,7 +26,7 @@ Built exclusively for nonprofits
 You need nonprofit-
 native unlimited.
 
-Unlike generic spreadsheets or capped tools like Snipe-IT and Asset Panda, HelpOne delivers a centralized dashboard with real-time charts, budget meters, and condition tracking. Unlimited hardware/software inventory, vendor management, license/warranty tracking, user assignments, and expiration alerts – all in one secure platform built exclusively for nonprofits, with each organization's data walled off by row-level security.
+Unlike generic spreadsheets or capped asset tools, HelpOne delivers a centralized dashboard with real-time charts, budget meters, and condition tracking. Unlimited hardware/software inventory, vendor management, license/warranty tracking, user assignments, and expiration alerts – all in one secure platform built exclusively for nonprofits, with each organization's data walled off by row-level security.
 
 ### UNLIMITED SCALE
 
@@ -98,12 +99,21 @@ IT, grants, access and the settings that keep everything else running.
 - **Access:** groups and privileges, "hide in menu", "who has this", a view-only accountant login.
 - **Pick lists:** you edit every dropdown.
 - **Photos** on every person.
-- **Mailchimp:** your groups sync as tags.
+- **Email lists:** your groups sync to your email list tool as tags.
 - **Help center:** a link from every screen.
+
+Who it's for
 
 ## Who It's For
 
-[Faith Communities](https://www.helponesoftware.com/faith-communities) [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth) [Animal Rescues](https://www.helponesoftware.com/animal-rescues) [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture) [Community Groups](https://www.helponesoftware.com/community-groups) [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+- [Faith Communities](https://www.helponesoftware.com/faith-communities)
+- [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth)
+- [Animal Rescues](https://www.helponesoftware.com/animal-rescues)
+- [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture)
+- [Community Groups](https://www.helponesoftware.com/community-groups)
+- [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+
+Go deeper
 
 ## A page for each module
 
@@ -124,40 +134,9 @@ More detail, more screenshots. All of it is in the one plan.
 - [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
 - [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
 
-FUTURE-PROOF FROM DAY ONE
-
-## Even if you don't need every module today,
-you're still ready for tomorrow.
+## Even if you don't need every module today, you're still ready for tomorrow.
 
 Start with only what you need. Simply hide the rest – they disappear from your dashboard.
-
-Your clean dashboard today
-
-👥
-
-Volunteer Mgmt
-
-ACTIVE
-
-🎟️
-
-Events
-
-ACTIVE
-
-💰
-
-Fundraising
-
-HIDDEN – tap to activate
-
-📊
-
-Finances
-
-HIDDEN – tap to activate
-
-Grow at your pace. One platform forever.
 
 One plan. Every module.
 
@@ -178,3 +157,11 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Bringing your data from other tools? We'll move it in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
