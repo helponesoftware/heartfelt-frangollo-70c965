@@ -4,15 +4,19 @@ Source: https://www.helponesoftware.com/programs
 
 Programs • Part of HelpOne
 
-# Time in.
-Costs on the right program.
-Reports ready.
+# Time in. Costs on the right program. Reports ready.
 
 Set each person's usual split once. Each week they confirm it, and the cost lands on the right program.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 60-day free trial, no card needed. Watch the 93-second video
+
+Real screen, sample data
 
 ## See Programs in action
 
@@ -100,6 +104,8 @@ Programs
 - Each week, staff confirm it or change a day. Time can be charged to grant money, match, or your own funds.
 - When the week is approved, the cost lands on the right program. Staff sign their timesheets, a supervisor approves, and the report is ready in Excel.
 
+Related
+
 ## Timesheets, finances and Insight
 
 Programs uses the work already in HelpOne. All of it is in the one plan.
@@ -108,9 +114,18 @@ Programs uses the work already in HelpOne. All of it is in the one plan.
 - [**Finances** Budget versus actual, by program, with the totals waiting.](https://www.helponesoftware.com/finances)
 - [**Insight** The same program and grant numbers, in charts.](https://www.helponesoftware.com/insight)
 
+Who it's for
+
 ## Who It's For
 
-[Faith Communities](https://www.helponesoftware.com/faith-communities) [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth) [Animal Rescues](https://www.helponesoftware.com/animal-rescues) [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture) [Community Groups](https://www.helponesoftware.com/community-groups) [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+- [Faith Communities](https://www.helponesoftware.com/faith-communities)
+- [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth)
+- [Animal Rescues](https://www.helponesoftware.com/animal-rescues)
+- [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture)
+- [Community Groups](https://www.helponesoftware.com/community-groups)
+- [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+
+Go deeper
 
 ## A page for each module
 
@@ -131,40 +146,9 @@ More detail, more screenshots. All of it is in the one plan.
 - [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
 - [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
 
-FUTURE-PROOF FROM DAY ONE
-
-## Even if you don't need every module today,
-you're still ready for tomorrow.
+## Even if you don't need every module today, you're still ready for tomorrow.
 
 Start with only what you need. Simply hide the rest – they disappear from your dashboard.
-
-Your clean dashboard today
-
-👥
-
-Volunteer Mgmt
-
-ACTIVE
-
-🎟️
-
-Events
-
-ACTIVE
-
-💰
-
-Fundraising
-
-HIDDEN – tap to activate
-
-📊
-
-Finances
-
-HIDDEN – tap to activate
-
-Grow at your pace. One platform forever.
 
 One plan. Every module.
 
@@ -185,3 +169,11 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Bringing your data from other tools? We'll move it in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
