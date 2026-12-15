@@ -38,7 +38,7 @@ Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a 
 - [Volunteer Management](https://www.helponesoftware.com/volunteer-management): online sign-up and waivers, shifts, waitlists, self check-in, text reminders, approved hours for Form 990, signed hours letters.
 - [Memberships](https://www.helponesoftware.com/memberships): levels, public join page, renewal reminders, renew in a couple of clicks or automatically with a saved card, member pages with no password, directory, dues posted to the books, CSV import.
 - [Fundraising](https://www.helponesoftware.com/fundraising): gifts, pledges, auctions and sponsorships, with donation pages and emailed receipts.
-- [Event Management](https://www.helponesoftware.com/event-management): RSVPs with QR codes, tickets, event profit and loss.
+- [Event Management](https://www.helponesoftware.com/event-management): Tickets and tables, table seating with guest seat picking, sponsor and bid pages, peer-to-peer pages, door check-in, thank-you letters and event profit and loss.
 - [Donors & Contacts](https://www.helponesoftware.com/donors-and-contacts): one record per person with giving and volunteer hours, notes, duplicate merge, email list sync.
 - [Insight](https://www.helponesoftware.com/insight): board-ready reports and the one-click board package.
 - [Ask HelpOne](https://www.helponesoftware.com/product#ask): Ask HelpOne: a built-in AI assistant for staff. Ask questions in plain English and get answers from your own records. It's read-only and limited to what your login can see.
