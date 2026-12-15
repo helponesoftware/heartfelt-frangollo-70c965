@@ -1931,8 +1931,8 @@ Source: https://www.helponesoftware.com/event-management
 
 Event Management • Part of HelpOne
 
-# Event Management,
-start to finish.
+# Skip the spreadsheet.
+Skip the chaos.
 
 Your gala shouldn't take a pile of tools and a box of sticky notes. Tickets, table seating, sponsors, the bid page, peer-to-peer pages, door check-in and thank-you letters live in one event, and every guest lands on the donor record.
 
@@ -1978,7 +1978,7 @@ Cut a table from 10 seats to 8 and the guests who no longer fit are highlighted.
 
 ### Guests pick their table
 
-Friends want to sit together, and you shouldn't have to answer ten emails about it. Turn on guest seating and the ticket page asks guests to pick a table or choose their chairs. Their seats are held while they check out.
+Friends want to sit together, and you shouldn't have to answer ten emails about it. Turn on guest seating and the ticket page asks guests to pick a table or choose their chairs. Their seats are held for 10 minutes while they check out.
 
 🔒
 
