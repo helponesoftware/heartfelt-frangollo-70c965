@@ -105,3 +105,6 @@
 /event-ticketing    /event-management    301
 /board-portal    /board-management    301
 /grant-time-tracking    /programs    301
+
+# Free donate page check landing page
+/donate-page-check.html    /donate-page-check    301!
