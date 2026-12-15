@@ -33,67 +33,53 @@ Everything in one login
 
 You don't have to switch everything at once. Pick one, and add the rest when you're ready.
 
-Volunteer shifts. Real screen, sample data.
-
 Volunteers
 
 ### Stop texting volunteers.
 
-People claim their own shifts and get reminders, and when someone cancels, the waitlist fills the spot on its own.
+People claim their own shifts, get reminders, and the waitlist fills cancellations.
 
 [See volunteers](https://www.helponesoftware.com/volunteer-management)
-
-Renewals coming up. Real screen, sample data.
 
 Members
 
 ### Stop chasing renewals.
 
-Reminders go out before a membership lapses, people renew from their email, and dues land in the books as Membership Dues.
+Reminders go out before a membership lapses, and people renew from email.
 
 [See memberships](https://www.helponesoftware.com/memberships)
-
-Gifts with donors, events and funds. Real screen, sample data.
 
 Fundraising
 
 ### Know who gave what.
 
-Your donation page takes gifts by card through your own payment account, emails the receipt and adds the gift to the donor's history.
+Every gift gets a receipt and is added to the donor's history.
 
 [See fundraising](https://www.helponesoftware.com/fundraising)
-
-Table seating chart. Real screen, sample data.
 
 Events
 
 ### Sell tickets. Seat every table.
 
-Tickets, table seating, waitlists and door check-in, without the spreadsheet the night before.
+Tickets, table seating and check-in, without the spreadsheet the night before.
 
 [See events](https://www.helponesoftware.com/event-management)
-
-Contacts. Real screen, sample data.
 
 Donors & contacts
 
 ### See the whole person.
 
-Events, registrations and donors live in the same place, so you see the whole person, not three spreadsheets.
+Events, registrations and donors in one place, not three spreadsheets.
 
 [See donors & contacts](https://www.helponesoftware.com/donors-and-contacts)
-
-Board package. Real screen, sample data. Financial statements in the package are unaudited.
 
 Board
 
 ### Board meeting coming up?
 
-Build your board package in one click, with graphs your board can follow. Export to PDF or Excel.
+Build your board package in one click, with graphs your board can follow.
 
 [See board tools](https://www.helponesoftware.com/board-management)
-
-Compliance: filing dates and reports. Real screen, sample data.
 
 Finances & the 990
 
@@ -103,23 +89,19 @@ A draft Form 990 worksheet and a CHAR500 worksheet, built automatically from you
 
 [See finances](https://www.helponesoftware.com/finances)
 
-People and HR. Real screen, sample data.
-
 HR & training
 
 ### New-hire paperwork, handled.
 
-Send documents to sign with e-sign built in, and see who has finished which training.
+Send documents to sign, and see who has finished which training.
 
 [See HR](https://www.helponesoftware.com/hr-solutions)
-
-Ask HelpOne. Real screen, sample data.
 
 Ask HelpOne
 
 ### Ask a plain question.
 
-“Who's at risk of lapsing?” Ask HelpOne answers from your own records and only sees what your login can see.
+“Who's at risk of lapsing?” Ask HelpOne answers from your own records.
 
 [See Ask HelpOne](https://www.helponesoftware.com/product#ask)
 
