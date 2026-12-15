@@ -253,3 +253,30 @@
 @media (max-width:1023px){.h2v .h2v-pane2>.h2v-pane-media{grid-column:1!important;grid-row:1!important}.h2v .h2v-pane2>.h2v-pane-copy{grid-column:1;grid-row:2}}
 .h2v .h2v-pane2{grid-template-rows:auto!important;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)!important;max-width:none!important;align-items:center}
 @media (max-width:1023px){.h2v .h2v-pane2{grid-template-columns:1fr!important}}
+
+/* ===== HWN-33 event-management: light skin for the long feature sections ===== */
+.h2v-evvid{padding:88px 24px;background:#fff}
+.h2v-evvid .h1ev-video{border:0;box-shadow:0 40px 80px -40px rgba(10,20,40,.55);border-radius:24px}
+.h2v-evsec{padding:96px 0;color:var(--nv)}
+.h2v-evsec--cream{background:var(--cr)}
+.h2v-evsec--white{background:#fff}
+.h2v-evsec h2{color:var(--nv)!important;font-family:'Space Grotesk',sans-serif;font-size:clamp(2rem,4vw,3.1rem)!important;line-height:1.08!important;letter-spacing:-.025em!important;text-wrap:balance}
+.h2v-evsec .text-white\/80,.h2v-evsec .text-white\/70,.h2v-evsec .text-white{color:rgba(10,20,40,.7)!important}
+.h2v-evsec h3{color:var(--nv)!important;font-family:'Space Grotesk',sans-serif;font-size:1.3rem!important;letter-spacing:-.01em;margin-bottom:8px!important}
+.h2v-evsec .text-center.mb-16{margin-bottom:56px!important}
+.h2v-evsec .bg-\[\#0A1428\]{background:#fff!important;border:1px solid rgba(10,20,40,.06)!important;border-radius:24px!important;padding:26px 28px!important;box-shadow:0 18px 36px -30px rgba(10,20,40,.45)!important}
+.h2v-evsec--white .bg-\[\#0A1428\]{background:var(--cr)!important;box-shadow:none!important}
+.h2v-evsec .bg-\[\#0A1428\] .w-12.h-12{width:44px!important;height:44px!important;margin-bottom:14px!important;display:flex;align-items:center;justify-content:center;border-radius:14px;background:var(--mtt)}
+.h2v-evsec .bg-\[\#0A1428\] .w-12.h-12 .text-4xl{font-size:1.4rem!important}
+.h2v-evsec .bg-\[\#0A1428\] p{font-size:1rem!important;line-height:1.6!important}
+.h2v-evsec .gap-16{gap:72px!important}
+.h2v-evsec .lg\:gap-8{gap:16px!important}
+.h2v-evsec .h1shot{border-radius:18px!important;border:1px solid rgba(10,20,40,.1)!important;background:#fff!important;box-shadow:0 30px 60px -34px rgba(10,20,40,.45)!important;overflow:hidden}
+.h2v-evsec .h1shot-bar{background:#f3f5f8!important;border-bottom:1px solid rgba(10,20,40,.08)!important}
+.h2v-evsec .h1shot-bar span:nth-child(1){background:#FF8A65!important}.h2v-evsec .h1shot-bar span:nth-child(2){background:#FFC94D!important}.h2v-evsec .h1shot-bar span:nth-child(3){background:#00E6C3!important}
+.h2v-evsec .h1shot figcaption{color:rgba(10,20,40,.58)!important;background:#fff!important;border-top:1px solid rgba(10,20,40,.07)!important}
+.h2v-evsec .border-dashed{border-color:rgba(10,20,40,.12)!important}
+.h2v-ev .h2v-pl .h2v-ready{margin-top:48px;background:#fff;border-style:solid;border-color:rgba(10,20,40,.06)}
+#video,#seating,#sponsors,#whats-new,#events-live,#after-the-night,#simple{scroll-margin-top:88px}
+@media (max-width:767px){.h2v-evvid{padding:64px 20px}.h2v-evsec{padding:64px 0}.h2v-evsec .text-center.mb-16{margin-bottom:36px!important}.h2v-evsec .gap-16{gap:48px!important}.h2v-evsec .bg-\[\#0A1428\]{padding:20px!important}.h2v-evsec h2{font-size:2rem!important}}
+
