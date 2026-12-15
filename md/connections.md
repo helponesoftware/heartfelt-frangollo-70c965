@@ -2,7 +2,7 @@
 
 Source: https://www.helponesoftware.com/connections
 
-Connections
+Connections • Part of HelpOne
 
 # Run HelpOne in parallel with what you already use
 
@@ -10,167 +10,47 @@ You do not have to rip everything out on day one. HelpOne can bring in your exis
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
+60-day free trial, no card needed.
+
 ## Bring your data in
 
 Pull people, gifts, events or employees into HelpOne so you can see the full picture without starting from a blank spreadsheet.
 
--
-
-### Bloomerang
-
-Donors
-
--
-
-### Blackbaud Raiser's Edge NXT
-
-Donors and gifts
-
--
-
-### Little Green Light
-
-Donors
-
--
-
-### Neon CRM
-
-Donors
-
--
-
-### Virtuous
-
-Contacts
-
--
-
-### DonorPerfect
-
-Donors
-
--
-
-### Salesforce
-
-Contacts, including Nonprofit Cloud
-
--
-
-### Givebutter
-
-Supporters into Contacts
-
--
-
-### Classy (GoFundMe Pro)
-
-Supporters into Contacts
-
--
-
-### VolunteerHub
-
-People, events and hours
-
--
-
-### Wild Apricot
-
-Members, events and registrations
-
--
-
-### Eventbrite
-
-Events
-
--
-
-### Paychex Flex
-
-Employees
-
--
-
-### Gusto
-
-Employees
-
--
-
-### BambooHR
-
-Company directory
+- **Bloomerang** Donors
+- **Blackbaud Raiser's Edge NXT** Donors and gifts
+- **Little Green Light** Donors
+- **Neon CRM** Donors
+- **Virtuous** Contacts
+- **DonorPerfect** Donors
+- **Salesforce** Contacts, including Nonprofit Cloud
+- **Givebutter** Supporters into Contacts
+- **Classy (GoFundMe Pro)** Supporters into Contacts
+- **VolunteerHub** People, events and hours
+- **Wild Apricot** Members, events and registrations
+- **Eventbrite** Events
+- **Paychex Flex** Employees
+- **Gusto** Employees
+- **BambooHR** Company directory
 
 ## Keep the books talking
 
 Push waiting gifts into the books you already use.
 
--
-
-### QuickBooks Online
-
-Waiting gifts
-
--
-
-### Xero
-
-Waiting gifts as a manual journal
-
--
-
-### Aplos
-
-Waiting gifts as contributions
+- **QuickBooks Online** Waiting gifts
+- **Xero** Waiting gifts as a manual journal
+- **Aplos** Waiting gifts as contributions
 
 ## Work alongside tools you already have
 
 Connect the desks your team already opens.
 
--
-
-### Monday.com
-
-Board items into Contacts
-
--
-
-### Background checks
-
-You sign up and pay the screening company directly
-
--
-
-### Newsletters (Mailchimp)
-
-Groups sync as tags
-
--
-
-### E-signatures
-
-Policy packets and signatures
-
--
-
-### Card payments
-
-Your own card processor account under Payments
-
--
-
-### Email sending
-
-Your own sender on white label
-
--
-
-### Text messages
-
-Your own number on white label
+- **Monday.com** Board items into Contacts
+- **Background checks** You sign up and pay the screening company directly
+- **Newsletters (Mailchimp)** Groups sync as tags
+- **E-signatures** Policy packets and signatures
+- **Card payments** Your own card processor account under Payments
+- **Email sending** Your own sender on white label
+- **Text messages** Your own number on white label
 
 ## ADP Workforce Now
 
