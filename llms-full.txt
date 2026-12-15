@@ -2935,9 +2935,15 @@ Years of donors, gifts, volunteers and members are sitting in the tools you use 
 
 HelpOne brings your data over for you. You see what comes in before anything is saved.
 
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
+
 Start free trial See how it works
 
 60-day free trial, no card needed.
+
+Real screen, sample data
 
 The hard part
 
@@ -2945,21 +2951,10 @@ The hard part
 
 It's rarely the software. It's everything you'd have to carry over by hand.
 
-### Your data is stuck
-
-Donors in one tool, gifts in another, volunteers in a third. Getting it all out feels like a project of its own.
-
-### The spreadsheets
-
-Exports you downloaded months ago, columns that don't line up, and a few versions nobody is sure about.
-
-### The fear of losing records
-
-Years of giving history and volunteer hours. If something goes missing in the move, who would even notice?
-
-### Doing it all yourself
-
-Nights and weekends spent copying and pasting, when that time belongs to your mission.
+- **Your data is stuck** Donors in one tool, gifts in another, volunteers in a third. Getting it all out feels like a project of its own.
+- **The spreadsheets** Exports you downloaded months ago, columns that don't line up, and a few versions nobody is sure about.
+- **The fear of losing records** Years of giving history and volunteer hours. If something goes missing in the move, who would even notice?
+- **Doing it all yourself** Nights and weekends spent copying and pasting, when that time belongs to your mission.
 
 How it works
 
@@ -2967,43 +2962,44 @@ How it works
 
 The one-click import walks you through it, one step at a time.
 
-Bring your data over: every tool you use now, grouped by module.
+1.
 
-### Tap the tool you use now
+**Tap the tool you use now**
 
 Open Import data and tap the tool you already use. Every tool is grouped by what it does: donors, online giving, volunteers, events, memberships, email and forms, and staff.
 
-Paste the key and press Connect and look. Nothing is saved yet.
+Bring your data over: every tool you use now, grouped by module.
 
-### Paste a read-only key, or drop in the export file
+1.
+
+**Paste a read-only key, or drop in the export file**
 
 Connect with a key that only reads from your old tool, or upload the export file that tool already gives you. Three short steps, and HelpOne shows you where to find the key or the file.
 
-Preview before anything is saved: counts and sample rows.
+Paste the key and press Connect and look. Nothing is saved yet.
 
-### Look before anything is saved
+1.
+
+**Look before anything is saved**
 
 HelpOne shows a preview with counts and sample rows, so you can check it's the right data before anything is saved.
 
-### Press “Bring it in”
+2.
+
+**Press “Bring it in”**
 
 Happy with the preview? Press Bring it in, and your records come over.
 
-Done, with Undo this import and Check for new.
+Preview before anything is saved: counts and sample rows.
 
 ## Change your mind? Undo it.
 
 You stay in control after the import, too.
 
-### Undo this import
+- **Undo this import.** Imports through the one-click import can be undone. If something doesn't look right, press Undo this import and it's like it never happened.
+- **Check for new.** Still using your old tool for a while? Press Check for new and HelpOne picks up only the new records since last time.
 
-Imports through the one-click import can be undone. If something doesn't look right, press Undo this import and it's like it never happened.
-
-### Check for new
-
-Still using your old tool for a while? Press Check for new and HelpOne picks up only the new records since last time.
-
-The export is recognized and every column is matched for you before saving.
+Done, with Undo this import and Check for new.
 
 Excel and CSV
 
@@ -3011,13 +3007,10 @@ Excel and CSV
 
 No key, no export from a named tool? Bring the spreadsheet.
 
-### Columns match automatically
+- **Columns match automatically.** Drop in an Excel or CSV file, or paste the sheet. HelpOne matches the columns for you, and you can change a match before saving.
+- **Same preview, same peace of mind.** You see the counts and sample rows before anything is saved, just like when you connect with a key.
 
-Drop in an Excel or CSV file, or paste the sheet. HelpOne matches the columns for you, and you can change a match before saving.
-
-### Same preview, same peace of mind
-
-You see the counts and sample rows before anything is saved, just like when you connect with a key.
+The export is recognized and every column is matched for you before saving.
 
 Tools you can bring data from
 
@@ -3096,17 +3089,11 @@ Our promise
 
 ## You won't do this alone
 
-### We'll move it in for you
-
 We'll move your data into HelpOne for you ourselves.
 
-### Keep what you use now
-
-You can run HelpOne alongside what you use now, for as long as you like.
-
-### If it doesn't work out
-
-If it doesn't work out, we'll personally oversee your export, so your records leave with you.
+- **We'll move it in for you** We'll move your data into HelpOne for you ourselves.
+- **Keep what you use now** You can run HelpOne alongside what you use now, for as long as you like.
+- **If it doesn't work out** If it doesn't work out, we'll personally oversee your export, so your records leave with you.
 
 Questions
 
@@ -3153,6 +3140,14 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 60-day free trial, no card needed. When it ends, everything is saved and read-only until you choose a plan.
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
 
 ---
 
