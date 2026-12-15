@@ -4,27 +4,30 @@ Source: https://www.helponesoftware.com/policies-and-procedures
 
 Policies & Procedures • Part of HelpOne
 
-# Policies & Procedures,
-Rebuilt for Impact.
+# Policies & Procedures, Rebuilt for Impact.
 
 Living books. Unlimited chapters. Smart approvals. Automated notifications. Professional PDF export. All in one beautiful, audit-ready platform built exclusively for nonprofits.
+
+**$299 a month** every module, unlimited users
+
+**60 days free** no card
 
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 60-day free trial, no card needed.
 
-Role-based access
+- Role-based access
+- AES-256 • GDPR
+- Built exclusively for nonprofits
 
-AES-256 • GDPR
-
-Built exclusively for nonprofits
+Real screen, sample data
 
 ### MOST NONPROFITS STRUGGLE WITH
 
 ## Scattered documents
 and manual chaos.
 
-Unlike scattered Google Docs, SharePoint, or expensive enterprise tools like NAVEX and PolicyTech, HelpOne gives you living books with unlimited chapters, smart approval workflows, automated notifications, professional PDF export, and deep native integration with HR Solutions, Training Tracking, and Volunteer Management.
+Unlike scattered documents, shared folders, or expensive enterprise policy tools, HelpOne gives you living books with unlimited chapters, smart approval workflows, automated notifications, professional PDF export, and deep native integration with HR Solutions, Training Tracking, and Volunteer Management.
 
 ### LIVING DOCUMENTS
 
@@ -90,9 +93,18 @@ AES-256 encryption, role-based access, GDPR compliance, and links to the HR and 
 
 Outcome: Peace of mind and full compliance.
 
+Who it's for
+
 ## Who It's For
 
-[Faith Communities](https://www.helponesoftware.com/faith-communities) [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth) [Animal Rescues](https://www.helponesoftware.com/animal-rescues) [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture) [Community Groups](https://www.helponesoftware.com/community-groups) [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+- [Faith Communities](https://www.helponesoftware.com/faith-communities)
+- [Schools & Youth Groups](https://www.helponesoftware.com/schools-youth)
+- [Animal Rescues](https://www.helponesoftware.com/animal-rescues)
+- [Arts & Culture Organizations](https://www.helponesoftware.com/arts-culture)
+- [Community Groups](https://www.helponesoftware.com/community-groups)
+- [Environmental Causes](https://www.helponesoftware.com/environmental-causes)
+
+Go deeper
 
 ## A page for each module
 
@@ -113,40 +125,9 @@ More detail, more screenshots. All of it is in the one plan.
 - [**IT & Operations** Equipment, software, purchase orders and grant budgets.](https://www.helponesoftware.com/it-asset-tracking-management)
 - [**My HelpOne** Each person's own timesheets, expenses and calendar.](https://www.helponesoftware.com/my-helpone)
 
-FUTURE-PROOF FROM DAY ONE
-
-## Even if you don't need every module today,
-you're still ready for tomorrow.
+## Even if you don't need every module today, you're still ready for tomorrow.
 
 Start with only what you need. Simply hide the rest – they disappear from your dashboard.
-
-Your clean dashboard today
-
-👥
-
-Volunteer Mgmt
-
-ACTIVE
-
-🎟️
-
-Events
-
-ACTIVE
-
-💰
-
-Fundraising
-
-HIDDEN – tap to activate
-
-📊
-
-Finances
-
-HIDDEN – tap to activate
-
-Grow at your pace. One platform forever.
 
 One plan. Every module.
 
@@ -167,3 +148,11 @@ No contracts. Cancel anytime in two clicks, and take your data with you.
 Start free trial [Book a demo](https://www.helponesoftware.com/contact-us)
 
 Bringing your data from other tools? We'll move it in for you. [See how switching works](https://www.helponesoftware.com/switch-to-helpone)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
