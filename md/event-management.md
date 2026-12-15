@@ -4,8 +4,8 @@ Source: https://www.helponesoftware.com/event-management
 
 Event Management • Part of HelpOne
 
-# Skip the spreadsheet.
-Skip the chaos.
+# Event Management,
+Start to finish, easily.
 
 Your gala shouldn't take a pile of tools and a box of sticky notes. Tickets, table seating, sponsors, the bid page, peer-to-peer pages, door check-in and thank-you letters live in one event, and every guest lands on the donor record.
 
