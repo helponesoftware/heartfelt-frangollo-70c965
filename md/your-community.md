@@ -16,6 +16,10 @@ Our area turns Census data for your ZIP into a plain report you can read, with a
 
 Your Community is free for nonprofits. No card needed.
 
+[Start free](https://app.helponesoftware.com/your-community) · [Start free trial](https://app.helponesoftware.com/demo) · [See pricing](https://www.helponesoftware.com/pricing)
+
+Your Community stays free after the 60-day trial. The other parts of HelpOne go read-only until you pick a plan, and free accounts are never deleted.
+
 ## Near you
 
 Help is out there. Finding it takes hours you don't have. Near you shows a short list of opportunities that fit your work, so you can see what's worth your time.
@@ -64,3 +68,5 @@ $299 a month, or $2,990 a year. 60 days free, no card needed.
 ## Spend less time searching. Spend more time on your mission.
 
 Your Community is free for nonprofits, and the full HelpOne app is free to try for 60 days. No card needed. Questions? Email [hello@helponesoftware.com](mailto:hello@helponesoftware.com).
+
+[Start free](https://app.helponesoftware.com/your-community)
