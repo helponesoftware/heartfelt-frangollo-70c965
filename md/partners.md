@@ -4,20 +4,22 @@ Source: https://www.helponesoftware.com/partners
 
 Partners • Powering Nonprofit Success
 
-# Strategic Partners.
-Real Impact.
+# Strategic Partners. Real Impact.
 
 Trusted technology leaders powering HelpOne. Partners get co-marketing, early access, and deep integrations that help nonprofits do more with less.
 
-[Become a Partner →](https://www.helponesoftware.com/partner-apply) [Schedule Partnership Call](https://www.helponesoftware.com/contact-us)
+**$299 a month** every module, unlimited users
 
-Role-based access
+**60 days free** no card
 
-Enterprise-Grade Integrations
+[Become a Partner](https://www.helponesoftware.com/partner-apply) [Schedule Partnership Call](https://www.helponesoftware.com/contact-us)
 
-Early Access to New Features
+60-day free trial, no card needed.
 
-Co-Marketing Opportunities
+- Role-based access
+- Enterprise-Grade Integrations
+- Early Access to New Features
+- Co-Marketing Opportunities
 
 ## Why Partner with HelpOne?
 
@@ -90,3 +92,11 @@ Work with HelpOne on integrations, co-marketing and support for the nonprofits y
 Let’s build the future of nonprofit technology.
 
 [Book a Partnership Call](https://www.helponesoftware.com/contact-us)
+
+## Get your evenings back.
+
+Try every part of HelpOne free for 60 days. We'll move your data in, and you keep your old tools until you're sure.
+
+Start your free 60-day trial
+
+Free for 60 days. No card.
