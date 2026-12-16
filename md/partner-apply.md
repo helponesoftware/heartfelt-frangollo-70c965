@@ -4,8 +4,7 @@ Source: https://www.helponesoftware.com/partner-apply
 
 Partners • Application
 
-# Apply to become a
-HelpOne partner.
+# Apply to become a HelpOne partner.
 
 Tell us about your business and the nonprofits you work with. We’ll follow up with next steps and the partner agreement.
 
