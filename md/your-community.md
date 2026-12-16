@@ -4,9 +4,15 @@ Source: https://www.helponesoftware.com/your-community
 
 Your Community • Free for nonprofits
 
-# Find it, win it and keep it.
+## Our area
 
-Grants ask for proof of need, a list of who funds your kind of work, and the right words, and most small nonprofits have no time to dig for all three. Your Community shows your area, nearby funders and draft letters in one place.
+# Funders want proof of need. The numbers are buried in tables.
+
+Our area turns Census data for your ZIP into a plain report you can read, with a map and a table.
+
+- **Your ZIP, in plain words.** Key facts about the people in your area, each explained in a sentence.
+- **Map and table.** See where need is highest on a map, or read the same numbers as a table.
+- **Sources and dates.** Every number shows its source and the survey years it comes from.
 
 Your Community is free for nonprofits. No card needed.
 
@@ -17,14 +23,6 @@ Help is out there. Finding it takes hours you don't have. Near you shows a short
 - **Up to five at a time.** Relevant opportunities, with no filler to wade through.
 - **Source and date checked.** Every item shows where it came from and when it was last checked.
 - **One next step.** Each item tells you the one thing to do next. Save it, or mark it Not for us.
-
-## Our area
-
-Funders want proof of need. The numbers are buried in tables. Our area turns Census data for your ZIP into a plain report you can read, with a map and a table.
-
-- **Your ZIP, in plain words.** Key facts about the people in your area, each explained in a sentence.
-- **Map and table.** See where need is highest on a map, or read the same numbers as a table.
-- **Sources and dates.** Every number shows its source and the survey years it comes from.
 
 ## Funders
 
