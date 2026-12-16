@@ -113,7 +113,7 @@
 .h1h-logoimg{display:block;height:34px;width:auto}
 .h1h-menu{list-style:none;margin:0 0 0 12px;padding:0;display:flex;align-items:center;gap:4px;flex:1}
 .h1h-menu>li{position:relative}
-.h1h-top{display:inline-flex;align-items:center;gap:6px;padding:10px 12px;border-radius:10px;font-size:.95rem;font-weight:500;color:rgba(255,255,255,.86)!important;background:none;border:0;cursor:pointer;text-decoration:none!important;font-family:inherit;line-height:1.2}
+.h1h-top{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;padding:10px 12px;border-radius:10px;font-size:.95rem;font-weight:500;color:rgba(255,255,255,.86)!important;background:none;border:0;cursor:pointer;text-decoration:none!important;font-family:inherit;line-height:1.2}
 .h1h-top:hover,.h1h-top[aria-expanded=true]{color:#fff!important;background:rgba(255,255,255,.06)}
 .h1h-top svg{opacity:.6;transition:transform .2s}
 .h1h-top[aria-expanded=true] svg{transform:rotate(180deg)}
