@@ -479,3 +479,7 @@
 .h2v-pa input::placeholder,.h2v-pa textarea::placeholder{color:rgba(10,20,40,.4)!important}
 .h2v-pa .text-\[\#00E6C3\]{color:var(--td)!important}
 .h2v-pa button[type=submit]{color:#0A1428!important}
+
+/* white-label */
+.h2v-wlnote{text-align:center;margin:22px auto 0;color:rgba(10,20,40,.66);font-size:.98rem}
+.h2v-wlnote a{color:var(--td);text-decoration:underline}
