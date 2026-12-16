@@ -1,14 +1,14 @@
-# Our Community: Find Help and Funding Near You, Free | HelpOne
+# Your Community: Find Help and Funding Near You, Free | HelpOne
 
-Source: https://www.helponesoftware.com/our-community
+Source: https://www.helponesoftware.com/your-community
 
-Our Community • Free for nonprofits
+Your Community • Free for nonprofits
 
 # Find it, win it and keep it.
 
-Grants ask for proof of need, a list of who funds your kind of work, and the right words, and most small nonprofits have no time to dig for all three. Our Community shows your area, nearby funders and draft letters in one place.
+Grants ask for proof of need, a list of who funds your kind of work, and the right words, and most small nonprofits have no time to dig for all three. Your Community shows your area, nearby funders and draft letters in one place.
 
-Our Community is free for nonprofits. No card needed.
+Your Community is free for nonprofits. No card needed.
 
 ## Near you
 
@@ -65,4 +65,4 @@ $299 a month, or $2,990 a year. 60 days free, no card needed.
 
 ## Spend less time searching. Spend more time on your mission.
 
-Our Community is free for nonprofits, and the full HelpOne app is free to try for 60 days. No card needed. Questions? Email [hello@helponesoftware.com](mailto:hello@helponesoftware.com).
+Your Community is free for nonprofits, and the full HelpOne app is free to try for 60 days. No card needed. Questions? Email [hello@helponesoftware.com](mailto:hello@helponesoftware.com).

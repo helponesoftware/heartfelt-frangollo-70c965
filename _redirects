@@ -109,5 +109,8 @@
 # Free donate page check landing page
 /donate-page-check.html    /donate-page-check    301!
 
-# Our Community page
-/our-community.html    /our-community    301!
+# Your Community page (was /our-community)
+/your-community.html    /your-community    301!
+/our-community          /your-community    301!
+/our-community/         /your-community    301!
+/our-community.html     /your-community    301!
