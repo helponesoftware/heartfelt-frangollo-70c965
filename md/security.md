@@ -27,6 +27,8 @@ You can [download the HelpOne Security Overview (PDF)](https://www.helponesoftwa
 - **Monitoring and backups** Continuous monitoring of our environment and regular backups, so recovery is part of the plan, not an afterthought.
 - **Your data, your exit** Export when you need to. We don't trap nonprofit data behind scare tactics; portability is part of trust.
 
+HelpOne runs on SOC 2–audited infrastructure (Vercel and Neon).
+
 ## If something goes wrong
 
 If a security incident affects your data, we will tell affected customers without undue delay, and within 72 hours of confirming it, with the information you need to respond. To report a security concern, email hello@helponesoftware.com with "Security" in the subject line and we will treat it as urgent.
