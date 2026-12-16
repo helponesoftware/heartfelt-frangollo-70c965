@@ -483,3 +483,8 @@
 /* white-label */
 .h2v-wlnote{text-align:center;margin:22px auto 0;color:rgba(10,20,40,.66);font-size:.98rem}
 .h2v-wlnote a{color:var(--td);text-decoration:underline}
+
+/* partners fix */
+.h2v-ptoday .h2v-center,.h2v-ptoday .h2v-narrow{text-align:center;margin-left:auto;margin-right:auto}
+.h2v-ptoday .h2v-lead{margin:14px auto 0;max-width:620px;color:rgba(10,20,40,.66)}
+.h2v-ptoday .h2v-ctas{justify-content:center}
