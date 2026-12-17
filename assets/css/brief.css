@@ -350,3 +350,6 @@ nav.h1-oldnav{padding:0!important;border:0!important;background:transparent!impo
 [data-h1pane]>[data-h1pane-desc]{grid-column:2;grid-row:3;margin-left:0;font-size:1.1rem}
 [data-h1pane]>[data-h1pane-out]{grid-column:2;grid-row:4}}
 @media (max-width:1023px){.grid>img[src*="/_next/static/media/"]{order:2}}
+
+/* HWN-34: keep the desktop header on one line with the new Review link (960-1199px) */
+@media (min-width:960px) and (max-width:1199px){.h1h-in{gap:12px;padding:0 16px}.h1h-menu{gap:0;margin-left:0}.h1h-top{padding-left:7px;padding-right:7px;font-size:.92rem}.h1h-top--link{padding-right:3px}.h1h-caret{padding-left:3px;padding-right:6px}}
