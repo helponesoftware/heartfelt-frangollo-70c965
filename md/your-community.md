@@ -20,6 +20,12 @@ Your Community is free for nonprofits. No card needed.
 
 Your Community stays free after the 60-day trial. The other parts of HelpOne go read-only until you pick a plan, and free accounts are never deleted.
 
+## See your community the way funders do.
+
+Type your nonprofit's name, website, or ZIP code. Free, no card.
+
+[Try the live preview](https://www.helponesoftware.com/your-community#preview)
+
 ## Near you
 
 Help is out there. Finding it takes hours you don't have. Near you shows a short list of opportunities that fit your work, so you can see what's worth your time.
