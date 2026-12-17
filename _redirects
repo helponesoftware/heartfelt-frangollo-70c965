@@ -107,7 +107,10 @@
 /grant-time-tracking    /programs    301
 
 # Free donate page check landing page
-/donate-page-check.html    /donate-page-check    301!
+/donate-page-check    /review    301!
+/donate-page-check/   /review    301!
+/donate-page-check.html    /review    301!
+/review.html    /review    301!
 
 # Your Community page (was /our-community)
 /your-community.html    /your-community    301!

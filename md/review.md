@@ -1,16 +1,20 @@
 # Is Your Donate Page Working? Free Check | HelpOne
 
-Source: https://www.helponesoftware.com/donate-page-check
+Source: https://www.helponesoftware.com/review
 
-Free tool for nonprofits
+Free review for nonprofits
 
 # Is your donate page working?
 
 Donors who can't find the Donate button, or give up on a slow or confusing form, leave without giving. Paste your website and see what's getting in their way.
 
-Check my donate page
+- 8 checks
+- No sign-up
+- Free PDF report
 
-Free. No sign-up.
+- **8** areas scored
+- **Top 3** fixes first
+- **Free** PDF report
 
 What it checks
 
@@ -38,11 +42,9 @@ What you get
 
 ## Your top 3 fixes, and a PDF to keep.
 
-The report starts with the three changes that matter most, in plain words. Below that, you see how your site scored in each area, with screenshots of what a donor sees on a phone and on a computer.
+The report shows your donation form on a phone next to a HelpOne give page, so you can see the difference. Then it lists the three changes that matter most, in plain words, and how your site scored in each of the 8 areas.
 
-Download the PDF to share with your team, your board or whoever looks after your website.
-
-Check my donate page
+Download the PDF, or have it emailed to you, to share with your team, your board or whoever looks after your website.
 
 Free. No sign-up. Takes a minute or two.
 
@@ -50,6 +52,8 @@ Free. No sign-up. Takes a minute or two.
 
 Paste your website, and in a minute or two you'll know what's helping and what's getting in the way.
 
-Check my donate page
+- 8 checks
+- No sign-up
+- Free PDF report
 
-Free. No sign-up. Questions? Email [hello@helponesoftware.com](mailto:hello@helponesoftware.com).
+Questions? Email [hello@helponesoftware.com](mailto:hello@helponesoftware.com).
