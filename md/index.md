@@ -218,7 +218,7 @@ Still have a question? See the [FAQ page](https://www.helponesoftware.com/faq), 
 - **Founder:** Edward Zaremba, who has been building software since 2004.
 - **Affiliations:** NYCON Corporate Partner, Nonprofit Westchester Business Partner, Nonprofit New York Business Member, Business Council of Westchester Executive Member, Element 46 Accelerator (Fall 2026).
 
-[**Is your donate page working?** Paste your website and see what's getting in your donors' way. Free, no sign-up. Free check](https://www.helponesoftware.com/donate-page-check)
+[**Is your donate page working?** Paste your website and see what's getting in your donors' way. Free, no sign-up. Free check](https://www.helponesoftware.com/review)
 
 ## Get your evenings back.
 
