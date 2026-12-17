@@ -156,6 +156,13 @@
 .oc-hero .h2v-eyebrow{display:block;width:max-content;margin-bottom:14px}.oc-hero .oc-cards{margin:0 0 30px}.oc-hero .oc-card{background:#fff;border:1px solid rgba(10,20,40,.06)}
 .oc-stay{margin:10px 0 0;font-size:.95rem;line-height:1.55;color:rgba(10,20,40,.62);max-width:540px}
 .oc-free{margin:16px 0 0;font-size:.98rem;font-weight:600;color:rgba(10,20,40,.62)}
+.oc-preview{padding:80px 24px 88px;background:var(--mtt);scroll-margin-top:96px}
+.oc-preview-in{max-width:720px;margin:0 auto;text-align:center}
+.oc-preview .h2v-h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:0 0 14px}
+.oc-preview-sub{margin:0 auto 32px;font-size:1.12rem;line-height:1.6;color:rgba(10,20,40,.72);max-width:560px}
+.oc-preview-box{background:#fff;border:1px solid rgba(10,20,40,.08);border-radius:24px;box-shadow:0 30px 60px -40px rgba(10,20,40,.35);padding:28px 24px 16px;text-align:left}
+.oc-preview-box [data-helpone-yc-preview]{min-height:260px}
+@media (max-width:767px){.oc-preview{padding:56px 20px 64px}.oc-preview-box{padding:20px 14px 10px;border-radius:20px}}
 .oc-sec{padding:96px 24px;background:#fff}
 .oc-sec--cream{background:var(--cr)}
 .oc-sec--mint{background:var(--mtt)}
@@ -218,6 +225,15 @@ figure.h1shot.h2v-shot img{aspect-ratio:auto;object-fit:contain}
 <figure class="h1shot h2v-shot " data-full-alt="Your Community Our area map: Westchester County ZIP areas shaded by the share of people living below the poverty line"><img src="/assets/your-community/map-desktop.webp" width="1440" height="900" fetchpriority="high" decoding="async" alt="Your Community Our area map: Westchester County ZIP areas shaded by the share of people living below the poverty line"/><figcaption>Real screen, sample data</figcaption></figure>
 </div>
 </div>
+</section>
+
+<section class="oc-preview" id="preview" aria-labelledby="preview-h">
+<div class="oc-preview-in">
+<h2 class="h2v-h2" id="preview-h">See your community the way funders do.</h2>
+<p class="oc-preview-sub">Type your nonprofit's name, website, or ZIP code. Free, no card.</p>
+<div class="oc-preview-box"><div data-helpone-yc-preview><noscript><iframe src="https://app.helponesoftware.com/your-community/preview?embed=1" title="See Your Community for your nonprofit" style="width:100%;border:0;min-height:520px" loading="lazy"></iframe></noscript></div></div>
+</div>
+<script src="https://app.helponesoftware.com/your-community-preview.js" async></script>
 </section>
 
 <section class="oc-sec" id="near-you">
