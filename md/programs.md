@@ -104,6 +104,19 @@ Programs
 - Each week, staff confirm it or change a day. Time can be charged to grant money, match, or your own funds.
 - When the week is approved, the cost lands on the right program. Staff sign their timesheets, a supervisor approves, and the report is ready in Excel.
 
+Grants
+
+## The grant report is due, and the numbers are in four different places.
+
+The One-Click Grant Readiness Pack gathers them into one export. You'll find it in Grants, under Readiness Pack, and on Grants Overview.
+
+- Pick a grant, a program or your whole organization, and choose a date range.
+- Preview the numbers before you download anything.
+- Turn sections on or off, so the pack has only what this funder asked for.
+- Add staff outcomes notes if you'd like to, in your own words.
+- Download a clean PDF, or a ZIP with the PDF and the matching spreadsheets.
+- It brings together Budget vs. Actual, signed grant timesheets, approved volunteer hours and their estimated value, and people served from the Impact Ledger.
+
 Related
 
 ## Timesheets, finances and Insight

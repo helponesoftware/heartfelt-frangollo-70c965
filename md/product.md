@@ -136,6 +136,21 @@ Grants
 
 Budget by program, with group totals and variance.
 
+Grants
+
+## The grant report is due, and the numbers are in four different places.
+
+The One-Click Grant Readiness Pack gathers them into one export. You'll find it in Grants, under Readiness Pack, and on Grants Overview.
+
+- Pick a grant, a program or your whole organization, and choose a date range.
+- Preview the numbers before you download anything.
+- Turn sections on or off, so the pack has only what this funder asked for.
+- Add staff outcomes notes if you'd like to, in your own words.
+- Download a clean PDF, or a ZIP with the PDF and the matching spreadsheets.
+- It brings together Budget vs. Actual, signed grant timesheets, approved volunteer hours and their estimated value, and people served from the Impact Ledger.
+
+[Programs](https://www.helponesoftware.com/programs) [Finances](https://www.helponesoftware.com/finances)
+
 Board
 
 ## “Board packets go out by email, and nobody can find last month's vote.”
@@ -218,6 +233,18 @@ Photos
 - Photos show in lists, schedules and approvals.
 
 Your photo and sign-in in one spot.
+
+Start with One Thing
+
+## Logging in for the first time and seeing every module at once can feel like a lot.
+
+Start with One Thing lets a new organization begin with just the part it needs today.
+
+- On first login, pick one area to tackle first: Volunteers, Donors & Fundraising, Events, or Finances & Books. Or choose to show everything.
+- You get a focused starter checklist of 3 to 5 steps, and the other modules stay tucked away.
+- Turn on more tools whenever you're ready.
+
+[Getting Started](https://www.helponesoftware.com/getting-started)
 
 Help center
 
