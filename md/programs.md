@@ -117,6 +117,12 @@ The One-Click Grant Readiness Pack gathers them into one export. You'll find it 
 - Download a clean PDF, or a ZIP with the PDF and the matching spreadsheets.
 - It brings together Budget vs. Actual, signed grant timesheets, approved volunteer hours and their estimated value, and people served from the Impact Ledger.
 
+The pack can also carry the bills, receipts and state contract details a grant report asks for:
+
+- **Vendor bills and receipts.** Tag vendor bills and staff expense claims to grants, split them across grants and programs, and give each a cost category: OTPS, Personnel or Other. Attach up to 5 receipt files to each tagged bill, then export vendor-bills.csv, a list of the attachments, and an optional ZIP of the receipts.
+- **NY state contract schedules.** Keep the contract number, the agency and the agency number, and note if services started before the contract was signed. Record claims and vouchers, and mark one reimbursed with a single tap. See the required payment schedule, days overdue, and the exact unpaid balance: claimed minus reimbursed. Download a CSV or PDF draft worksheet.
+- **Saved pack history.** Save a snapshot with the scope, the date range, who saved it and when (Eastern time), and the totals. Download the PDF or ZIP again, save a new entry, or remove one.
+
 Related
 
 ## Timesheets, finances and Insight
