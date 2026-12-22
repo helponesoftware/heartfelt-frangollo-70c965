@@ -38,6 +38,16 @@ Week 2
 
 Fill shifts, approve timesheets and log gifts. When the trial ends, everything is saved and read-only until you choose a plan.
 
+Start with One Thing
+
+## Logging in for the first time and seeing every module at once can feel like a lot.
+
+Start with One Thing lets a new organization begin with just the part it needs today.
+
+- On first login, pick one area to tackle first: Volunteers, Donors & Fundraising, Events, or Finances & Books. Or choose to show everything.
+- You get a focused starter checklist of 3 to 5 steps, and the other modules stay tucked away.
+- Turn on more tools whenever you're ready.
+
 ## A Simple, Guided Path to HelpOne
 
 1

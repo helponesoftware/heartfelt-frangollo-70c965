@@ -52,6 +52,21 @@ HelpOne doesn't replace your accountant, but it can save them hours and hours of
 
 Compliance: filing dates and the reports your accountant needs. Real screen, sample data.
 
+Grants
+
+## The grant report is due, and the numbers are in four different places.
+
+The One-Click Grant Readiness Pack gathers them into one export. You'll find it in Grants, under Readiness Pack, and on Grants Overview.
+
+- Pick a grant, a program or your whole organization, and choose a date range.
+- Preview the numbers before you download anything.
+- Turn sections on or off, so the pack has only what this funder asked for.
+- Add staff outcomes notes if you'd like to, in your own words.
+- Download a clean PDF, or a ZIP with the PDF and the matching spreadsheets.
+- It brings together Budget vs. Actual, signed grant timesheets, approved volunteer hours and their estimated value, and people served from the Impact Ledger.
+
+[Programs and grants](https://www.helponesoftware.com/programs)
+
 ## Core Features. Pure Clarity.
 
 From chart of accounts to one-click compliance – everything flows together.

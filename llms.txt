@@ -2,7 +2,7 @@
 
 > HelpOne is all-in-one nonprofit software. Volunteers, members, fundraising and events, donors, finances, HR and board reports live in one login. There is one plan with every module: $299 a month or $2,990 a year, with unlimited users and a 60-day free trial, no card needed. Founder Edward Zaremba has been building software since 2004 and moves new customers' data in personally.
 
-Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a price or feature here ever differs from the site, the site wins.
+Last updated: 2026-12-21. Everything below comes from helponesoftware.com. If a price or feature here ever differs from the site, the site wins.
 
 ## Quick answers
 
@@ -45,12 +45,14 @@ Last updated: 2026-12-13. Everything below comes from helponesoftware.com. If a 
 - [Finances](https://www.helponesoftware.com/finances): nonprofit financial statements, fund accounting, giving statements, a draft Form 990 worksheet and a CHAR500 worksheet, built automatically from your books for accountant review. HelpOne does not prepare or file the 990 or the CHAR500.
 - [Board Management](https://www.helponesoftware.com/board-management): members, committees, meetings, minutes, votes, e-signatures, conflict-of-interest tracking, board portal.
 - [HR Solutions](https://www.helponesoftware.com/hr-solutions), [Policies & Procedures](https://www.helponesoftware.com/policies-and-procedures), [Training Tracking](https://www.helponesoftware.com/training-tracking), [Participants](https://www.helponesoftware.com/participants), [Programs and grant timesheets](https://www.helponesoftware.com/programs), [IT & Operations](https://www.helponesoftware.com/it-asset-tracking-management), [My HelpOne](https://www.helponesoftware.com/my-helpone), [Admin](https://www.helponesoftware.com/admin), [Payments](https://www.helponesoftware.com/payments).
+- [One-Click Grant Readiness Pack](https://www.helponesoftware.com/programs#grant-readiness-pack): live in Grants, under Readiness Pack, and on Grants Overview. Pick a grant, a program or the whole organization and a date range, preview the numbers, turn sections on or off, add optional staff outcomes notes, and download a clean PDF or a ZIP (PDF plus companion CSVs). It brings together Budget vs. Actual, signed grant timesheets, approved volunteer hours and their estimated value, and people served from the Impact Ledger, in one export. Also described on [Product](https://www.helponesoftware.com/product#grant-readiness-pack) and [Finances](https://www.helponesoftware.com/finances#grant-readiness).
 
 ## Pricing and getting started
 
 - [Pricing](https://www.helponesoftware.com/pricing): one plan, $299/month or $2,990/year.
 - NYCON members: $249/month or $2,490/year
 - [Getting Started](https://www.helponesoftware.com/getting-started): your first 60 days, from setup to a real week of work.
+- [Start with One Thing onboarding](https://www.helponesoftware.com/getting-started#start-with-one-thing): live on first login. A new organization picks one area to tackle first (Volunteers, Donors & Fundraising, Events, or Finances & Books, or show everything) and gets a focused 3 to 5 step starter checklist, with the other modules tucked away. More tools can be turned on whenever the organization is ready. Also described on [Product](https://www.helponesoftware.com/product#start-with-one-thing).
 - [Switch to HelpOne](https://www.helponesoftware.com/switch-to-helpone): bring donors, gifts, volunteers and members over, with a preview before anything is saved.
 - [FAQ](https://www.helponesoftware.com/faq)
 - [Savings calculator](https://www.helponesoftware.com/calculator)
