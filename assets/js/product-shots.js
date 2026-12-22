@@ -63,7 +63,7 @@
   "p": "volunteer-management",
   "old": "/assets/volunteer-management/Admin Master Dashboard.png",
   "mode": "img",
-  "html": "<figure class=\"h1shot h1shot--side\" data-h1shot=\"volunteer-dashboard\" data-full-alt=\"Volunteer dashboard with active volunteers, sign-ups, hours, value and shifts that need people this week\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/volunteer-dashboard-1440.webp\" srcset=\"/assets/product-shots/volunteer-dashboard-960.webp 960w, /assets/product-shots/volunteer-dashboard-1440.webp 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\" alt=\"Volunteer dashboard with active volunteers, sign-ups, hours, value and shifts that need people this week\"/><figcaption>Volunteer numbers at a glance, with open shifts flagged before they're missed.</figcaption></figure>"
+  "html": "<figure class=\"h1shot h1shot--side\" data-h1shot=\"volunteer-dashboard\" data-full-alt=\"Volunteer dashboard with active volunteers, sign-ups, hours, value and shifts that need people this week\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/volunteer-dashboard-1440.webp?v=2\" srcset=\"/assets/product-shots/volunteer-dashboard-960.webp?v=2 960w, /assets/product-shots/volunteer-dashboard-1440.webp?v=2 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"810\" loading=\"lazy\" decoding=\"async\" alt=\"Volunteer dashboard with active volunteers, sign-ups, hours, value and shifts that need people this week\"/><figcaption>Volunteer numbers at a glance, with open shifts flagged before they're missed.</figcaption></figure>"
  },
  {
   "p": "volunteer-management",
@@ -87,7 +87,7 @@
   "p": "event-management",
   "old": "/_next/static/media/03.a01384eb.png",
   "mode": "img",
-  "html": "<figure class=\"h1shot h1shot--wide\" data-h1shot=\"events\" data-full-alt=\"Events dashboard with raised, expenses and net totals\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/events-1440.webp\" srcset=\"/assets/product-shots/events-960.webp 960w, /assets/product-shots/events-1440.webp 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\" alt=\"Events dashboard with raised, expenses and net totals\"/><figcaption>What each event raised, spent and netted.</figcaption></figure>"
+  "html": "<figure class=\"h1shot h1shot--wide\" data-h1shot=\"events\" data-full-alt=\"Events dashboard with raised, expenses and net totals\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/events-1440.webp?v=2\" srcset=\"/assets/product-shots/events-960.webp?v=2 960w, /assets/product-shots/events-1440.webp?v=2 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"810\" loading=\"lazy\" decoding=\"async\" alt=\"Events dashboard with raised, expenses and net totals\"/><figcaption>What each event raised, spent and netted.</figcaption></figure>"
  },
  {
   "p": "fundraising",
@@ -99,7 +99,7 @@
   "p": "board-management",
   "old": "/assets/board-management/committees.png",
   "mode": "figure",
-  "html": "<figure class=\"h1shot h1shot--wide\" data-h1shot=\"board\" data-full-alt=\"Board member list with term tags beside a member record\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/board-1440.webp\" srcset=\"/assets/product-shots/board-960.webp 960w, /assets/product-shots/board-1440.webp 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\" alt=\"Board member list with term tags beside a member record\"/><figcaption>Terms, roles and committees for every director.</figcaption></figure>"
+  "html": "<figure class=\"h1shot h1shot--wide\" data-h1shot=\"board\" data-full-alt=\"Board member list with term tags beside a member record\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/board-1440.webp?v=2\" srcset=\"/assets/product-shots/board-960.webp?v=2 960w, /assets/product-shots/board-1440.webp?v=2 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"804\" loading=\"lazy\" decoding=\"async\" alt=\"Board member list with term tags beside a member record\"/><figcaption>Terms, roles and committees for every director.</figcaption></figure>"
  },
  {
   "p": "board-management",
@@ -111,7 +111,7 @@
   "p": "donors-and-contacts",
   "old": "/_next/static/media/Centralized Contact & Company Management.da8b70e4.png",
   "mode": "img",
-  "html": "<figure class=\"h1shot h1shot--card\" data-h1shot=\"contacts\" data-full-alt=\"Contact list with avatars beside a contact record and follow-up panel\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/contacts-1440.webp\" srcset=\"/assets/product-shots/contacts-960.webp 960w, /assets/product-shots/contacts-1440.webp 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\" alt=\"Contact list with avatars beside a contact record and follow-up panel\"/><figcaption>Every donor and partner on one page, with calls, texts and follow-ups.</figcaption></figure>"
+  "html": "<figure class=\"h1shot h1shot--card\" data-h1shot=\"contacts\" data-full-alt=\"Contact list with avatars beside a contact record and follow-up panel\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/contacts-1440.webp?v=2\" srcset=\"/assets/product-shots/contacts-960.webp?v=2 960w, /assets/product-shots/contacts-1440.webp?v=2 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"804\" loading=\"lazy\" decoding=\"async\" alt=\"Contact list with avatars beside a contact record and follow-up panel\"/><figcaption>Every donor and partner on one page, with calls, texts and follow-ups.</figcaption></figure>"
  },
  {
   "p": "donors-and-contacts",
@@ -123,7 +123,7 @@
   "p": "finances",
   "old": "/_next/static/media/01.6ca4c05c.png",
   "mode": "img",
-  "html": "<figure class=\"h1shot h1shot--wide\" data-h1shot=\"finance\" data-full-alt=\"Finance books page with three net asset totals, a donut chart and monthly gift bars\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/finance-1440.webp\" srcset=\"/assets/product-shots/finance-960.webp 960w, /assets/product-shots/finance-1440.webp 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\" alt=\"Finance books page with three net asset totals, a donut chart and monthly gift bars\"/><figcaption>Net assets and giving by month, straight from the books.</figcaption></figure>"
+  "html": "<figure class=\"h1shot h1shot--wide\" data-h1shot=\"finance\" data-full-alt=\"Finance books page with three net asset totals, a donut chart and monthly gift bars\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/finance-1440.webp?v=2\" srcset=\"/assets/product-shots/finance-960.webp?v=2 960w, /assets/product-shots/finance-1440.webp?v=2 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"810\" loading=\"lazy\" decoding=\"async\" alt=\"Finance books page with three net asset totals, a donut chart and monthly gift bars\"/><figcaption>Net assets and giving by month, straight from the books.</figcaption></figure>"
  },
  {
   "p": "finances",
@@ -207,7 +207,7 @@
   "p": "my-helpone",
   "old": "/assets/otherfiles/myHelpOne.png",
   "mode": "fill",
-  "html": "<figure class=\"h1shot h1shot--wide\" data-h1shot=\"dashboard\" data-full-alt=\"HelpOne dashboard with a greeting, task and approval tabs, upcoming events and days off\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/dashboard-1440.webp\" srcset=\"/assets/product-shots/dashboard-960.webp 960w, /assets/product-shots/dashboard-1440.webp 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"900\" loading=\"lazy\" decoding=\"async\" alt=\"HelpOne dashboard with a greeting, task and approval tabs, upcoming events and days off\"/><figcaption>Your day at a glance: tasks, approvals, time off and what's coming up.</figcaption></figure>"
+  "html": "<figure class=\"h1shot h1shot--wide\" data-h1shot=\"dashboard-my-helpone\" data-full-alt=\"HelpOne dashboard with a greeting, task and approval tabs, upcoming events and days off\"><div class=\"h1shot-bar\" aria-hidden=\"true\"><span></span><span></span><span></span></div><img src=\"/assets/product-shots/dashboard-my-helpone-1440.webp?v=2\" srcset=\"/assets/product-shots/dashboard-my-helpone-960.webp?v=2 960w, /assets/product-shots/dashboard-my-helpone-1440.webp?v=2 1440w\" sizes=\"(min-width:1024px) 680px, 100vw\" width=\"1440\" height=\"810\" loading=\"lazy\" decoding=\"async\" alt=\"HelpOne dashboard with a greeting, task and approval tabs, upcoming events and days off\"/><figcaption>Your day at a glance: tasks, approvals, time off and what's coming up.</figcaption></figure>"
  },
  {
   "p": "volunteer-management",

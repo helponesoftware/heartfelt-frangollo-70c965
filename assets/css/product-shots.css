@@ -3,6 +3,8 @@
 .h1shot-bar{display:flex;gap:6px;align-items:center;height:28px;padding:0 12px;background:#14213d;border-bottom:1px solid rgba(255,255,255,.08)}
 .h1shot-bar span{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.22)}
 .h1shot img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+/* Screenshots from the Dec 2026 app redesign are wider than 16:10: show them whole instead of cropping the right edge */
+.h1shot img[src*="product-shots/dashboard-"],.h1shot img[src*="product-shots/dashboard-my-helpone-"],.h1shot img[src*="product-shots/contacts-"],.h1shot img[src*="product-shots/events-"],.h1shot img[src*="product-shots/volunteer-dashboard-"],.h1shot img[src*="product-shots/grants-1"],.h1shot img[src*="product-shots/grants-9"],.h1shot img[src*="product-shots/finance-"],.h1shot img[src*="product-shots/board-1"],.h1shot img[src*="product-shots/board-9"],.h1shot img[src*="product-shots/calendar-"],.h1shot img[src*="product-shots/membership-dashboard-"]{aspect-ratio:auto;object-fit:contain}
 .h1shot figcaption{padding:10px 14px;font-size:.85rem;line-height:1.4;color:rgba(255,255,255,.65);border-top:1px solid rgba(255,255,255,.08);text-align:left}
 /* Lightbox */
 .h1shot{cursor:zoom-in}
