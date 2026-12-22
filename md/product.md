@@ -123,6 +123,20 @@ Fundraising & finances
 
 Net assets and giving by month, straight from the books.
 
+Filing readiness
+
+## Before the 990, it helps to see what still needs a look.
+
+The 990 & CHAR500 Filing Readiness Score shows what's ready and what still needs a look. You'll find it in Finances, under Reports, on the Filing readiness tab, right beside Form 990 (draft) and CHAR500 (draft).
+
+- See an "X of 6 ready" ring and six quick checks, each with a count and a one-tap Fix link.
+- The checks cover unapproved volunteer hours, missing or expired board conflict-of-interest disclosures, board terms that have expired or are ending, catch-all Form 990 lines, expenses missing a functional class, and fiscal-year months not yet closed.
+- Share with Accountant downloads a one-page PDF summary that names both draft worksheets, and Copy summary copies it for an email.
+
+The CHAR500 draft also stays in Board, under Board package. A view-only accountant login can switch between all three tabs. Draft worksheets for your accountant to review, saving them billable hours.
+
+[Finances](https://www.helponesoftware.com/finances)
+
 Grants
 
 ## “The grant report is due and the timesheets aren't signed.”
@@ -148,6 +162,12 @@ The One-Click Grant Readiness Pack gathers them into one export. You'll find it 
 - Add staff outcomes notes if you'd like to, in your own words.
 - Download a clean PDF, or a ZIP with the PDF and the matching spreadsheets.
 - It brings together Budget vs. Actual, signed grant timesheets, approved volunteer hours and their estimated value, and people served from the Impact Ledger.
+
+The pack can also carry the bills, receipts and state contract details a grant report asks for:
+
+- **Vendor bills and receipts.** Tag vendor bills and staff expense claims to grants, split them across grants and programs, and give each a cost category: OTPS, Personnel or Other. Attach up to 5 receipt files to each tagged bill, then export vendor-bills.csv, a list of the attachments, and an optional ZIP of the receipts.
+- **NY state contract schedules.** Keep the contract number, the agency and the agency number, and note if services started before the contract was signed. Record claims and vouchers, and mark one reimbursed with a single tap. See the required payment schedule, days overdue, and the exact unpaid balance: claimed minus reimbursed. Download a CSV or PDF draft worksheet.
+- **Saved pack history.** Save a snapshot with the scope, the date range, who saved it and when (Eastern time), and the totals. Download the PDF or ZIP again, save a new entry, or remove one.
 
 [Programs](https://www.helponesoftware.com/programs) [Finances](https://www.helponesoftware.com/finances)
 
