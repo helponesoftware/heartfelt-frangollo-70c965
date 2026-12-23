@@ -18,7 +18,8 @@
  *          and less than 30 minutes old. The flag is removed right away, so a
  *          reload, a direct visit or a crawler does not count as a lead.
  *   /contact-us
- *        → generate_lead + form_submit when FormSubmit AJAX returns HTTP ok
+ *        → generate_lead + form_submit when the form reports "helpone:form_confirmed"
+ *          (Netlify Forms accepted the submission), or when a FormSubmit AJAX call returns HTTP ok
  *   "Book a free demo" CTAs link to /contact-us — counted when that form succeeds.
  *   No Calendly embeds exist on the site (none invented).
  *
@@ -151,6 +152,16 @@
 
   function isContactPath(p) {
     return p === "/contact-us";
+  }
+
+  /* Netlify Forms AJAX: the contact form fires "helpone:form_confirmed" only after Netlify accepted it. */
+  if (isContactPath(path)) {
+    document.addEventListener("helpone:form_confirmed", function (e) {
+      try {
+        var f = e.target;
+        if (f && f.tagName === "FORM" && f.id === "h1-contact-form") fireLeadAndSubmit("contact-us", "Contact Us");
+      } catch (err) {}
+    }, true);
   }
 
   if (isContactPath(path) && typeof window.fetch === "function") {
