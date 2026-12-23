@@ -114,8 +114,8 @@
 <section class="g-sec g-sec--alt h2v-evsec h2v-evsec--white" id="apply"><div class="g-wrap g-two">
 <div><div class="g-kick">Apply</div><h2 class="g-h2">Apply for HelpOne Gives</h2><p class="g-p">It takes a few minutes. We review applications on a rolling basis and reply within 5 business days.</p><p class="g-p">Questions? <a href="mailto:hello@helponesoftware.com" style="color:#00E6C3">hello@helponesoftware.com</a></p></div>
 <div class="g-form">
-<form id="gives-form" action="https://formsubmit.co/ajax/hello@helponesoftware.com" method="POST" novalidate>
-<div class="g-hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"/></label></div>
+<form id="gives-form" name="gives" method="POST" action="/gives" data-netlify="true" data-netlify-honeypot="bot-field" data-posthog-confirmed="true" novalidate><input type="hidden" name="form-name" value="gives"/><input type="hidden" name="subject" value="New HelpOne Gives application"/>
+<div class="g-hp" aria-hidden="true"><label>Don&#x27;t fill this out if you&#x27;re human: <input type="text" name="bot-field" tabindex="-1" autocomplete="off"/></label></div>
 <div class="g-f"><label for="g-org">Organization name <span class="g-req">*</span></label><input id="g-org" name="Organization" type="text" required autocomplete="organization"/></div>
 <div class="g-row"><div class="g-f"><label for="g-city">City and state <span class="g-req">*</span></label><input id="g-city" name="City and state" type="text" required/></div>
 <div class="g-f"><label for="g-tax">Tax status <span class="g-req">*</span></label><select id="g-tax" name="Tax status" required><option value="" disabled selected>Select one</option><option>501(c)(3)</option><option>Other nonprofit</option><option>Fiscally sponsored</option><option>Other</option></select></div></div>
@@ -129,7 +129,7 @@
 <div class="g-f"><span class="g-legend" id="g-help-l">What should we help with first? <span class="g-req">*</span></span><div class="g-checks" role="group" aria-labelledby="g-help-l"><label class="g-check"><input type="checkbox" name="help_first" value="Volunteers"/><span>Volunteers</span></label><label class="g-check"><input type="checkbox" name="help_first" value="Staff/HR"/><span>Staff/HR</span></label><label class="g-check"><input type="checkbox" name="help_first" value="Events"/><span>Events</span></label><label class="g-check"><input type="checkbox" name="help_first" value="Fundraising/donors"/><span>Fundraising/donors</span></label><label class="g-check"><input type="checkbox" name="help_first" value="Grants"/><span>Grants</span></label><label class="g-check"><input type="checkbox" name="help_first" value="Background checks"/><span>Background checks</span></label><label class="g-check"><input type="checkbox" name="help_first" value="Other"/><span>Other</span></label></div><div class="g-err" id="g-help-err">Please pick at least one.</div></div>
 <div class="g-f"><label for="g-heard">How did you hear about us? <span class="g-req">*</span></label><select id="g-heard" name="How they heard" required><option value="" disabled selected>Select one</option><option>Search engine</option><option>Social media</option><option>A friend or colleague</option><option>A funder or foundation</option><option>An event</option><option>Email or newsletter</option><option>Other</option></select></div>
 <div class="g-f"><label class="g-check"><input type="checkbox" name="Consent" value="yes" required/><span>I understand free access is for six months, and we'll talk about next steps before it ends. It's okay to contact me about HelpOne. <span class="g-req">*</span></span></label></div>
-<div class="g-err" id="g-form-err"></div>
+<div class="g-err" id="g-form-err" role="alert" aria-live="assertive"></div>
 <button type="submit" class="g-btn" style="width:100%;border:0;cursor:pointer;font-size:1rem">Send my application</button>
 </form>
 <div class="g-thanks" id="gives-thanks" role="status" aria-live="polite"><div class="g-ico" style="margin:0 auto 16px"><i class="fas fa-check"></i></div><h3>Thank you. We got your application.</h3><p class="g-p" style="margin:0 auto">We review applications on a rolling basis and reply within 5 business days.</p></div>
@@ -144,19 +144,41 @@
 (function(){
 var f=document.getElementById('gives-form');if(!f)return;
 var he=document.getElementById('g-help-err'),fe=document.getElementById('g-form-err');
-f.addEventListener('submit',function(e){
-e.preventDefault();fe.style.display='none';
+var btn=f.querySelector('button[type=submit]'),label=btn.textContent,sending=false,done=false;
+/* Tell analytics (PostHog + GA4) about the real outcome. Never includes field values. */
+function notify(name,reason){try{f.dispatchEvent(new CustomEvent(name,{bubbles:true,detail:{reason:reason||''}}));}catch(_e){}}
+function showError(msg){
+fe.textContent=msg+' ';
+var a=document.createElement('a');a.href='mailto:hello@helponesoftware.com';a.textContent='Email hello@helponesoftware.com';a.style.color='inherit';a.style.textDecoration='underline';
+fe.appendChild(a);
+fe.appendChild(document.createTextNode(' and we\u2019ll help you from there. Your answers are still in the form above.'));
+fe.style.display='block';
+}
+/* Whitespace-only answers don't count as filled in. */
+function trimCheck(){var ok=true;['g-org','g-city','g-mission','g-name','g-role','g-email','g-slow'].forEach(function(id){var el=document.getElementById(id);if(!el)return;el.setCustomValidity(el.value.trim()?'':'Please fill out this field.');if(!el.value.trim())ok=false;});return ok;}
+f.addEventListener('input',function(e){if(e.target&&e.target.setCustomValidity)e.target.setCustomValidity('');});
+f.addEventListener('submit',async function(e){
+e.preventDefault();if(sending||done)return;fe.style.display='none';
 var boxes=f.querySelectorAll('input[name="help_first"]:checked');
 he.style.display=boxes.length?'none':'block';
-if(!f.checkValidity()||!boxes.length){f.reportValidity();return;}
-if(f._honey.value){return;}
-var d={_subject:'HelpOne Gives application: '+f.Organization.value,_captcha:'false',_template:'table'};
-Array.prototype.forEach.call(f.elements,function(el){if(!el.name||el.name==='_honey'||el.name==='help_first'||el.type==='submit')return;if(el.type==='checkbox'){d[el.name]=el.checked?'yes':'no';}else d[el.name]=el.value;});
-d['Help with first']=Array.prototype.map.call(boxes,function(b){return b.value}).join(', ');
-var btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending...';
-fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;f.style.display='none';document.getElementById('gives-thanks').style.display='block';try{if(window.gtag)gtag('event','gives_application_submit',{form:'gives'});}catch(_e){}}).catch(function(){btn.disabled=false;btn.textContent='Send my application';fe.textContent='Something went wrong. Please try again, or email hello@helponesoftware.com.';fe.style.display='block';});
+if(!trimCheck()||!f.checkValidity()||!boxes.length){f.reportValidity();return;}
+/* Honeypot filled = bot. Drop quietly without sending. */
+var hp=f.querySelector('[name="bot-field"]');if(hp&&hp.value){return;}
+sending=true;btn.disabled=true;btn.textContent='Sending\u2026';
+var reason='';
+try{
+var body=new URLSearchParams(new FormData(f)).toString();
+var ctl=typeof AbortController==='function'?new AbortController():null;var timer=ctl?setTimeout(function(){ctl.abort();},20000):null;
+var r;
+try{r=await window.fetch('/gives',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body,signal:ctl?ctl.signal:undefined});}finally{if(timer)clearTimeout(timer);}
+if(r.ok){done=true;f.style.display='none';document.getElementById('gives-thanks').style.display='block';notify('helpone:form_confirmed');try{if(window.gtag)gtag('event','gives_application_submit',{form:'gives'});}catch(_e){}return;}
+reason='http_'+r.status;
+}catch(err){reason=(err&&err.name==='AbortError')?'timeout':'network';}
+sending=false;btn.disabled=false;btn.textContent=label;
+showError(reason==='network'||reason==='timeout'?'We couldn\u2019t send your application. Please check your connection and try again, or':'That didn\u2019t go through. Please try again, or');
+notify('helpone:form_submit_error',reason);
 });
-f.addEventListener('change',function(e){if(e.target.name==='help_first'&&f.querySelectorAll('input[name="help_first"]:checked').length)he.style.display='none';});
+f.addEventListener('change',function(e){if(e.target&&e.target.setCustomValidity)e.target.setCustomValidity('');if(e.target.name==='help_first'&&f.querySelectorAll('input[name="help_first"]:checked').length)he.style.display='none';});
 })();
 </script>
 </main>

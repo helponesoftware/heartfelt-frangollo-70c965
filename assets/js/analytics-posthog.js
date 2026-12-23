@@ -6,7 +6,7 @@
  *     book_demo_click   book-a-demo / working-session / schedule links (mostly /contact-us)
  *     pricing_toggle    monthly / yearly toggle on pricing cards {period}
  *     video_play        "Watch ... video" buttons and #video links
- *     form_submit       partner + contact forms {form_name, form_id, page}; NEVER field values.
+ *     form_submit       partner + contact + Gives forms {form_name, form_id, page}; NEVER field values.
  *                       AJAX forms with data-posthog-confirmed="true" count only confirmed sends.
  *     form_submit_error an AJAX form send that failed (HTTP error, network, timeout); NEVER field values
  * - Runs only on www.helponesoftware.com, helponesoftware.com and
