@@ -6,7 +6,9 @@
  *     book_demo_click   book-a-demo / working-session / schedule links (mostly /contact-us)
  *     pricing_toggle    monthly / yearly toggle on pricing cards {period}
  *     video_play        "Watch ... video" buttons and #video links
- *     form_submit       partner + contact forms {form_name, form_id, page}; NEVER field values
+ *     form_submit       partner + contact forms {form_name, form_id, page}; NEVER field values.
+ *                       AJAX forms with data-posthog-confirmed="true" count only confirmed sends.
+ *     form_submit_error an AJAX form send that failed (HTTP error, network, timeout); NEVER field values
  * - Runs only on www.helponesoftware.com, helponesoftware.com and
  *   deploy-preview-*--heartfelt-frangollo-70c965.netlify.app (super property env = production|preview).
  * GA4 (G-JGSKFEED8X) is untouched and independent of this file.
@@ -142,21 +144,50 @@
   }, true);
 
   /* ---------- form submits (no field contents, ever) ---------- */
-  document.addEventListener("submit", function (e) {
-    try {
-      var f = e.target;
-      if (!f || f.tagName !== "FORM") return;
+  function formProps(f) {
       var path = pagePath();
       var name = f.getAttribute("name") || f.id || "";
       if (!name) name = /contact/.test(path) ? "contact" : (/partner/.test(path) ? "partner-application" : "form");
-      send("form_submit", {
+      return {
         form_name: name,
         form_id: f.id || "",
         form_action: f.getAttribute("action") || "",
         page: window.location.pathname,
         page_clean: path,
         section: sectionOf(f)
-      }, true);
+      };
+  }
+
+  /* Forms marked data-posthog-confirmed="true" send over AJAX: their script fires
+   * "helpone:form_confirmed" only after the server accepted the submission, and
+   * "helpone:form_submit_error" if a real send failed. Attempts and invalid submits are not counted. */
+  function isConfirmedForm(f) {
+    return !!(f && f.getAttribute && f.getAttribute("data-posthog-confirmed") === "true");
+  }
+
+  document.addEventListener("submit", function (e) {
+    try {
+      var f = e.target;
+      if (!f || f.tagName !== "FORM" || isConfirmedForm(f)) return;
+      send("form_submit", formProps(f), true);
     } catch (err) {}
   }, true);
+
+  function onOutcome(eventName) {
+    return function (e) {
+      try {
+        var f = e.target;
+        if (!f || f.tagName !== "FORM") return;
+        var props = formProps(f);
+        props.confirmed = eventName === "form_submit";
+        if (eventName !== "form_submit") {
+          var reason = e.detail && e.detail.reason;
+          props.error_reason = typeof reason === "string" ? clean(reason, 40) : "";
+        }
+        send(eventName, props, true);
+      } catch (err) {}
+    };
+  }
+  document.addEventListener("helpone:form_confirmed", onOutcome("form_submit"), true);
+  document.addEventListener("helpone:form_submit_error", onOutcome("form_submit_error"), true);
 })();
