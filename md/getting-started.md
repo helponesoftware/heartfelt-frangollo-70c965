@@ -72,7 +72,7 @@ Choose monthly or yearly when your trial ends. The help center and email support
 
 ### Does HelpOne replace my accounting software?
 
-No. HelpOne Finances covers the nonprofit side: fund balances, Schedule B, giving statements and budget vs actual. Every area exports to Excel for your accountant.
+HelpOne can run your books, with fund accounting, financial statements and period close, or sit alongside your accountant's tools.
 
 ### Does HelpOne include payroll?
 
