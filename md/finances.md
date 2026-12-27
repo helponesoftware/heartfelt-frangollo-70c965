@@ -189,6 +189,36 @@ Start with only what you need. Simply hide the rest – they disappear from your
 
 One plan. Every module.
 
+## Moving your books shouldn't be your job.
+
+We move your books into HelpOne for you, for free. Here is the usual order, and what you check along the way.
+
+### Week 1: Chart of accounts and funds
+
+**What we move in:** We set up your chart of accounts and your funds in HelpOne.
+
+**What you check:** Check that the account names look right, and that each fund is listed, including the ones with donor restrictions.
+
+### Week 2: Starting balances
+
+**What we move in:** We enter your starting balances, fund by fund.
+
+**What you check:** Compare the starting balances with your last closed statements, and tell us about anything that doesn't match.
+
+### Week 3: Open bills and donors
+
+**What we move in:** We bring in your open bills and your donor records.
+
+**What you check:** Check that every bill still owed is there, and that donor names and giving history look right.
+
+### Week 4: Your first look at the books
+
+**What we move in:** We go over the books with you and fix anything you find.
+
+**What you check:** Look at your fund balances and a statement, and send us any questions before you start your first month.
+
+Questions along the way? Email hello@helponesoftware.com.
+
 ## Try every module free for 60 days
 
 MonthlyYearly two months free
