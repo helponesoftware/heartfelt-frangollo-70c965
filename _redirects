@@ -117,3 +117,6 @@
 /our-community          /your-community    301!
 /our-community/         /your-community    301!
 /our-community.html     /your-community    301!
+
+# Free finance templates
+/templates.html    /templates    301!
