@@ -58,8 +58,8 @@ Filing readiness
 
 The 990 & CHAR500 Filing Readiness Score shows what's ready and what still needs a look. You'll find it in Finances, under Reports, on the Filing readiness tab, right beside Form 990 (draft) and CHAR500 (draft).
 
-- See an "X of 6 ready" ring and six quick checks, each with a count and a one-tap Fix link.
-- The checks cover unapproved volunteer hours, missing or expired board conflict-of-interest disclosures, board terms that have expired or are ending, catch-all Form 990 lines, expenses missing a functional class, and fiscal-year months not yet closed.
+- See an "X of 7 ready" ring and seven quick checks, each with a count and a one-tap Fix link.
+- The checks cover unapproved volunteer hours, missing or expired board conflict-of-interest disclosures, board terms that have expired or are ending, catch-all Form 990 lines, expenses missing a functional class, fiscal-year months not yet closed, and bank accounts not yet reconciled through the end of the year.
 - Share with Accountant downloads a one-page PDF summary that names both draft worksheets, and Copy summary copies it for an email.
 
 The CHAR500 draft also stays in Board, under Board package. A view-only accountant login can switch between all three tabs. Draft worksheets for your accountant to review, saving them billable hours.
@@ -84,6 +84,38 @@ The pack can also carry the bills, receipts and state contract details a grant r
 - **Saved pack history.** Save a snapshot with the scope, the date range, who saved it and when (Eastern time), and the totals. Download the PDF or ZIP again, save a new entry, or remove one.
 
 [Programs and grants](https://www.helponesoftware.com/programs)
+
+## Month-end shouldn't take over your month.
+
+Bank statements, bill approvals, checks, payroll and depreciation often live in separate places. HelpOne now handles them in Finances, next to your books.
+
+### Does the bank statement match your books?
+
+Reconcile each bank account in HelpOne, and bring payroll in from a spreadsheet.
+
+- **Bank reconciliation.** Upload a bank statement as a CSV or OFX file, match each line to the books, and finish with a reconciliation report that locks. Bank reconciliation also counts toward the 990 & CHAR500 Filing Readiness Score.
+- **Payroll journal import.** Upload a payroll register CSV from any payroll provider, check the preview, and post one balanced journal entry.
+
+### Who approved that bill, and has the check gone out?
+
+Approve bills in HelpOne, then print the checks for the bills that were approved.
+
+- **Bill approvals.** Set one or more approval steps. The person who entered a bill can't approve it, and every decision is logged.
+- **Check printing.** Print checks for approved bills on standard check stock, with check numbering for each bank account, a log of every void and reprint, and an alignment test page.
+
+### The same rent entry, and the same depreciation, every month.
+
+Set up recurring entries once, and let HelpOne post monthly depreciation from your fixed-asset register.
+
+- **Recurring journal entries and bills.** Set up rent, subscriptions or monthly accruals once. Each one is created on schedule as a draft for you to post, or posted straight to the books, and nothing posts into a closed period.
+- **Fixed-asset register.** Track each asset, its fund, cost and useful life. Straight-line depreciation is worked out by month and posted to the books.
+
+### How is each fund doing against its budget, and who needs a 1099?
+
+See budget vs actual by fund, and keep a draft 1099 worksheet ready for your accountant.
+
+- **Budget vs actual by fund.** Revenue and expenses posted to each fund this fiscal year, against the budget you set for it, alongside the existing program, grant and event budget views.
+- **1099 tracking.** Flag 1099 vendors and note whether a TIN is on file. Only the last 4 digits are kept. At year-end, a draft 1099 worksheet is ready for your accountant to review.
 
 ## Core Features. Pure Clarity.
 
