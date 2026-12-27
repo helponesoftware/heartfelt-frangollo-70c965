@@ -162,6 +162,22 @@ Done, with Undo this import.
 
 Our promise
 
+## What does your month actually look like?
+
+The same finance jobs come back every month. Here is how each one goes in HelpOne, next to generic accounting software.
+
+| What you do each month | How HelpOne handles it | Generic accounting software |
+|---|---|---|
+| Record gifts and what each donor restricted | Gifts are recorded with the amount, date, method and restriction, in one list. | Gifts and their restrictions are often tracked with classes, tags or a separate spreadsheet. |
+| See where each fund stands | Fund balances are kept as you go, and every fund balances on its own. | Fund balances are often rebuilt by hand in a spreadsheet. |
+| Close the month | Fiscal-year months are closed. Posted entries can't be edited: corrections are reversing entries, and only the owner can reopen a closed period, with a log. | Whether a closed month stays locked depends on the plan and how it was set up. |
+| Get statements ready for the board | Statement of financial position, activities, functional expenses and cash flows, as typeset PDFs or Excel. | Nonprofit statements often need reformatting before the board sees them. |
+| Answer a funder's grant report | The One-Click Grant Readiness Pack brings together Budget vs. Actual, grant timesheets, volunteer hours and people served for one grant. | The numbers are often gathered from several exports and files. |
+| Get ready for the accountant at year-end | A draft Form 990 worksheet and a CHAR500 worksheet, built automatically from your books for your accountant to review. | The accountant often starts by sorting through exports and spreadsheets. |
+| Give your accountant access | A free, view-only accountant login that sees Finances and nothing else. | Access often means sharing a login or sending files back and forth. |
+
+Generic accounting software varies by product and plan. This describes what small nonprofits often run into, not any one product.
+
 ## You won't do this alone
 
 We'll move your data into HelpOne for you ourselves.
