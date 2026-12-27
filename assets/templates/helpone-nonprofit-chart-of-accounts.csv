@@ -1,0 +1,36 @@
+Nonprofit chart of accounts (HelpOne free template)
+Organization:,
+
+Account number,Account name,Type,What it is for
+Assets,,,
+1000,Operating checking,Asset,Day-to-day cash.
+1010,Savings,Asset,"Cash set aside, such as a reserve."
+1200,Grants and pledges receivable,Asset,Grants and pledges promised but not yet received.
+1500,Equipment,Asset,Equipment your organization owns.
+Liabilities,,,
+2000,Accounts payable,Liability,Bills received but not yet paid.
+2100,Payroll liabilities,Liability,Payroll amounts owed but not yet paid.
+2500,Loans payable,Liability,Loans your organization owes.
+Net assets,,,
+3000,Net assets without donor restrictions,Net assets,Money your organization can use for any purpose.
+3100,Net assets with donor restrictions,Net assets,Money a donor or funder set aside for a purpose or a time.
+Revenue and support,,,
+4000,Contributions and gifts,Revenue,Gifts from individuals.
+4100,Grants,Revenue,Grants from foundations and government.
+4200,Membership dues,Revenue,Dues from members.
+4300,Program service fees,Revenue,Fees for programs and services.
+4400,Event income,Revenue,"Ticket sales, sponsorships and event gifts."
+4900,Other income,Revenue,Income that does not fit another line.
+Expenses,,,
+5000,Salaries and benefits,Expense,Staff pay and benefits.
+5100,Contracted services and professional fees,Expense,"Outside help, such as your accountant."
+5200,Program supplies,Expense,Supplies used to run programs.
+5300,Occupancy and utilities,Expense,"Rent, utilities and upkeep."
+5400,Insurance,Expense,Insurance premiums.
+5500,"Printing, postage and communications",Expense,"Printing, mail, phone and internet."
+5600,Travel and meetings,Expense,"Travel, mileage and meetings."
+5700,Technology and software,Expense,"Software, computers and online services."
+5900,Other expenses,Expense,Expenses that do not fit another line.
+
+"Want this filled in from your own books? Try HelpOne free for 60 days, no card: https://app.helponesoftware.com/demo"
+Free template from HelpOne  |  https://www.helponesoftware.com/templates
