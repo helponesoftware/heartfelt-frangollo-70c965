@@ -93,3 +93,5 @@ Competitor prices on those pages are taken from each company's public pages on t
 - [Knowledge Base](https://helpone.knowledgeowl.com/help)
 - [YouTube](https://www.youtube.com/@HelpOneSoftware), [LinkedIn](https://www.linkedin.com/company/helpone-software)
 - [Privacy Policy](https://www.helponesoftware.com/privacy-policy), [Terms](https://www.helponesoftware.com/terms-and-conditions), [SMS Terms](https://www.helponesoftware.com/sms-terms)
+- [Givebutter alternative](https://www.helponesoftware.com/givebutter-alternative) — All-in-one nonprofit platform vs Givebutter.
+- [Aplos alternative](https://www.helponesoftware.com/aplos-alternative) — Nonprofit fund accounting + full operations vs Aplos.

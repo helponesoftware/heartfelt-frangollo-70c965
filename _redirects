@@ -143,3 +143,7 @@
 /training    /training-tracking    301
 /it-assets    /it-asset-tracking-management    301
 /donation-processing    /payments    301
+
+# Givebutter & Aplos alternative pages
+/givebutter-alternative.html    /givebutter-alternative    301!
+/aplos-alternative.html    /aplos-alternative    301!
