@@ -105,3 +105,7 @@ Already using other tools? We'll move your data in for you. [See how switching w
 
 - [Givebutter alternative](https://www.helponesoftware.com/givebutter-alternative)
 - [Aplos alternative](https://www.helponesoftware.com/aplos-alternative)
+- [DonorPerfect alternative](https://www.helponesoftware.com/donorperfect-alternative)
+- [VolunteerHub alternative](https://www.helponesoftware.com/volunteerhub-alternative)
+- [Better Impact alternative](https://www.helponesoftware.com/better-impact-alternative)
+- [Nonprofit fund accounting software buyer's guide](https://www.helponesoftware.com/nonprofit-fund-accounting-software)
