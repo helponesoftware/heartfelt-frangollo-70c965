@@ -122,3 +122,24 @@
 /templates.html    /templates    301!
 # Accountants and bookkeepers
 /accountants.html    /accountants    301!
+
+# Missing .html clean-URL redirects (Dec 2026 SEO pass)
+/admin.html    /admin    301!
+/best-membership-software-nonprofits.html    /best-membership-software-nonprofits    301!
+/best-software-for-small-nonprofits.html    /best-software-for-small-nonprofits    301!
+/gives.html    /gives    301!
+/philanthropy.html    /philanthropy    301!
+/switch-to-helpone.html    /switch-to-helpone    301!
+/volunteer-and-membership-software.html    /volunteer-and-membership-software    301!
+
+# Module keyword shortcuts
+/accounting    /finances    301
+/fund-accounting    /finances    301
+/nonprofit-accounting    /finances    301
+/nonprofit-fundraising    /fundraising    301
+/ask-helpone    /insight    301
+/nonprofit-hr    /hr-solutions    301
+/policies    /policies-and-procedures    301
+/training    /training-tracking    301
+/it-assets    /it-asset-tracking-management    301
+/donation-processing    /payments    301
