@@ -77,6 +77,12 @@ Emails are unlimited. 1,000 texts a month are included (fair use); if you need m
 
 Yes. White label is available for associations, networks and consultants. [Talk to us about white label](https://www.helponesoftware.com/white-label).
 
+## Need help with anything?
+
+From moving your data to getting your team set up, we can save you time so you can focus on your mission.
+
+[HelpOne Services](https://www.helponesoftware.com/contact-us)
+
 ## Still paying for a separate tool for every job?
 
 Nonprofits spend about $1,500 a month on average across separate tools. See how your own spending compares.

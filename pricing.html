@@ -71,6 +71,13 @@
 .hp-faq summary::after{content:"+";flex:none;font-size:1.4rem;font-weight:500;color:var(--td);line-height:1}
 .hp-faq details[open] summary::after{content:"\2212"}
 .hp-faq p{margin:0;padding:0 0 20px;font-size:1rem;line-height:1.6;color:rgba(10,20,40,.74)}
+/* Help strip */
+.hp-help{background:#fff;padding:0 0 40px}
+.hp-help-in{display:flex;align-items:center;justify-content:space-between;gap:28px;background:var(--cr);border:1px solid rgba(10,20,40,.07);border-radius:24px;padding:26px 32px}
+.hp-help h2{margin:0 0 6px;font-weight:700;font-size:1.45rem;line-height:1.2;letter-spacing:-.015em}
+.hp-help p{margin:0;font-size:1.02rem;line-height:1.55;color:rgba(10,20,40,.72);max-width:680px}
+.hp .hp-help-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;background:#fff;border:1.5px solid var(--nv);color:var(--nv)!important;font-weight:700;font-size:1rem;text-decoration:none!important;white-space:nowrap;transition:background .2s,color .2s}
+.hp .hp-help-btn:hover{background:var(--nv);color:#fff!important}
 /* Calculator */
 .hp-calc{padding:0 0 96px;background:#fff}
 .hp-calc-box{position:relative;overflow:hidden;background:var(--nv);color:#fff;border-radius:32px;padding:60px 48px;text-align:center}
@@ -105,6 +112,8 @@
 .hp-mods b{font-size:1rem}
 .hp-mods span{font-size:.86rem}
 .hp-faq details{padding:0 18px}
+.hp-help{padding:0 0 28px}
+.hp-help-in{flex-direction:column;align-items:stretch;text-align:center;gap:18px;padding:26px 20px;border-radius:22px}
 .hp-calc{padding:0 0 64px}
 .hp-calc-box{padding:44px 22px;border-radius:26px}
 .hp .hp-calc-btn{width:100%;padding:17px 18px;font-size:1rem}
@@ -196,6 +205,17 @@
 <summary>Can we use HelpOne under our own name?</summary>
 <p>Yes. White label is available for associations, networks and consultants. <a href="/white-label">Talk to us about white label</a>.</p>
 </details>
+</div>
+</div>
+</section>
+<section class="hp-help" id="helpone-services" data-h1="helpone-services" aria-labelledby="help-h">
+<div class="hp-wrap">
+<div class="hp-help-in">
+<div class="hp-help-copy">
+<h2 id="help-h">Need help with anything?</h2>
+<p>From moving your data to getting your team set up, we can save you time so you can focus on your mission.</p>
+</div>
+<a class="hp-help-btn" href="/contact-us">HelpOne Services <span aria-hidden="true">&rarr;</span></a>
 </div>
 </div>
 </section>
