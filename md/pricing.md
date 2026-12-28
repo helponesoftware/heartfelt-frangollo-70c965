@@ -9,7 +9,7 @@ Pricing
 One plan, one price. Less time chasing spreadsheets, logins and passwords, and more time for your mission.
 
 - Every module included, from volunteers and donors to finances and your board
-- Unlimited users, with no per-seat fees or contact-tier jumps
+- No per-seat fees or contact-tier jumps
 - No setup fees and no contracts
 
 HelpOne · One plan
@@ -31,6 +31,8 @@ NYCON members: $249/mo or $2,490/yr, with free migration. [See the NYCON rate](h
 Small budget? [HelpOne Gives](https://www.helponesoftware.com/gives) · Funders: [sponsor a nonprofit](https://www.helponesoftware.com/philanthropy)
 
 ## Everything included
+
+**Unlimited users, volunteers, contacts, donors and events.**
 
 No add-ons and no feature tiers. Start with what you need and hide the rest.
 
