@@ -186,6 +186,32 @@ Each member sees only the meetings, files and votes meant for them
 
 Screenshots on this page are from the Board product UI with fictional sample data, not a mock.
 
+Before and during the meeting
+
+## Stay ready for your board meeting.
+
+No signal at the meeting hall? Directors can still read up and get into the meeting.
+
+### Read board materials offline
+
+Save board books, agendas and attachments to your device and open them with no signal.
+
+### Join board meetings in one tap
+
+Add your Zoom, Microsoft Teams or Google Meet link to a board meeting. Members join straight from HelpOne, and the link also appears in calendar invites and saved offline agendas.
+
+Stay in touch
+
+## Get the updates that matter to you.
+
+### Choose your notifications
+
+Board members, staff and volunteers can turn on phone or desktop notifications for meeting reminders (the day before and just before, with a Join button), votes, documents to sign or review, board book updates, messages and volunteer shift updates. Each person picks which ones they get.
+
+### Open HelpOne in your browser
+
+HelpOne works in the browser, including on phones, with no app to install.
+
 Who it's for
 
 ## Who It's For
