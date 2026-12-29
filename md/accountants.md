@@ -32,6 +32,22 @@ Your client gives you a view-only accountant login. It is free, it is yours, and
 
 HelpOne doesn't replace your accountant, but it can save them hours and hours of billable time, because donations, dues and expenses are already recorded and organized when they sit down.
 
+## Did anyone reconcile the bank this month?
+
+Open the locked reconciliation report and see the answer, without asking your client to send it.
+
+- **Locked reconciliation report.** Each finished reconciliation keeps a locked report with the beginning balance, cleared activity, statement ending balance and the difference. Print it or save it as a PDF.
+- **Filing readiness.** Bank reconciliation counts toward the 990 & CHAR500 Filing Readiness Score, so you can see whether each bank account is reconciled through the end of the year.
+- **Approval log.** Bill approvals can take one or more steps, the person who entered a bill can't approve it, and every decision is logged.
+
+## Which vendors need a 1099, and is the depreciation posted?
+
+Your client's books can have the draft ready before you sit down.
+
+- **Draft 1099 worksheet.** 1099 tracking keeps only the last 4 TIN digits. At year-end, a draft 1099 worksheet is ready for you to review.
+- **Depreciation.** The fixed-asset register works out straight-line depreciation by month and posts it to the books.
+- **Recurring entries.** Recurring journal entries and bills are created on schedule, as a draft or posted straight to the books, and nothing posts into a closed period.
+
 ## Free setup help for you and your clients
 
 ### We move the data in
@@ -59,6 +75,10 @@ No. The login is view only, and it sees Finances and nothing else.
 ### Does HelpOne prepare or file the 990 or the CHAR500?
 
 No. HelpOne builds a draft Form 990 worksheet and a CHAR500 worksheet from your client's books, for you to review.
+
+### Does HelpOne file 1099s?
+
+No. HelpOne keeps a draft 1099 worksheet for your client, for you to review.
 
 ### How do I get a login for a client?
 

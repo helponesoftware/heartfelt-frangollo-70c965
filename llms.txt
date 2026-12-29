@@ -59,7 +59,7 @@ Last updated: 2026-12-27. Everything below comes from helponesoftware.com. If a 
 - [FAQ](https://www.helponesoftware.com/faq)
 - [Savings calculator](https://www.helponesoftware.com/calculator)
 - [Free finance templates](https://www.helponesoftware.com/templates): free downloads for a nonprofit budget, chart of accounts, statement of functional expenses, year-end close checklist, and grant budget vs actual. No sign-up needed.
-- [For accountants and bookkeepers](https://www.helponesoftware.com/accountants): the free view-only accountant login to a client's books, draft Form 990 and CHAR500 worksheets for the accountant to review, and free setup help.
+- [For accountants and bookkeepers](https://www.helponesoftware.com/accountants): the free view-only accountant login to a client's books, draft Form 990 and CHAR500 worksheets for the accountant to review, and free setup help. Also the locked bank reconciliation report, the bill approval log, the fixed-asset register with straight-line depreciation, recurring journal entries and bills, and a draft 1099 worksheet for the accountant to review (HelpOne does not file 1099s).
 - [NYCON members](https://www.helponesoftware.com/nycon): the member rate page
 
 ## Comparisons and buyer guides
