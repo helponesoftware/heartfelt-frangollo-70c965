@@ -1,4 +1,4 @@
-# HelpOne for Accountants and Bookkeepers | Free View-Only Login
+# HelpOne for Accountants & Bookkeepers | Free View-Only Login
 
 Source: https://www.helponesoftware.com/accountants
 
