@@ -262,6 +262,20 @@ Members are recognized by email and get member prices. Everyone else sees Member
 
 If they're not a member yet, they can join on the same order.
 
+Offline door check-in
+
+## Keep the welcome line moving.
+
+Some venues have a weak signal right where you greet your guests.
+
+### Check guests in without a connection
+
+Your phone saves each door check-in when you're offline, so your team can keep greeting people as they arrive.
+
+### Everyone syncs when you're back online
+
+Saved check-ins sync automatically once the connection returns. Guests won't be checked in twice.
+
 ## After the night, the numbers are ready
 
 No rebuilding the event in a spreadsheet on Monday. The P&L and the thank-you letters are ready when you are.
