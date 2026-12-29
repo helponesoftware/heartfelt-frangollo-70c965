@@ -191,6 +191,20 @@ See every invitation sent, completed, canceled, or expired with timestamps and v
 
 Background checks tracked from start to clear.
 
+Volunteer check-in and updates
+
+## Ready for volunteer day, signal or not.
+
+At a food drive or an outdoor cleanup, you can't always count on Wi-Fi.
+
+### Check volunteers in without a connection
+
+Volunteer check-ins are saved on the phone and sync once you're back online, without checking anyone in twice.
+
+### Choose your shift notifications
+
+Volunteers can turn on phone or desktop notifications for shift updates and messages. Each person picks which ones they get.
+
 Volunteer Management
 
 ## What volunteers and coordinators get
