@@ -1,4 +1,4 @@
-# Nonprofit Accounting: GAAP-Ready Statements & 990 | HelpOne
+# Nonprofit Fund Accounting & Form 990 Software | HelpOne
 
 Source: https://www.helponesoftware.com/finances
 
