@@ -71,6 +71,7 @@ Résumés get buried in email, applicant lists get split across spreadsheets, an
 
 - **Offer and rejection emails.** Use email templates to send an offer or a rejection from the applicant card.
 - **Welcome them to your team.** When you mark someone Hired, enter their start date. HelpOne creates their staff record and an onboarding checklist.
+- **Working days.** Onboarding checklist due dates skip weekends and holidays.
 
 ## Core Features. Pure Clarity.
 
@@ -152,11 +153,12 @@ When PTO is tracked in a spreadsheet, nobody's quite sure what their balance rea
 
 - **Who it applies to.** Assign a policy to everyone, or by department, access group or person, with the start date shown.
 - **Adjustments and history.** Make manual adjustments to time off, with an accrual history.
+- **Cancel time off.** Managers and HR can cancel time off directly.
 
 ### Requests and approvals
 
-- **Request time away.** Employees request time off on desktop or mobile against their policy balance.
-- **Manager approvals.** Managers approve requests from their direct reports.
+- **Request and approve.** Employees request time off on desktop or mobile against their balance and can cancel their own pending requests. Managers approve for their direct reports.
+- **Plans change.** For approved future time off, employees tap "Ask to cancel". Their approver gets an email with a link to confirm the cancel or keep it approved, and canceled hours automatically go back to the balance.
 - **Clear balances.** The balance card explains pending time and any waiting period.
 
 HR Solutions
