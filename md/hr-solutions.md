@@ -89,7 +89,7 @@ Log hours in seconds and send them for approval.
 
 ### Time Off & Attendance
 
-Calendar integration, shared for staff and volunteers. [See time-off policies](https://www.helponesoftware.com/hr-solutions#time-off-policies).
+Shared for staff and volunteers, with calendar integration. [See time-off policies](https://www.helponesoftware.com/hr-solutions#time-off-policies).
 
 Outcome: Less tracking time and better team coordination.
 
