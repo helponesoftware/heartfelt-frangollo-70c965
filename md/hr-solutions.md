@@ -118,7 +118,7 @@ Log hours in seconds and send them for approval.
 
 ### Time Off & Attendance
 
-Self-service requests, balance views, calendar integration, approval workflows, shared for staff and volunteers.
+Shared for staff and volunteers, with calendar integration. [See time-off policies](https://www.helponesoftware.com/hr-solutions#time-off-policies).
 
 Outcome: Less tracking time and better team coordination.
 
@@ -130,6 +130,35 @@ Manage vacancies, salaries, bonuses, benefits enrollment, payroll prep – all i
 
 Outcome: Enhanced updates and compliance.
 
+Time-off policies
+
+## Move time-off tracking out of your spreadsheet.
+
+When PTO is tracked in a spreadsheet, nobody's quite sure what their balance really is. With HelpOne, you can set up the time-off policies that work for your team.
+
+### Set up your policies
+
+- **Presets and accruals.** Start with a preset or choose an accrual method, such as per pay period or per year.
+- **Waiting periods.** Set a waiting period counted from the hire date.
+- **Seniority.** Add seniority steps to your policy.
+
+### Limits and carryover
+
+- **Caps.** Set annual caps and balance caps.
+- **Carryover.** Set carryover limits and expiry.
+- **Negative balances.** Choose whether to allow a negative balance.
+
+### Assignments and adjustments
+
+- **Who it applies to.** Assign a policy to everyone, or by department, access group or person, with the start date shown.
+- **Adjustments and history.** Make manual adjustments to time off, with an accrual history.
+
+### Requests and approvals
+
+- **Request time away.** Employees request time off on desktop or mobile against their policy balance.
+- **Manager approvals.** Managers approve requests from their direct reports.
+- **Clear balances.** The balance card explains pending time and any waiting period.
+
 HR Solutions
 
 ## Hiring, onboarding and reviews, in one place
@@ -138,7 +167,7 @@ HR Solutions
 - E-sign is built in, with a signed PDF and an audit page.
 - One email to the new hire, one reminder, one email with every signed copy.
 - Manager reviews follow the self review. Every review downloads as a PDF.
-- Time-off balances everyone can see. Approve or deny with a reason.
+- Give a reason when you approve or deny time off.
 - Approved timesheets go straight to your payroll contact.
 - Job templates.
 - Fair-chance hiring steps built in.
