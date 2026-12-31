@@ -1,4 +1,4 @@
-# HR Software for Nonprofits: Onboarding & Time Off | HelpOne
+# Nonprofit HR Software: Hiring & Onboarding | HelpOne
 
 Source: https://www.helponesoftware.com/hr-solutions
 
@@ -42,6 +42,35 @@ One platform for both – shared training, policies, reviews, time-off
 ### TRULY UNLIMITED
 
 No user caps, no per-record fees, no separate volunteer system
+
+Careers and hiring
+
+## Take hiring out of your inbox and spreadsheets.
+
+Résumés get buried in email, applicant lists get split across spreadsheets, and interview notes end up in too many places. HelpOne keeps your job posts and every applicant in one place.
+
+### Your careers page
+
+- **Open jobs.** Share your openings on a public careers page that works on desktop and mobile.
+- **Job details.** Each post includes the department, type, location, whether the work is on-site, hybrid or remote, the pay range and the description.
+- **Equal-opportunity statement.** Edit this statement to put it in your own words.
+
+### Online applications
+
+- **Résumés and questions.** People upload a résumé and answer your screening questions: short answer, long answer, multiple choice or yes/no.
+- **Confirmation email.** Applicants get an email confirming that their application arrived.
+- **Duplicate applications.** If someone applies again, they see a clear message.
+
+### Applicant pipeline
+
+- **Stages.** Move applicants through New, Reviewing, Interview, Offer, Hired and Rejected.
+- **Résumés and feedback.** Add star ratings and notes, look back through each applicant's history and preview résumés inline.
+- **Hiring manager access.** Hiring managers see only the applicants for their own jobs.
+
+### Offers and onboarding
+
+- **Offer and rejection emails.** Use email templates to send an offer or a rejection from the applicant card.
+- **Welcome them to your team.** When you mark someone Hired, enter their start date. HelpOne creates their staff record and an onboarding checklist.
 
 ## Core Features. Pure Clarity.
 
