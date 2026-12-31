@@ -1,4 +1,4 @@
-# HR Software for Nonprofits: Onboarding & Time Off | HelpOne
+# Nonprofit HR Software: Hiring & Onboarding | HelpOne
 
 Source: https://www.helponesoftware.com/hr-solutions
 
@@ -42,6 +42,35 @@ One platform for both – shared training, policies, reviews, time-off
 ### TRULY UNLIMITED
 
 No user caps, no per-record fees, no separate volunteer system
+
+Careers and hiring
+
+## Take hiring out of your inbox and spreadsheets.
+
+Résumés get buried in email, applicant lists get split across spreadsheets, and interview notes end up in too many places. HelpOne keeps your job posts and every applicant in one place.
+
+### Your careers page
+
+- **Open jobs.** Share your openings on a public careers page that works on desktop and mobile.
+- **Job details.** Each post includes the department, type, location, whether the work is on-site, hybrid or remote, the pay range and the description.
+- **Equal-opportunity statement.** Edit this statement to put it in your own words.
+
+### Online applications
+
+- **Résumés and questions.** People upload a résumé and answer your screening questions: short answer, long answer, multiple choice or yes/no.
+- **Confirmation email.** Applicants get an email confirming that their application arrived.
+- **Duplicate applications.** If someone applies again, they see a clear message.
+
+### Applicant pipeline
+
+- **Stages.** Move applicants through New, Reviewing, Interview, Offer, Hired and Rejected.
+- **Résumés and feedback.** Add star ratings and notes, look back through each applicant's history and preview résumés inline.
+- **Hiring manager access.** Hiring managers see only the applicants for their own jobs.
+
+### Offers and onboarding
+
+- **Offer and rejection emails.** Use email templates to send an offer or a rejection from the applicant card.
+- **Welcome them to your team.** When you mark someone Hired, enter their start date. HelpOne creates their staff record and an onboarding checklist.
 
 ## Core Features. Pure Clarity.
 
@@ -144,6 +173,38 @@ HR Solutions
 - Fair-chance hiring steps built in.
 - Only HR, a person's manager and the person can see pay.
 - Download all signed documents as one.zip.
+
+Reviews and org chart
+
+## Better reviews. Clearer reporting lines.
+
+Past reviews can end up scattered across Word docs and forgotten emails, and new staff aren't always sure who reports to whom. Keep your reviews and your org chart together in HelpOne.
+
+### Review templates
+
+- **Sections and questions.** Organize a template into sections with written questions, goals and competencies.
+- **Who takes part.** Choose self, manager and peer responders to hear from more than one person.
+- **Rating scales.** Choose rating scales from 1–3 up to 1–10.
+- **Required questions.** Mark the questions that people need to answer.
+
+### Review cycles
+
+- **Due dates.** Create a review cycle with due dates, so your team knows when reviews are due.
+- **Self-review.** Employees complete their own review in My reviews, without searching for a document.
+- **Manager review.** After the self-review, the manager completes their review.
+
+### Explore the org chart
+
+- **Focus view.** Use the focus view to look at one part of the organization.
+- **Whole-org view.** Switch to see the whole organization in one chart.
+- **Department filter.** Narrow the chart down to a single department.
+- **Search.** Use search to find the person you're looking for.
+
+### Manage the org chart
+
+- **Edit managers.** When reporting lines change, the HR and Owner roles can update managers.
+- **Download.** Download the org chart to keep a copy handy.
+- **Private pay.** The org chart doesn't show private pay data.
 
 Who it's for
 
