@@ -96,6 +96,18 @@ Live revenue, expenses, volunteer hours, and net impact. Auto-syncs with all mod
 
 Outcome: Data that tells your story instantly.
 
+Fundraising
+
+## Keep every campaign and its gifts in order.
+
+When several fundraising campaigns run at once, it's hard to tell which gifts belong where. HelpOne keeps them sorted for you.
+
+- Run multiple campaigns, each with its own giving page, goal and fund.
+- Each gift stays on its chosen fund, through receipts and into your books.
+- Supporters can set up peer-to-peer fundraiser pages tied to a campaign.
+- Pledges show which campaign they're for.
+- Donation and membership receipts.
+
 Who it's for
 
 ## Who It's For
