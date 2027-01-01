@@ -321,6 +321,7 @@ Event Management
 - Guests buy a ticket or a table, pick their seats and sit with friends. No account needed.
 - Guests can change or cancel on their own. Door check-in is ready at the door.
 - Free RSVPs on one screen with a QR confirmation and a share link.
+- You don't need to keep a separate spreadsheet of guests and seats: event exports include ticket types and seats.
 - Every ticket, pledge, gift, sponsorship and auction win lands in the person's giving history.
 
 Who it's for
