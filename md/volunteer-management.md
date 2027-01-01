@@ -211,8 +211,10 @@ Volunteer Management
 
 - Volunteers tick their skills from three lists you control: Skills, People skills, Personal qualities.
 - Shifts show the skills they need and which volunteers have them.
+- Running a recurring site, like a Saturday meal site? Create general shifts for it in one click.
 - Three-step online sign-up: emergency contact, guardian OK for minors, availability, waiver, your own questions.
 - A portal for volunteers: next shift, find and claim shifts, check in, hours, profile, certificate.
+- Volunteers can check the status of their background check in their portal, without having to ask you.
 - Waitlists fill open spots automatically.
 - Texts respect consent, STOP and quiet hours.
 - QR check-in cards and a kiosk mode.
