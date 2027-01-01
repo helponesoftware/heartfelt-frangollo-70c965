@@ -72,6 +72,7 @@ Events
 
 - Tickets, gifts and sponsorships, stacked in one bar per event.
 - A single total for what each event raised, so you can compare them at a glance.
+- Cash and accrual figures are clearly labeled, so you always know which numbers you're looking at.
 
 Every event side by side. Tickets, gifts and sponsorships in one bar.
 
