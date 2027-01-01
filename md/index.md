@@ -109,6 +109,8 @@ Ask HelpOne
 
 [See everything HelpOne does](https://www.helponesoftware.com/product)
 
+New staff and volunteers don't know where to start. HelpOne guides your setup and assigns training by role. [See onboarding and training →](https://www.helponesoftware.com/product#onboarding-training)
+
 ## One login instead of ten tools
 
 Most nonprofits pay for a separate tool for every job, then spend evenings copying between them. HelpOne replaces them.

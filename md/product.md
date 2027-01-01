@@ -267,6 +267,17 @@ Small questions and missing records can eat up your day. These everyday tools wo
 - **Contacts import.** Import a CSV file straight from Contacts instead of typing names one by one.
 - **Audit log.** Read plain-language entries about what happened, including imports.
 
+Onboarding and training
+
+## A clear start for your team.
+
+New staff and volunteers don't know where to start. HelpOne guides your setup and assigns training by role.
+
+- **Get set up.** Guided “Get set up” onboarding is front and center right after you log in.
+- **Training by role.** When you hire someone, HelpOne automatically assigns the training path for their role and switches it if their role changes.
+- **Board training.** Your board has its own training card.
+- **Moving your data.** Send us your files and HelpOne moves your data in, tracking each step (Received, Mapping, and so on) with email updates.
+
 Start with One Thing
 
 ## Logging in for the first time and seeing every module at once can feel like a lot.
