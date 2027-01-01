@@ -287,6 +287,8 @@ Board Management
 - Board portal: meetings, minutes, files to open and download, one-time votes with comments, e-signatures, tasks.
 - A 3-step conflict-of-interest form.
 - Access groups, such as Executive Session or Finance Committee, decide who sees each meeting, file and vote.
+- One click builds a meeting package in the board portal. Only approved or shared minutes go into the package.
+- Use the organization setting "Share a financial summary with the board" when you want board members to have a quick look at your finances.
 
 One plan. Every module.
 
