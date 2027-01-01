@@ -254,6 +254,19 @@ Photos
 
 Your photo and sign-in in one spot.
 
+Everyday tasks
+
+## Less time searching, more time for your mission.
+
+Small questions and missing records can eat up your day. These everyday tools work across HelpOne.
+
+- **Ask HelpOne.** Ask how to do something and get the steps, plus a link to the right screen. Answers respect each person's role.
+- **Global search.** Find people, campaigns and settings, or find an invoice or receipt from all or part of its number.
+- **Notifications.** A notifications bell lets you know what's new, on desktop and on your phone.
+- **Sign-in.** Sign in and go straight to the page you were opening.
+- **Contacts import.** Import a CSV file straight from Contacts instead of typing names one by one.
+- **Audit log.** Read plain-language entries about what happened, including imports.
+
 Start with One Thing
 
 ## Logging in for the first time and seeing every module at once can feel like a lot.
