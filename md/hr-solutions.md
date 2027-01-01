@@ -99,7 +99,7 @@ Outcome: Higher completion rates and mission-aligned growth.
 
 ### Training & Development
 
-Custom lists, automation, flexible assignments, automated reminders, real-time progress tracking for staff and volunteers.
+Custom lists, automation, flexible assignments, automated reminders, real-time progress tracking for staff and volunteers. Employees complete their training in their own portal.
 
 Outcome: Improved compliance and team capability.
 
@@ -107,7 +107,7 @@ Outcome: Improved compliance and team capability.
 
 ### Policies & Procedures
 
-Version-controlled policies with workflows, structured books, approval flows, one-click PDFs, offer letters for volunteers.
+Version-controlled policies with workflows, structured books, approval flows, one-click PDFs, offer letters for volunteers. Employees sign policies in their own portal, so you don't have to chase signatures.
 
 Outcome: Reduced update time and full compliance.
 
